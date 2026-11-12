@@ -1,2 +1,6 @@
 *.blend1
 *.py
+__pycache__/
+/website/
+/.github/
+/.ruff_cache/

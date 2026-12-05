@@ -327,7 +327,15 @@
         "ID_PURCHASABLE_BUNDLE_THESTATIONMASTERSET": "The Caposta Set",
         "ID_PURCHASABLE_BUNDLE_THESTATIONMASTERSET_DESC": "Heavy-duty elegance paying homage to the engine’s heartbeat and the winter’s reach.",
         "ID_PURCHASABLE_BUNDLE_THENOXIOUSSET": "The Noxious Set",
-        "ID_PURCHASABLE_BUNDLE_THENOXIOUSSET_DESC": "Breathe easy even when the smoke rolls in."
+        "ID_PURCHASABLE_BUNDLE_THENOXIOUSSET_DESC": "Breathe easy even when the smoke rolls in.",
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSTENCILSET": "The Outlaw Stencil Set",
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSET": "The Outlaw Set",
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSET_DESC": "Ride in like an old frontier bandit. This sunbleached scout prowls the land on the hunt for his next target.",
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSTENCILSET_DESC": "Gunsling your way through the wild Rust Belt frontier with stencils for the Anvil, Bantam, and Tempest.",
+        "ID_PURCHASABLE_BUNDLE_STENCILPARTSSET": "Stencil Parts Set",
+        "ID_PURCHASABLE_BUNDLE_STENCILPARTSSET_DESC": "A set of 50 stencil parts.",
+        "ID_PURCHASABLE_BUNDLE_THECATTIVOSET": "The Cattivo Set",
+        "ID_PURCHASABLE_BUNDLE_THENESSUNOSET": "The Nessuno Set"
       },
       "KeysToMetaData": {
         "ID_PURCHASABLEOFFER_ITEMBUNDLE_ARCBACKPACK": {
@@ -1290,6 +1298,30 @@
           "Status": "approved"
         },
         "ID_PURCHASABLE_BUNDLE_THENOXIOUSSET_DESC": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSTENCILSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSET_DESC": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THEOUTLAWSTENCILSET_DESC": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_STENCILPARTSSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_STENCILPARTSSET_DESC": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THECATTIVOSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THENESSUNOSET": {
           "Status": "approved"
         }
       }

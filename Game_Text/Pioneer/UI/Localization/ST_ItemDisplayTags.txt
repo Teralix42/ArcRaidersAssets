@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_ItemDisplayTags
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_ITEMDISPLAYTAGS_ITEMSKINS]
 Stencil
@@ -268,6 +268,9 @@ Old World
 
 [ID_ITEMDISPLAYTAG_PISTOL]
 Pistol
+
+[ID_ITEMDISPLAYTAG_PLR_GAME]
+Game
 
 [ID_ITEMDISPLAYTAG_PLR_TRACK]
 Track

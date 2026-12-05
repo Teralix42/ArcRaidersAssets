@@ -2,7 +2,7 @@
 
 [Weapons](README.md) · [ARC damage model](../ARC/Damage_Model.md) · [Shields](../Shields/)
 
-Stats come from the Steam 2.4 weapon blueprints, inherited defaults, level modifiers and upgrade assets. Each weapon page links its game files.
+Cooked weapon blueprints, level modifiers and upgrade assets were refreshed from Steam changelist `1458797` (store update 2.8.0). Inherited script defaults and game-code formulas below retain `CL1438640` provenance. Each weapon page links its game files.
 
 ### Damage and firing
 

@@ -28,7 +28,9 @@
         "ID_HUD_BROKEN_ARMOR": "Broken Shield",
         "ID_HUD_BROKEN_ITEM": "Broken Item",
         "ID_HUD_GENERIC_EMPTY_SLOT": "Empty Slot",
-        "ID_HUD_OVERENCUMBERED_2": "Super Over-encumbered"
+        "ID_HUD_OVERENCUMBERED_2": "Super Over-encumbered",
+        "ID_HUD_INTERACTION_SWITCH_FORMAT": "SWAP: {0}",
+        "ID_HUD_INTERACTION_SWITCH_POSITION_FORMAT": "SWAP: {0} {1}/{2}"
       },
       "KeysToMetaData": {
         "ID_HUD_PLAYABLE_AREA_ENTER_1": {

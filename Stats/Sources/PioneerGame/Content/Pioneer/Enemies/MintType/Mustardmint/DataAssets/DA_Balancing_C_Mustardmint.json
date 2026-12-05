@@ -73,7 +73,7 @@
             "UserDescription": "",
             "AutoDescription": " ANY( Part.Decorator.ID.Leg,\n Part.Decorator.ID.Foot )"
           },
-          "Health": 100.0
+          "Health": 4000.0
         },
         {
           "IdentifierQueryName": "",
@@ -94,7 +94,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.ID.Spinner )"
           },
-          "Health": 100.0
+          "Health": 2000.0
         },
         {
           "IdentifierQueryName": "",
@@ -115,7 +115,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.ID.Sensor )"
           },
-          "Health": 5000.0
+          "Health": 999999.0
         },
         {
           "IdentifierQueryName": "",
@@ -136,17 +136,15 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.ID.Armor )"
           },
-          "Health": 10.0
-        }
-      ],
-      "DamageData": [
+          "Health": 1000.0
+        },
         {
           "IdentifierQueryName": "",
           "IdentifierQuery": {
             "TokenStreamVersion": 0,
             "TagDictionary": [
               {
-                "TagName": "Part.Decorator.ID.Sensor"
+                "TagName": "Part.Decorator.ID.Interactable"
               }
             ],
             "QueryTokenStream": [
@@ -157,10 +155,75 @@
               0
             ],
             "UserDescription": "",
-            "AutoDescription": " ALL( Part.Decorator.ID.Sensor )"
+            "AutoDescription": " ALL( Part.Decorator.ID.Interactable )"
+          },
+          "Health": 999999.0
+        },
+        {
+          "IdentifierQueryName": "",
+          "IdentifierQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Joint"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Joint )"
+          },
+          "Health": 999999.0
+        },
+        {
+          "IdentifierQueryName": "",
+          "IdentifierQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Weapon.Launcher"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              1,
+              1,
+              0
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ANY( Part.Decorator.ID.Weapon.Launcher )"
+          },
+          "Health": 4000.0
+        }
+      ],
+      "DamageData": [
+        {
+          "IdentifierQueryName": "",
+          "IdentifierQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Weapon.Launcher"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Weapon.Launcher )"
           },
           "DamageType": "EPioneerDamageType::Shock",
-          "Damage": 95.0
+          "Damage": 40.0
         }
       ],
       "ForceData": [

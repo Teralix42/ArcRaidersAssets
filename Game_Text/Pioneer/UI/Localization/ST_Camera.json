@@ -169,6 +169,21 @@
         "ID_CAMERA_IMAGES_CAN_BE_FOUND_IN_CODEX_ALT2": {
           "Note": "Indication where the camera can be found in-game",
           "Status": "approved"
+        },
+        "ID_CAMERA_FILTER_NONE": {
+          "Status": "approved"
+        },
+        "ID_CAMERA_FILTER_CONTRASTPUSH": {
+          "Status": "approved"
+        },
+        "ID_CAMERA_FILTER_COLORPUSH": {
+          "Status": "approved"
+        },
+        "ID_CAMERA_FILTER_CLASSICFILM": {
+          "Status": "approved"
+        },
+        "ID_CAMERA_FILTER_BLACKWHITE": {
+          "Status": "approved"
         }
       }
     }

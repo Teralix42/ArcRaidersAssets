@@ -8,16 +8,16 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_Railgun_01_BiggerMag'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_Railgun_01/Ascended/Upgrades/DA_Upgrade_Special_Railgun_01_BiggerMag.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_Railgun_01/Ascended/Upgrades/DA_Upgrade_Special_Railgun_01_BiggerMag.DA_Upgrade_Special_Railgun_01_BiggerMag",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_Railgun_01_Scoped'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_Railgun_01/Ascended/Upgrades/DA_Upgrade_Special_Railgun_01_Scoped.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_Railgun_01/Ascended/Upgrades/DA_Upgrade_Special_Railgun_01_Scoped.DA_Upgrade_Special_Railgun_01_Scoped",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_Railgun_01_StraightBolt'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_Railgun_01/Ascended/Upgrades/DA_Upgrade_Special_Railgun_01_StraightBolt.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_Railgun_01/Ascended/Upgrades/DA_Upgrade_Special_Railgun_01_StraightBolt.DA_Upgrade_Special_Railgun_01_StraightBolt",
+          "SubPathString": ""
         }
       ],
       "DisplayName": {

@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}д",
     "ID_FORMAT_SHORT_HOURS": "{0}ч",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0} млн.",
     "ID_FORMAT_SHORT_MONTHS": "{0} мес.",
     "ID_FORMAT_SHORT_WEEKS": "{0}н"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "Генерация кадров NVIDIA DLSS",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "Генерация кадров NVIDIA DLSS позволяет повысить частоту кадров благодаря генерации дополнительных кадров с помощью ИИ. 2X поддерживается на видеокартах серии GeForce RTX 40 и более новых, а 3x и 4x поддерживаются на видеокартах серии GeForce RTX 50.\r\n\r\nЭта функция автоматически включает уменьшение задержки NVIDIA Reflex и отключает верт. синхронизацию.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "Генерация кадров NVIDIA DLSS позволяет повысить частоту кадров благодаря генерации дополнительных кадров с помощью ИИ. Удвоенная частота кадров (2X) поддерживается на видеокартах серии GeForce RTX 40 и более новых, а более высокая частота кадров и динамический режим поддерживаются на видеокартах серии GeForce RTX 50 и более новых моделях.\n\nЭта функция автоматически включает уменьшение задержки NVIDIA Reflex и отключает вертикальную синхронизацию.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "Генерацию кадров NVIDIA DLSS нельзя включить, когда используется технология искривления кадров NVIDIA Reflex.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "Для работы генерации кадров NVIDIA DLSS требуется «планирование графического процессора с аппаратным ускорением», которое можно включить в настройках графики Windows.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "Для активации генерации кадров NVIDIA DLSS необходимо перезапустить приложение",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Обновится завтра",
     "ID_TIME_DAYS": "{0} д.",
     "ID_TIME_HOURS": "{0} ч",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "Осталось {0}",
     "ID_TIME_MINUTES_SHORT": "{0} мин.",
     "ID_TIME_MONTHS": "{0} мес.",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=д., one=one=день, few=дня, many=дней, other=дня)"

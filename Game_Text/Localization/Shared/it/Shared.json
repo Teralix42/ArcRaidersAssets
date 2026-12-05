@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}g",
     "ID_FORMAT_SHORT_HOURS": "{0}h",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0} m",
     "ID_FORMAT_SHORT_MONTHS": "{0}m",
     "ID_FORMAT_SHORT_WEEKS": "{0}sm"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "Generazione fotogrammi NVIDIA DLSS",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "La generazione di fotogrammi DLSS NVIDIA aumenta i frame al secondo usando l'IA per renderizzare fotogrammi aggiuntivi. 2X è supportato su schede video GeForce RTX Serie 40 o superiori, mentre 3X e 4X sono supportati sulla scheda video GeForce RTX Serie 50.\r\n\r\nQuesta funzionalità abilita automaticamente NVIDIA Reflex a bassa latenza e disattiva il V-sync.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "La generazione di fotogrammi DLSS NVIDIA aumenta i frame al secondo usando l'IA per renderizzare fotogrammi aggiuntivi. 2X è supportato su schede video GeForce RTX Serie 40 o superiori, mentre i moltiplicatori superiori e la modalità \"Dinamica\" sono supportati su schede video GeForce RTX Serie 50 o superiori.\n\nQuesta funzionalità abilita automaticamente NVIDIA Reflex a bassa latenza e disattiva il V-sync.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "La generazione di fotogrammi NVIDIA DLSS non può essere utilizzata insieme a NVIDIA Reflex Frame Warp.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "NVIDIA DLSS Frame Generation richiede che sia attivata l'opzione \"Hardware Accelerated GPU Scheduling\" nelle impostazioni grafiche di Windows.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "NVIDIA DLSS Frame Generation richiede il riavvio dell'applicazione per avere effetto",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Si aggiorna domani",
     "ID_TIME_DAYS": "{0} giorni",
     "ID_TIME_HOURS": "{0} ore",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "Tempo rimasto: {0}",
     "ID_TIME_MINUTES_SHORT": "{0} min.",
     "ID_TIME_MONTHS": "{0} mesi",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=giorno, one=giorno, few=giorni, many=giorni, other=giorni)"

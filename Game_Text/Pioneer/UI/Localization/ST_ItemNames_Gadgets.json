@@ -32,7 +32,9 @@
         "ID_ITEMNAMES_GADGETS_GRAPPLEHOOK": "Grappling Hook",
         "ID_ITEMNAMES_GADGETS_METALDETECTOR_02": "Mountaineer’s Detector",
         "ID_ITEMNAMES_GADGETS_TETHERGUN": "Tether Launcher",
-        "ID_ITEMNAMES_GADGETS_GRAPPLEHOOKALT1": "Grapple Hook"
+        "ID_ITEMNAMES_GADGETS_GRAPPLEHOOKALT1": "Grapple Hook",
+        "ID_ITEMNAMES_GADGETS_INSTRUMENT_SAXOPHONE": "Saxophone",
+        "ID_ITEMNAMES_GADGETS_INSTRUMENT_VIOLIN": "Violin"
       },
       "KeysToMetaData": {
         "ID_ITEMNAMES_GADGETS_REMOTE_RAIDER_FLARE": {

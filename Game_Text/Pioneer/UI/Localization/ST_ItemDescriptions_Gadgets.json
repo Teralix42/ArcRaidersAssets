@@ -30,7 +30,9 @@
         "ID_ITEMDESC_PLR": "§PLR desc",
         "ID_ITEMDESC_GRAPPLEHOOK": "A simple gadget that anchors to most surfaces, allowing users to navigate hard-to-reach places.",
         "ID_ITEMDESC_METALDETECTOR_02": "Useful for finding foreign objects hidden in the snow. As an added bonus, it works just as well on sand.",
-        "ID_ITEMDESC_TETHERGUN": "A two-shot tether launcher that anchors a line to whatever it hits, linking both points together."
+        "ID_ITEMDESC_TETHERGUN": "A two-shot tether launcher that anchors a line to whatever it hits, linking both points together.",
+        "ID_ITEMDESC_SAXOPHONE": "§SAXOPHONE Desc",
+        "ID_ITEMDESC_VIOLIN": "§Violin desc"
       },
       "KeysToMetaData": {
         "ID_ITEMDESC_SNAPHOOK": {

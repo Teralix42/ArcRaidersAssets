@@ -31,7 +31,10 @@
         "ID_GAMEMODE_EXTRACTION_AUTOMATIC_IN_TEMPLATE": "Returning automatically in {0}",
         "ID_GAMEMODE_EXTRACTION_AUTOMATIC_IN_SKYBUCKET": "Ballistic Gondola departing in {0}",
         "ID_GAMEMODE_EXTRACTION_POINT_SHUTDOWN_IMMINENT_SKYBUCKET": "Transceiver shutting down soon",
-        "ID_GAMEMODE_EXTRACTION_AUTOMATIC_IN_SKYBUCKET_ALT1": "Gondola departing in {0}"
+        "ID_GAMEMODE_EXTRACTION_AUTOMATIC_IN_SKYBUCKET_ALT1": "Gondola departing in {0}",
+        "ID_GAMEMODE_EXTRACTION_FINAL_CALL": "Final return point leaving soon",
+        "ID_GAMEMODE_EXTRACTION_FINAL_CALL_PLURAL": "Final return points leaving soon",
+        "ID_GAMEMODE_EXTRACTION_POINT_FINAL_CALL_FORMAT": "{0} leaves in {1}"
       },
       "KeysToMetaData": {
         "ID_GAMEMODE_NAME_FIRINGRANGE": {

@@ -761,7 +761,7 @@
   {
     "Type": "C_Kebab_Gatling_C",
     "Name": "Default__C_Kebab_Gatling_C",
-    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.C_Kebab_Gatling_C'",
     "Package": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling",
     "Template": {
@@ -847,7 +847,8 @@
       },
       "QuestGroupTags": [
         "Quest.Groups.Enemies.AllARC",
-        "Quest.Groups.Enemies.Armored"
+        "Quest.Groups.Enemies.Armored",
+        "Quest.Groups.Enemies.Ground"
       ],
       "ScriptInputComponent": {
         "ObjectName": "InputComponent'Default__C_Kebab_Gatling_C:ScriptInputComponent'",

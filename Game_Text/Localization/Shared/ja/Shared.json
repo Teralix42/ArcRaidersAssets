@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}日",
     "ID_FORMAT_SHORT_HOURS": "{0}時間",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0}M",
     "ID_FORMAT_SHORT_MONTHS": "{0}m",
     "ID_FORMAT_SHORT_WEEKS": "{0}週"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS フレーム生成",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSSフレーム生成は、AIで追加フレームをレンダリングすることによってフレームレートを高める機能です。2xにはGeForce RTX 40 シリーズのグラフィックカードが必要で、3xと4xにはGeForce RTX 50 シリーズのグラフィックスカードが必要です。\r\n\r\nこの機能を使用すると、自動的にNVIDIA Reflex 低遅延がオンになり、垂直同期がオフになります。",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSSフレーム生成は、AIを使用して追加のフレームを生成し、フレームレートを向上させる機能です。2XはGeForce RTX 40シリーズ以降のグラフィックスカードで利用できます。より高い倍率と「ダイナミック」モードは、GeForce RTX 50シリーズ以降のグラフィックスカードで利用できます。\n\nこの機能を有効にすると、NVIDIA Reflex Low Latencyが自動的に有効になり、垂直同期が無効になります。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "NVIDIA DLSSフレーム生成とNVIDIA Reflexフレームワープは同時に使用できません。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "NVIDIA DLSS フレーム生成を使用するには、Windowsのグラフィック設定で「ハードウェアアクセラレータによるGPUスケジューリング」を有効にしてください。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "NVIDIA DLSS フレーム生成を有効にするにはアプリケーションの再起動が必要です",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "明日アップデート",
     "ID_TIME_DAYS": "{0}日",
     "ID_TIME_HOURS": "{0}時間",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "残り{0}",
     "ID_TIME_MINUTES_SHORT": "{0}分",
     "ID_TIME_MONTHS": "{0}ヶ月",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=日, one=日, few=日, many=日, other=日)"

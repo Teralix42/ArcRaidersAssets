@@ -61,7 +61,10 @@
         "ID_STORE_DISCOUNT_LABEL_WITH_AMOUNT": "{0} OFF",
         "ID_STORE_DISCOUNT_LABEL_WITH_AMOUNT_ALT1": "{0} Off",
         "ID_STORE_DISCOUNT_LABEL_TEXTONLY": "Discounted",
-        "ID_STORE_BUNDLE_PREVIEW_PRICE_DISCLAIMER": "Bundle price reduction is based on purchasing each item individually. Total price is additionally reduced if you own one or more of the bundle items."
+        "ID_STORE_BUNDLE_PREVIEW_PRICE_DISCLAIMER": "Bundle price reduction is based on purchasing each item individually. Total price is additionally reduced if you own one or more of the bundle items.",
+        "ID_STORE_STEAM_OVERLAY_DISABLED": "Some store offers are unavailable because the Steam Overlay is turned off. Enable it in Steam and restart the game to see them.",
+        "ST_STORE_BUNDLE_PREVIEW_STENCIL_DISCLAIMER": "Weapon not included",
+        "ST_STORE_BUNDLE_PREVIEW_STENCIL_DISCLAIMER_PLURAL": "Weapons not included"
       },
       "KeysToMetaData": {
         "ID_STORE_COST": {
@@ -232,6 +235,15 @@
           "Status": "approved"
         },
         "ID_STORE_BUNDLE_PREVIEW_PRICE_DISCLAIMER": {
+          "Status": "approved"
+        },
+        "ST_STORE_BUNDLE_PREVIEW_STENCIL_DISCLAIMER": {
+          "Status": "approved"
+        },
+        "ST_STORE_BUNDLE_PREVIEW_STENCIL_DISCLAIMER_PLURAL": {
+          "Status": "approved"
+        },
+        "ID_STORE_STEAM_OVERLAY_DISABLED": {
           "Status": "approved"
         }
       }

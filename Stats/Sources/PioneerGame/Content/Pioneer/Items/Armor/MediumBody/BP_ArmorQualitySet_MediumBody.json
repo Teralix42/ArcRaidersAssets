@@ -104,7 +104,7 @@
         "Type": "StructProperty",
         "Name": "Stats",
         "Flags": "RF_Public",
-        "ElementSize": 32,
+        "ElementSize": 24,
         "PropertyFlags": "BlueprintVisible | BlueprintReadOnly | Parm",
         "Struct": {
           "ObjectName": "Class'ArmorModifiers'",
@@ -115,7 +115,7 @@
         "Type": "StructProperty",
         "Name": "ReturnValue",
         "Flags": "RF_Public",
-        "ElementSize": 32,
+        "ElementSize": 24,
         "PropertyFlags": "Parm | OutParm | ReturnParm",
         "Struct": {
           "ObjectName": "Class'ArmorModifiers'",

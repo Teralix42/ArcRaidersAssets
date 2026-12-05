@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_ItemSkins
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_ITEMSKINS_ACTIONMENU_SHORTCUT]
 Stencils
@@ -80,6 +80,12 @@ Fractured Cascade
 [ID_ITEMSKINS_FRACTURED_CASCADE_UNLOCK_REQUIREMENT]
 Requires learning the Fractured Cascade Stencil
 
+[ID_ITEMSKINS_GREASEDINDEX]
+Taurus
+
+[ID_ITEMSKINS_GREASEDINDEX_UNLOCK_REQUIREMENT]
+Requires learning the Taurus Stencil
+
 [ID_ITEMSKINS_HUNTSMAN]
 Huntsman
 
@@ -122,6 +128,12 @@ You have not yet learned this stencil
 [ID_ITEMSKINS_RECIPE_UNAVAILABLE]
 Recipe Unavailable
 
+[ID_ITEMSKINS_RELICTERRACOTTA]
+Sundog
+
+[ID_ITEMSKINS_RELICTERRACOTTA_UNLOCK_REQUIREMENT]
+Requires learning the Sundog Stencil
+
 [ID_ITEMSKINS_RENZO]
 Common Blue
 
@@ -133,6 +145,12 @@ Shockwarden
 
 [ID_ITEMSKINS_SHOCKWARDEN_UNLOCK_REQUIREMENT]
 Requires learning the Shockwarden Stencil
+
+[ID_ITEMSKINS_SHRINEVIRIDIAN]
+Malocchio
+
+[ID_ITEMSKINS_SHRINEVIRIDIAN_UNLOCK_REQUIREMENT]
+Requires learning the Malocchio Stencil
 
 [ID_ITEMSKINS_SKIN_APPLIED]
 Stencil Applied

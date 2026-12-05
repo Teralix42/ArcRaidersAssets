@@ -8,28 +8,28 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_BeamRifle_01_RampingDamage'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_RampingDamage.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_RampingDamage.DA_Upgrade_Special_BeamRifle_01_RampingDamage",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint.DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_BeamRifle_01_BiggerMag'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_BiggerMag.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_BiggerMag.DA_Upgrade_Special_BeamRifle_01_BiggerMag",
+          "SubPathString": ""
         }
       ],
       "IncompatibleNodeGroups": [
         {
           "Nodes": [
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_BeamRifle_01_RampingDamage'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_RampingDamage.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_RampingDamage.DA_Upgrade_Special_BeamRifle_01_RampingDamage",
+              "SubPathString": ""
             },
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/Special_BeamRifle_01/Ascended/Upgrades/DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint.DA_Upgrade_Special_BeamRifle_01_AntiWeakPoint",
+              "SubPathString": ""
             }
           ]
         }

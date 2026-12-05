@@ -36,10 +36,8 @@
     },
     "Properties": {
       "VisualArmorType": "EArmorType::Heavy",
-      "MaxArmorPlates": 1,
-      "ArmorPerPlate": 90.0,
+      "MaxArmorHealth": 90.0,
       "DamageMitigationPerPlate": 0.525,
-      "BaseArmorValue": 90.0,
       "DurabilityLossFromArmorDamage": 0.15,
       "bAllowMobileRepair": true,
       "ArmorZones": [

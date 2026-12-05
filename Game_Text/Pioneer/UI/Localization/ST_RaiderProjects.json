@@ -488,7 +488,8 @@
         "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT2": "You can build this furniture design in your Outpost.",
         "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT3": "Please note that you can only build this item once you have unlocked the Outpost.",
         "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT4": "Please note that you can only craft this item once you have access to {0}.",
-        "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT5": "{0} required to craft this item."
+        "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT5": "{0} required to craft this item.",
+        "ID_RAIDER_PROJECT_FLICKERINGFLAMES": "Flickering Flames"
       },
       "KeysToMetaData": {
         "ID_RAIDER_PROJECTS_TITLE": {
@@ -2243,6 +2244,9 @@
         },
         "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT5": {
           "Note": "{0} Workstation or Outpost, \"Outpost required to craft this item\", \"Gunsmith III required to craft this item\"",
+          "Status": "approved"
+        },
+        "ID_RAIDER_PROJECT_FLICKERINGFLAMES": {
           "Status": "approved"
         }
       }

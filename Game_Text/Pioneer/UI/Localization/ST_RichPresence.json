@@ -58,7 +58,8 @@
         "ID_RICH_PRESENCE_EOR": "End of Round",
         "ID_RICH_PRESENCE_FAILED": "Failed Return",
         "ID_RICH_PRESENCE_WON": "Returning to Speranza",
-        "ID_RICH_PRESENCE_LEFT_THE_PARTY": "Left the Party"
+        "ID_RICH_PRESENCE_LEFT_THE_PARTY": "Left the Party",
+        "ID_RICH_PRESENCE_IN_PARTY_PLR": "PLR"
       },
       "KeysToMetaData": {
         "ID_RICH_PRESENCE_IN_PARTY_RAIDER_DEN": {

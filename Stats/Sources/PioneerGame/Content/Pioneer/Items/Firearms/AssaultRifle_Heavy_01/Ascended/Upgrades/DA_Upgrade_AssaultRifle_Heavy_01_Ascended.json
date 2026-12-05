@@ -8,24 +8,24 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag.DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto.DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto",
+          "SubPathString": ""
         }
       ],
       "IncompatibleNodeGroups": [
         {
           "Nodes": [
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag.DA_Upgrade_AssaultRifle_Heavy_01_BiggerMag",
+              "SubPathString": ""
             },
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto.DA_Upgrade_AssaultRifle_Heavy_01_SemiAuto",
+              "SubPathString": ""
             }
           ]
         }

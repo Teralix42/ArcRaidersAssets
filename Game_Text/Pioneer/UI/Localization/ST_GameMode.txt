@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.8.0 — English
 ST_GameMode
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_GAMEMODE_DIFFICULTY_BRUTAL]
 Brutal
@@ -32,8 +32,17 @@ Gondola departing in {0}
 [ID_GAMEMODE_EXTRACTION_AUTOMATIC_IN_TEMPLATE]
 Returning automatically in {0}
 
+[ID_GAMEMODE_EXTRACTION_FINAL_CALL]
+Final return point leaving soon
+
+[ID_GAMEMODE_EXTRACTION_FINAL_CALL_PLURAL]
+Final return points leaving soon
+
 [ID_GAMEMODE_EXTRACTION_POINT_CLOSING_IN_FORMAT]
 {0} closes in {1}
+
+[ID_GAMEMODE_EXTRACTION_POINT_FINAL_CALL_FORMAT]
+{0} leaves in {1}
 
 [ID_GAMEMODE_EXTRACTION_POINT_SHUTDOWN_IMMINENT]
 Return point shutting down soon

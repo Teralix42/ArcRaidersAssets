@@ -1,4 +1,4 @@
-ARC Raiders 2.2.0 — Shani
+ARC Raiders 2.8.0 — Shani
 
 [ST_VoiceLines/100997F3410A6C48F7A2F3BC27D9A24D]
 MANTIKOR’s human guards believed that if they just played along, they’d be in good graces. They got replaced all the same, the fools.
@@ -26,7 +26,7 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/
 
 [ST_VoiceLines/2F08CB3147C2B6E39917EBB63FC27ACC]
 The stretch from the Northern tracks to the Emperor is crawling with unfamiliar ARC units. I need eyes on them, or we might be stepping into a death trap before we can even begin to breach the Emperor.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_EnterQuest_Quest_ReconMeerkat_New_2b03.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_EnterQuest_Quest_ReconMeerkat_New_rec_2b03.uasset
 
 [ST_VoiceLines/30A1307549FF597BE5931A838ABAC21E]
 Get back! Get back! It’s too late!
@@ -46,7 +46,7 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Any/Dialo
 
 [ST_VoiceLines/4C0995E242EA229DB7AA279ECD5037B2]
 Clean work. You’ve just made our next move a hell of a lot safer. Stay alert, this is far from over.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_CompleteQuest_Quest_ReconMeerkat_a22a.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_CompleteQuest_Quest_ReconMeerkat_rec_a22a.uasset
 
 [ST_VoiceLines/4C996DFF4DE48A3C7366A0AF088535E5]
 Whatever you’re scanning, it’s absolutely riddled with MANTIKOR’s electronic signature. You may have struck gold, but I’d wager it’s very delicate. Don’t touch anything until I can get a specialized crew up there.
@@ -86,7 +86,7 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Any/Dialo
 
 [ST_VoiceLines/6FCE8ACF45CCB6EA210010B1EDC398BA]
 If you find a clean opening, take out a few ARC and secure a part. Maybe I can find out what's driving them.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_AcceptQuest_Quest_ReconMeerkat_efec.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_AcceptQuest_Quest_ReconMeerkat_rec_efec.uasset
 
 [ST_VoiceLines/71044AA24C8058EF7B96A6A7279E6266]
 Whatever caused MANTIKOR to switch sides, I’m sure you’ll find clues of it near the tunnel checkpoints.
@@ -98,7 +98,7 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/
 
 [ST_VoiceLines/849EF50D42F11359D936119EE8313293]
 Keep your ears sharp. I’m seeing reports of a chittering robotic sound in the brush.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Any/Dialogue_Shani_2026_Oct_Any_SessionSpawn_Quest_ReconMeerkat_ac97.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Any/Dialogue_Shani_2026_Oct_Any_SessionSpawn_Quest_ReconMeerkat_rec_ac97.uasset
 
 [ST_VoiceLines/8879B8B544E42EF62085BBAD013819A6]
 Some of Murteta’s most famed Raiders went to face the Frigate head-on, and never came back. Don’t let the same happen to you.
@@ -126,7 +126,7 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/
 
 [ST_VoiceLines/C00B4A3540C870E23B36B087C6CCB41A]
 Focus on the recon, only take a shot if it’s clean. I need those reports intact, which means I need you back alive.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_EnterQuest_Quest_ReconMeerkat_Accepted_8260.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_EnterQuest_Quest_ReconMeerkat_Accepted_rec_8260.uasset
 
 [ST_VoiceLines/C8D9271442317CD0045F75B099720B14]
 Those geotagged recordings… They may just let us recreate what happened the days before the spaceships left.
@@ -191,3 +191,25 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Any/Dialo
 [ST_VoiceLines/F6F9A7C04A83DF9334F537BA399AF515]
 You couldn't get three Murtetans to check a perimeter if you tried.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_TradeBanter_rec_e5f2.uasset
+
+Historical recordings retained from earlier exports:
+
+[ST_VoiceLines/2F08CB3147C2B6E39917EBB63FC27ACC]
+The stretch from the Northern tracks to the Emperor is crawling with unfamiliar ARC units. I need eyes on them, or we might be stepping into a death trap before we can even begin to breach the Emperor.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_EnterQuest_Quest_ReconMeerkat_New_2b03.uasset
+
+[ST_VoiceLines/4C0995E242EA229DB7AA279ECD5037B2]
+Clean work. You’ve just made our next move a hell of a lot safer. Stay alert, this is far from over.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_CompleteQuest_Quest_ReconMeerkat_a22a.uasset
+
+[ST_VoiceLines/6FCE8ACF45CCB6EA210010B1EDC398BA]
+If you find a clean opening, take out a few ARC and secure a part. Maybe I can find out what's driving them.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_AcceptQuest_Quest_ReconMeerkat_efec.uasset
+
+[ST_VoiceLines/849EF50D42F11359D936119EE8313293]
+Keep your ears sharp. I’m seeing reports of a chittering robotic sound in the brush.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Any/Dialogue_Shani_2026_Oct_Any_SessionSpawn_Quest_ReconMeerkat_ac97.uasset
+
+[ST_VoiceLines/C00B4A3540C870E23B36B087C6CCB41A]
+Focus on the recon, only take a shot if it’s clean. I need those reports intact, which means I need you back alive.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Shani_2026_Oct/Frontend/Dialogue_Shani_2026_Oct_Frontend_EnterQuest_Quest_ReconMeerkat_Accepted_8260.uasset

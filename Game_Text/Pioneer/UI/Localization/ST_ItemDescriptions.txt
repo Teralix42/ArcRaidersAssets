@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_ItemDescriptions
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_ITEMCELEBRATIONSCREEN_FROZENTRAILMAT1_DESCRIPTION]
 FrozenTrailMat1 Description
@@ -576,8 +576,10 @@ Impossible to see through, but walking into things never looked so good.
 Temporary security code to unlock the main gate.
 
 [ID_ITEMDESC_SECURITYCODE_ALT2]
-Temporary security code to unlock the main gate.
-
+Temporary security code to unlock the main gate.
+
+
+
 Will expire upon returning to Speranza.
 
 [ID_ITEMDESC_SENSORS]

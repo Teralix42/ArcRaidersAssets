@@ -47,7 +47,8 @@
         "ID_CUSTOMIZATION_BACKPACK_IRONSTOVE": "Hearthkeeper",
         "ID_CUSTOMIZATION_BACKPACK_STEAMWRIGHT": "Steamwright",
         "ID_CUSTOMIZATION_BACKPACK_APOCALYPSE": "Lone Survivor",
-        "ID_CUSTOMIZATION_BACKPACK_PILGRIM": "Pilgrim"
+        "ID_CUSTOMIZATION_BACKPACK_PILGRIM": "Pilgrim",
+        "ID_CUSTOMIZATION_BACKPACK_BANDIT": "Bandit"
       },
       "KeysToMetaData": {
         "ID_CUSTOMIZATION_BACKPACK_URN": {
@@ -168,6 +169,9 @@
           "Status": "approved"
         },
         "ID_CUSTOMIZATION_BACKPACK_APOCALYPSE": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_BACKPACK_BANDIT": {
           "Status": "approved"
         }
       }

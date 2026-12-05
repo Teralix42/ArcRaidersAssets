@@ -39,7 +39,7 @@
   {
     "Type": "BP_UpgradeWeaponMod_HandCannon_SingleAction_01_ProjectileSplitter_C",
     "Name": "Default__BP_UpgradeWeaponMod_HandCannon_SingleAction_01_ProjectileSplitter_C",
-    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Items/Firearms/HandCannon_SingleAction_01/Ascended/Upgrades/BP_UpgradeWeaponMod_HandCannon_SingleAction_01_ProjectileSplitter.BP_UpgradeWeaponMod_HandCannon_SingleAction_01_ProjectileSplitter_C'",
     "Package": "/Game/Pioneer/Items/Firearms/HandCannon_SingleAction_01/Ascended/Upgrades/BP_UpgradeWeaponMod_HandCannon_SingleAction_01_ProjectileSplitter",
     "Properties": {
@@ -47,6 +47,10 @@
         "VisualizedAsset": {
           "ObjectName": "WeaponModVisualizationAsset'DA_Visual_Upgrade_HandCannon_SingleAction_01_ProjectileSplitter'",
           "ObjectPath": "/Game/Pioneer/Items/Firearms/HandCannon_SingleAction_01/Ascended/Upgrades/DA_Visual_Upgrade_HandCannon_SingleAction_01_ProjectileSplitter.0"
+        },
+        "StatModifiers": {
+          "ObjectName": "WeaponStatModifierSet'DA_StatModifiers_HandCannon_SingleAction_01_ProjectileSplitter'",
+          "ObjectPath": "/Game/Pioneer/Items/Firearms/HandCannon_SingleAction_01/Ascended/Upgrades/DA_StatModifiers_HandCannon_SingleAction_01_ProjectileSplitter.0"
         },
         "bHasGeneratedBakedModifiers": true,
         "BakedModifiersDelta": {

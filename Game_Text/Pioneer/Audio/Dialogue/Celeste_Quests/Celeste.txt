@@ -1,4 +1,4 @@
-ARC Raiders 2.2.0 — Celeste
+ARC Raiders 2.8.0 — Celeste
 
 [ST_VoiceLines/000D3669490140CA62671AB2CDE292DC]
 Back again?
@@ -184,6 +184,10 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Any/Dialo
 Yes?
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/Dialogue_Celeste_Quests_Frontend_EnterQuest_Completed_rec_ef51.uasset
 
+[ST_VoiceLines/493F19C247400A23A12E85AD4C1D207D]
+I got a plan. If we recover the evidence against the tubes management before they get to it, we might get them off our backs once and for all.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/Dialogue_Celeste_Quests_Frontend_EnterQuest_Quest_Turnabout_New_rec_3a8a.uasset
+
 [ST_VoiceLines/4C61447249F1DC878E4B8C87D7764DDE]
 Don’t ask me how I lost them—I set them down, got distracted, and only realised I didn’t have them anymore when I got back here. People always tell me I shouldn’t bring my journals topside, but that’s where all the best ideas and musings happen!
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/Dialogue_Celeste_Quests_Frontend_EnterQuest_Quest_CelestesJournals_Accepted_rec_858a.uasset
@@ -283,10 +287,6 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/
 [ST_VoiceLines/765A4A75427B1347EAF6CA82015E4037]
 There’s an old memorial for the people we lost.  I’d like you to drop by, make sure it’s all still standing. Maybe it’ll all make more sense once you’ve seen it yourself.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/Dialogue_Celeste_Quests_Frontend_AcceptQuest_Quest_KeepingTheMemory_rec_b441.uasset
-
-[ST_VoiceLines/7A620CA3401F94B7D6A238BA6993A35D]
-I got a plan. If we recover the evidence against the OTTM before they get to it, we might get them off our backs once and for all.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/Dialogue_Celeste_Quests_Frontend_EnterQuest_Quest_Turnabout_New_rec_3a8a.uasset
 
 [ST_VoiceLines/7B392CBB48BD67D9583C1CAFCC16E57B]
 …So no plans, then. Shame. Still, you didn’t come back empty-handed. I’m grateful. I’ll make sure this ends up where it should be.
@@ -643,3 +643,9 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/
 [ST_VoiceLines/FF89434D49CBD865CF6074B4B1C889FA]
 Be on the lookout for that trap, Raider. It looks... Just as high-voltage as you'd imagine.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Any/Dialogue_Celeste_Quests_Any_SessionSpawn_Quest_StraightRecord_rec_e07c.uasset
+
+Historical recordings retained from earlier exports:
+
+[ST_VoiceLines/7A620CA3401F94B7D6A238BA6993A35D]
+I got a plan. If we recover the evidence against the OTTM before they get to it, we might get them off our backs once and for all.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_Quests/Frontend/Dialogue_Celeste_Quests_Frontend_EnterQuest_Quest_Turnabout_New_rec_3a8a.uasset

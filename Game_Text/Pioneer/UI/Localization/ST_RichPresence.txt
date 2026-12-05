@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.8.0 — English
 ST_RichPresence
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_RICH_PRESENCE_ELSEWHERE]
 Online Elsewhere
@@ -82,6 +82,9 @@ In: Trials
 
 [ID_RICH_PRESENCE_IN_PARTY_NOT_READY]
 Not Ready
+
+[ID_RICH_PRESENCE_IN_PARTY_PLR]
+PLR
 
 [ID_RICH_PRESENCE_IN_PARTY_QUESTS]
 In: Quests

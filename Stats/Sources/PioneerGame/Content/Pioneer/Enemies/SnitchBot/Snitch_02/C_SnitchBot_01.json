@@ -479,7 +479,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_LightDroneCollision_Small_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_LightDroneCollision_Small.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -488,8 +487,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -503,7 +501,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_LightDroneCollision_Medium_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_LightDroneCollision_Medium.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -512,8 +509,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -527,7 +523,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_LightDroneCollision_VerySmall_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_LightDroneCollision_VerySmall.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -536,8 +531,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -551,7 +545,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_LightDroneCollision_Heavy_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_LightDroneCollision_Heavy.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -560,8 +553,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -575,7 +567,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_LightDroneCollision_VeryHeavy_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_LightDroneCollision_VeryHeavy.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -584,8 +575,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         }
       ]
@@ -1012,6 +1002,10 @@
       "AgentSize": {
         "AssetPathName": "/Script/Angelscript.EmbarkHpaAgentSize_Large",
         "SubPathString": ""
+      },
+      "MovementSettings": {
+        "ObjectName": "HoverMovementSettings'DA_Legacy_HoverMovementSettings'",
+        "ObjectPath": "/Game/Pioneer/Enemies/Shared/Movement/DA_Legacy_HoverMovementSettings.0"
       },
       "DestroyedThrusterUnstableFactor": 0.1,
       "bOmniDirectional": true,

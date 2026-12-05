@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_ITEMNAMES
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_ITEMDISPLAYTAGS_GEIGER_COUNTER]
 Geiger Counter
@@ -127,6 +127,12 @@ Bicycle Pump
 
 [ID_ITEMNAMES_BISON_DRIVER]
 Leaper Pulse Unit
+
+[ID_ITEMNAMES_BLIZZARD_KEY_ITEM]
+Blizzard Item placeholder
+
+[ID_ITEMNAMES_BLIZZARD_KEY_ITEM_EXPIRED]
+Blizzard Expired Item placeholder
 
 [ID_ITEMNAMES_BLOATED_TUNA_CAN]
 Bloated Tuna Can

@@ -19,6 +19,7 @@
 | Configured fire rate (RPM) | 175 |
 | RPM interval (s) | 0.3429 |
 | Magazine | 10 |
+| Item config weight (kg) | 6 |
 | Input-buffer window (s) | 0.01 |
 | Reload stat (s) | 3.13 |
 | Firing mode | Semi-auto |

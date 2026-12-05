@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.8.0 — English
 ST_MapCondition
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_ARCOPERATION]
 ARC Operation
@@ -26,6 +26,21 @@ Unusual bird activity has been reported around the chimneys on Buried City’s r
 [ID_MAPCONDITION_BIRD_CITY_DESCALT2]
 Unusual bird activity has been reported around Buried City. Raiders are encouraged to investigate.
 
+[ID_MAPCONDITION_BLIZZARD]
+Snowblind
+
+[ID_MAPCONDITION_BLIZZARD_ALT1]
+Blizzard
+
+[ID_MAPCONDITION_BLIZZARD_ALT2]
+Whiteout
+
+[ID_MAPCONDITION_BLIZZARD_DESC]
+A blizzard is severely reducing visibility. Valuable loot is hidden in the snow.
+
+[ID_MAPCONDITION_BLIZZARD_DESC_ALT1]
+A blizzard has broken the entrances to the Snow Huts, locking valuable loot inside. Override keys are buried in the snow.
+
 [ID_MAPCONDITION_BULLETPOINT_ACTIVATEAIRPURIFIERS]
 Activate Air Purifiers
 
@@ -35,8 +50,23 @@ Activate Rooftop Antennas
 [ID_MAPCONDITION_BULLETPOINT_ALLRETURNPOINTSUNLOCK]
 Return Points unlock after some time
 
+[ID_MAPCONDITION_BULLETPOINT_ARCDEFENDSFALLENEMPEROR]
+ARC enemies defend Fallen Emperor
+
+[ID_MAPCONDITION_BULLETPOINT_ARCMOREAGGRESSIVE]
+ARC is more aggressive
+
 [ID_MAPCONDITION_BULLETPOINT_ARCPAYLOADS]
 ARC Repair Shipments land regularly
+
+[ID_MAPCONDITION_BULLETPOINT_ARCTARGETSDOWNED]
+ARC targets downed Raiders
+
+[ID_MAPCONDITION_BULLETPOINT_ARCTARGETSDOWNED_ALT1]
+ARC continues targeting downed Raiders
+
+[ID_MAPCONDITION_BULLETPOINT_BLIZZARDINGWINDS]
+Blizzarding winds
 
 [ID_MAPCONDITION_BULLETPOINT_BURIEDMINES]
 Buried Mines
@@ -46,6 +76,9 @@ Buried Valuables
 
 [ID_MAPCONDITION_BULLETPOINT_CALIBRATIONSOCKETS]
 Emperor Beacon Sockets are revealed on wreckages
+
+[ID_MAPCONDITION_BULLETPOINT_CANDLEBERRIES]
+More Candleberries
 
 [ID_MAPCONDITION_BULLETPOINT_COLD]
 Damaging cold
@@ -134,8 +167,32 @@ Fewer active Return Points
 [ID_MAPCONDITION_BULLETPOINT_LIGHTINGSTRIKES]
 Lightning strikes
 
+[ID_MAPCONDITION_BULLETPOINT_LIMITEDVISIBILITY]
+Limited visibility
+
+[ID_MAPCONDITION_BULLETPOINT_LOOTINSNOW]
+Valuable loot buried in the snow
+
+[ID_MAPCONDITION_BULLETPOINT_LOOTINSNOW_ALT1]
+More loot buried in the snow
+
 [ID_MAPCONDITION_BULLETPOINT_LOWERTHREATARC]
 Lower-threat ARC
+
+[ID_MAPCONDITION_BULLETPOINT_MAPFOGOFWAR]
+Map obscured by fog of war
+
+[ID_MAPCONDITION_BULLETPOINT_MAPFOGOFWAR_ALT1]
+Limited map visibility
+
+[ID_MAPCONDITION_BULLETPOINT_MATRIARCHDEFENDSFALLENEMPEROR]
+Matriarch defends Fallen Emperor
+
+[ID_MAPCONDITION_BULLETPOINT_MOREFROZENDOORS]
+More doors are frozen
+
+[ID_MAPCONDITION_BULLETPOINT_MOREFROZENDOORS_ALT1]
+More frozen doors
 
 [ID_MAPCONDITION_BULLETPOINT_MULTIPLEMATRIARCHS]
 Multiple Matriarchs
@@ -155,6 +212,9 @@ No active locked doors
 [ID_MAPCONDITION_BULLETPOINT_ONERETURNPOINTUNLOCK]
 One Return Point unlocks after some time
 
+[ID_MAPCONDITION_BULLETPOINT_QUEENDEFENDSFALLENEMPEROR]
+Queen defends Fallen Emperor
+
 [ID_MAPCONDITION_BULLETPOINT_QUEENSANDMATRIARCHS]
 Both Queens and Matriarchs
 
@@ -169,6 +229,18 @@ Retrieve data from the bunker
 
 [ID_MAPCONDITION_BULLETPOINT_SECURITYCODES]
 Collect Security Codes
+
+[ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY]
+Snow Hut Overrides buried in the snow
+
+[ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT1]
+Snow Hut Overrides buried in Snow Piles
+
+[ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT2]
+Snow Hut Overrides found with Mountaineer’s Detector
+
+[ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOT]
+Valuable loot inside Snow Huts
 
 [ID_MAPCONDITION_BULLETPOINT_UNLOCKGATE]
 Unlock Outer Gate

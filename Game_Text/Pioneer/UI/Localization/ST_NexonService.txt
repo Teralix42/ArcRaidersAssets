@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_NexonService
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_NEXONSERVICE_DISCONNECT_GUSS]
 Failed to connect to the server.
@@ -33,8 +33,10 @@ Nexon purchased items cannot be claimed with [Claim All]. Please claim them indi
 Failed to claim the purchased item.
 
 [ID_NEXONSERVICE_MESSAGE_PURCHASED_PRODUCT_BODY]
-Your item has arrived. Press [Confirm Purchase] to claim it.
-
+Your item has arrived. Press [Confirm Purchase] to claim it.
+
+
+
 You may cancel within 7 days of purchase.
 
 [ID_NEXONSERVICE_MESSAGE_PURCHASED_PRODUCT_BODY_ITEMTITLE]
@@ -80,7 +82,8 @@ DAY {0}
 PC Café Event
 
 [ID_NEXONSERVICE_PCCAFE_EVENT_ATTENDANCE_SCREEN_INFO]
-Check-in resets daily at 00:00.
+Check-in resets daily at 00:00.
+
 Check in at a PC Café and claim your rewards before the event ends.
 
 [ID_NEXONSERVICE_PCCAFE_EVENT_ATTENDANCE_TAB_NAME]
@@ -92,11 +95,18 @@ Claimed
 [ID_NEXONSERVICE_PCCAFE_EVENT_CLAIM_REWARD]
 Claim Reward
 
+[ID_NEXONSERVICE_PCCAFE_EVENT_CONNECTION_VERIFICATION_DELAYED]
+Reward Claim Delayed
+
+[ID_NEXONSERVICE_PCCAFE_EVENT_CONNECTION_VERIFICATION_DELAYED_DESC]
+Couldn’t claim your reward. Please try again in a moment.
+
 [ID_NEXONSERVICE_PCCAFE_EVENT_DAILYMISSION_TAB_NAME]
 PC Café Event
 
 [ID_NEXONSERVICE_PCCAFE_EVENT_DAILY_MISSION_SCREEN_INFO]
-Unclaimed rewards reset daily at 00:00.
+Unclaimed rewards reset daily at 00:00.
+
 Claim them on the same day you complete the mission.
 
 [ID_NEXONSERVICE_PCCAFE_EVENT_DATE_CHANGED]
@@ -202,7 +212,8 @@ Reward unavailable. Close this window to refresh the event screen.
 Pending Claim
 
 [ID_NEXONSERVICE_PURCHASE_CONFIRM_MESSAGE]
-Do you want to confirm this purchase?
+Do you want to confirm this purchase?
+
 Once confirmed, this purchase cannot be canceled.
 
 [ID_NEXONSERVICE_RATINGSCREEN_BODY]
@@ -227,7 +238,8 @@ Purchase completed. You can check the item in your Inbox.
 Please agree to the Terms of Service to continue.
 
 [ID_NEXONSERVICE_WITHDRAW_CONFIRM_MESSAGE]
-Do you want to cancel this purchase?
+Do you want to cancel this purchase?
+
 If you cancel, the item will no longer be available.
 
 [ID_NEXON_SERVICE_NEXON]

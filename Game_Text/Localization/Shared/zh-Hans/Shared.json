@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}天",
     "ID_FORMAT_SHORT_HOURS": "{0}小时",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0}百万",
     "ID_FORMAT_SHORT_MONTHS": "{0}米",
     "ID_FORMAT_SHORT_WEEKS": "{0}周"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS帧生成",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS帧生成可以利用AI渲染更多帧，进而提升帧率。2X需要GeForce RTX 40系及以上显卡，3X和4X需要GeForce RTX 50系显卡。\r\n\r\n该功能将自动开启NVIDIA Reflex低延迟模式，同时禁用垂直同步。",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS帧生成可以利用AI渲染更多帧，进而提升帧率。2X需要GeForce RTX 40系及以上显卡，更高的倍率以及“动态”模式则需要GeForce RTX 50系及以上显卡。\n\n该功能将自动启用NVIDIA Reflex低延迟模式，同时禁用垂直同步。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "NVIDIA DLSS帧生成技术无法与NVIDIA Reflex帧扭曲技术同时使用。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "使用NVIDIA DLSS帧生成技术需要在Windows图形设置中启用“硬件加速GPU调度”。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "NVIDIA DLSS帧生成需要重启游戏才能生效。",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "明日更新",
     "ID_TIME_DAYS": "{0}日",
     "ID_TIME_HOURS": "{0}小时",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "剩余{0}",
     "ID_TIME_MINUTES_SHORT": "{0}分钟",
     "ID_TIME_MONTHS": "{0}月",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=天, one=天, few=天, many=天, other=天)"

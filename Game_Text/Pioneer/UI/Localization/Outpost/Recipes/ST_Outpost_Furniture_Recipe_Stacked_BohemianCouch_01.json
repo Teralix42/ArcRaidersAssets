@@ -1,0 +1,16 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_Outpost_Furniture_Recipe_Stacked_BohemianCouch_01",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Pioneer/UI/Localization/Outpost/Recipes/ST_Outpost_Furniture_Recipe_Stacked_BohemianCouch_01",
+    "StringTable": {
+      "TableNamespace": "ST_Outpost_Furniture_Recipes",
+      "KeysToEntries": {
+        "ID_OUTPOST_FURNITURE_RECIPE_STACKED_BOHEMIANCOUCH_01": "Stacked BohemianCouch 01"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

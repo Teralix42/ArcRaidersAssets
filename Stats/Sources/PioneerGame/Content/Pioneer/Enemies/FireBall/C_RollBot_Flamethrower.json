@@ -173,7 +173,7 @@
   {
     "Type": "C_RollBot_Flamethrower_C",
     "Name": "Default__C_RollBot_Flamethrower_C",
-    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/FireBall/C_RollBot_Flamethrower.C_RollBot_Flamethrower_C'",
     "Package": "/Game/Pioneer/Enemies/FireBall/C_RollBot_Flamethrower",
     "Template": {
@@ -261,7 +261,8 @@
         "Quest.Groups.Enemies.AllARC",
         "Quest.Groups.Enemies.Ground",
         "Quest.Groups.Enemies.Tick&Fireball&Pop",
-        "Quest.Groups.Enemies.Armored"
+        "Quest.Groups.Enemies.Armored",
+        "Quest.Groups.Enemies.ARCDealingFireDamage"
       ],
       "ScriptInputComponent": {
         "ObjectName": "InputComponent'Default__C_RollBot_Flamethrower_C:ScriptInputComponent'",
@@ -739,78 +740,6 @@
       ],
       "CollisionEffects": [
         {
-          "Key": "EConstructableCollisionType::VerySmall",
-          "Value": {
-            "Effect": {
-              "ObjectName": "BlueprintGeneratedClass'GE_HeavyDroneCollision_VerySmall_C'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GE_HeavyDroneCollision_VerySmall.0"
-            },
-            "TargetType": {
-              "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_VerySmall_C'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_VerySmall.0"
-            },
-            "bSelfDamage": false,
-            "bCreateShockwave": false,
-            "Shockwave": {
-              "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
-              "Force": 10000000.0,
-              "ForceMagnitude": "EForceMagnitude::Medium",
-              "Radius": 1000.0,
-              "ForceMagnitudeRadius": "EForceMagnitude::Medium",
-              "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
-          }
-        },
-        {
-          "Key": "EConstructableCollisionType::Small",
-          "Value": {
-            "Effect": {
-              "ObjectName": "BlueprintGeneratedClass'GE_HeavyDroneCollision_Small_C'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GE_HeavyDroneCollision_Small.0"
-            },
-            "TargetType": {
-              "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_Small_C'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_Small.0"
-            },
-            "bSelfDamage": false,
-            "bCreateShockwave": false,
-            "Shockwave": {
-              "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
-              "Force": 10000000.0,
-              "ForceMagnitude": "EForceMagnitude::Medium",
-              "Radius": 1000.0,
-              "ForceMagnitudeRadius": "EForceMagnitude::Medium",
-              "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
-          }
-        },
-        {
-          "Key": "EConstructableCollisionType::Medium",
-          "Value": {
-            "Effect": {
-              "ObjectName": "BlueprintGeneratedClass'GE_HeavyDroneCollision_Medium_C'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GE_HeavyDroneCollision_Medium.0"
-            },
-            "TargetType": {
-              "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_Medium_C'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_Medium.0"
-            },
-            "bSelfDamage": false,
-            "bCreateShockwave": false,
-            "Shockwave": {
-              "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
-              "Force": 10000000.0,
-              "ForceMagnitude": "EForceMagnitude::Medium",
-              "Radius": 1000.0,
-              "ForceMagnitudeRadius": "EForceMagnitude::Medium",
-              "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
-          }
-        },
-        {
           "Key": "EConstructableCollisionType::Heavy",
           "Value": {
             "Effect": {
@@ -821,7 +750,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_Heavy_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_Heavy.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": true,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -830,8 +758,7 @@
               "Radius": 500.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -845,7 +772,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_VeryHeavy_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_VeryHeavy.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": true,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -854,8 +780,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         }
       ]

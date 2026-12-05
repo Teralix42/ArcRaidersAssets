@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_PurchasableOffers
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_PURCHASABLEOFFER_ANTLER_SHAMAN_SKIN_NAME]
 Bonecrown
@@ -713,6 +713,12 @@ Worn Burletta
 [ID_PURCHASABLE_BUNDLE_EMOTES]
 Emotes Set
 
+[ID_PURCHASABLE_BUNDLE_STENCILPARTSSET]
+Stencil Parts Set
+
+[ID_PURCHASABLE_BUNDLE_STENCILPARTSSET_DESC]
+A set of 50 stencil parts.
+
 [ID_PURCHASABLE_BUNDLE_THEAERONAUTSET]
 The Aeronaut Set
 
@@ -742,6 +748,9 @@ The Carrion Set
 
 [ID_PURCHASABLE_BUNDLE_THECARRIONSET_DESC]
 Pick the field clean before the next Raider does. The Carrion dons a stitched mask and a coat gone stiff with grime, always prowling the brush for their next target.
+
+[ID_PURCHASABLE_BUNDLE_THECATTIVOSET]
+The Cattivo Set
 
 [ID_PURCHASABLE_BUNDLE_THEDWELLERSET]
 The Dweller Set
@@ -779,6 +788,9 @@ The Roamer Set
 [ID_PURCHASABLE_BUNDLE_THELOOMERSET_DESC]
 Built from reclaimed technology and weathered materials, this suit belongs to those who roam the surface without fear. For the Raider who sees value where others see ruins, living not against the world, but alongside its new rhythms.
 
+[ID_PURCHASABLE_BUNDLE_THENESSUNOSET]
+The Nessuno Set
+
 [ID_PURCHASABLE_BUNDLE_THENIGHTRUNNERSET]
 The Azimuth Set
 
@@ -796,6 +808,18 @@ The Deadwire Set
 
 [ID_PURCHASABLE_BUNDLE_THEOUTLANDERSET_DESC]
 Honor the souls of the fallen. A skull masks the Deadwire's hollow eyes, wires running from a scavenged chestplate into a torn tunic.
+
+[ID_PURCHASABLE_BUNDLE_THEOUTLAWSET]
+The Outlaw Set
+
+[ID_PURCHASABLE_BUNDLE_THEOUTLAWSET_DESC]
+Ride in like an old frontier bandit. This sunbleached scout prowls the land on the hunt for his next target.
+
+[ID_PURCHASABLE_BUNDLE_THEOUTLAWSTENCILSET]
+The Outlaw Stencil Set
+
+[ID_PURCHASABLE_BUNDLE_THEOUTLAWSTENCILSET_DESC]
+Gunsling your way through the wild Rust Belt frontier with stencils for the Anvil, Bantam, and Tempest.
 
 [ID_PURCHASABLE_BUNDLE_THEPATCHERSET]
 The Anchor Set

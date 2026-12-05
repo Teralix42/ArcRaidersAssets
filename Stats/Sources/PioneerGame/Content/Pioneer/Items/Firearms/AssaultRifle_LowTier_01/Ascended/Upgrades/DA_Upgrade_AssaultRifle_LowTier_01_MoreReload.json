@@ -8,8 +8,8 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_LowTier_01_DrumMag'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_LowTier_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_LowTier_01_DrumMag.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_LowTier_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_LowTier_01_DrumMag.DA_Upgrade_AssaultRifle_LowTier_01_DrumMag",
+          "SubPathString": ""
         }
       ],
       "WeaponMod": {

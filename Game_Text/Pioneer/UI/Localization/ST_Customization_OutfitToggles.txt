@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_Customization_OutfitToggles
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_OUTFITTOGGLES_BAG]
 Bag
@@ -140,6 +140,9 @@ Color
 [ID_OUTFITTOGGLE_COMPRESSOROFF]
 Compressor Off
 
+[ID_OUTFITTOGGLE_CROSSBODY]
+Crossbody Bag
+
 [ID_OUTFITTOGGLE_CROSSBODYBELT]
 Cross-body Belt
 
@@ -154,6 +157,9 @@ Epaulette
 
 [ID_OUTFITTOGGLE_EXOARM]
 Exo Arm
+
+[ID_OUTFITTOGGLE_EYEPATCH]
+Eyepatch
 
 [ID_OUTFITTOGGLE_FACECOVERING]
 Face Covering
@@ -186,7 +192,7 @@ Gas Mask
 Gauge Box
 
 [ID_OUTFITTOGGLE_GAUNTLET]
-Guantlet
+Gauntlet
 
 [ID_OUTFITTOGGLE_GAUNTLETOFF]
 Gauntlet Off
@@ -305,6 +311,9 @@ Mouth Piece Off
 [ID_OUTFITTOGGLE_NECKLACE]
 Necklace
 
+[ID_OUTFITTOGGLE_NECKTUBE]
+Neck Tube
+
 [ID_OUTFITTOGGLE_NET]
 Net
 
@@ -377,6 +386,9 @@ Only Helmet
 [ID_OUTFITTOGGLE_ONLYRESPIRATOR]
 Only Respirator
 
+[ID_OUTFITTOGGLE_ONLYSTRAP]
+Only Strap
+
 [ID_OUTFITTOGGLE_OPEN]
 Open
 
@@ -404,6 +416,9 @@ Pauldron
 [ID_OUTFITTOGGLE_PIPEWRENCH]
 Pipewrench
 
+[ID_OUTFITTOGGLE_POUCH]
+Pouch
+
 [ID_OUTFITTOGGLE_PROSTHETIC]
 Prosthetic
 
@@ -421,6 +436,9 @@ Rebreather
 
 [ID_OUTFITTOGGLE_REINFORCEDPANTS]
 Reinforced Pants
+
+[ID_OUTFITTOGGLE_RESPIRATOR]
+Respirator
 
 [ID_OUTFITTOGGLE_ROPE]
 Rope

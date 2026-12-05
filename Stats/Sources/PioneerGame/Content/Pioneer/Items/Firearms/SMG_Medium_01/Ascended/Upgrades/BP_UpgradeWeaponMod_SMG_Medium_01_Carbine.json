@@ -39,17 +39,25 @@
   {
     "Type": "BP_UpgradeWeaponMod_SMG_Medium_01_Carbine_C",
     "Name": "Default__BP_UpgradeWeaponMod_SMG_Medium_01_Carbine_C",
-    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Items/Firearms/SMG_Medium_01/Ascended/Upgrades/BP_UpgradeWeaponMod_SMG_Medium_01_Carbine.BP_UpgradeWeaponMod_SMG_Medium_01_Carbine_C'",
     "Package": "/Game/Pioneer/Items/Firearms/SMG_Medium_01/Ascended/Upgrades/BP_UpgradeWeaponMod_SMG_Medium_01_Carbine",
     "Properties": {
       "ModData": {
+        "StatModifiers": {
+          "ObjectName": "WeaponStatModifierSet'DA_StatModifiers_SMG_Medium_01_Carbine'",
+          "ObjectPath": "/Game/Pioneer/Items/Firearms/SMG_Medium_01/Ascended/Upgrades/DA_StatModifiers_SMG_Medium_01_Carbine.0"
+        },
+        "bHasGeneratedBakedModifiers": true,
         "BakedModifiersDelta": {
           "FireRate": {
             "AddMultiply": 0.9
           },
           "ZoomRecoilGainMultiplier": {
             "AddMultiply": 0.5
+          },
+          "FireDispersionMax": {
+            "AddMultiply": 0.8
           },
           "FireDispersionGain": {
             "AddMultiply": 0.8
@@ -63,7 +71,7 @@
           "UnequipTime": {
             "Add": 0.2
           },
-          "BitMask": 1598468
+          "BitMask": 1602564
         }
       }
     }

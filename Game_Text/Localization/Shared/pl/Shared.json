@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}d",
     "ID_FORMAT_SHORT_HOURS": "{0}g",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0} mln",
     "ID_FORMAT_SHORT_MONTHS": "{0} mies.",
     "ID_FORMAT_SHORT_WEEKS": "{0}t"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "Generowanie klatek NVIDIA DLSS",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "Generowanie klatek NVIDIA DLSS zwiększa liczbę klatek na sekundę przez użyciu sztucznej inteligencji w celu renderowania dodatkowych klatek. Ustawienie 2x wymaga karty graficznej GeForce RTX serii 40 lub nowszej, a ustawienie 3x i 4x wymaga karty graficznej GeForce RTX serii 50.\r\n\r\nTa funkcja automatycznie włącza funkcję NVIDIA Reflex z niskim opóźnieniem i wyłącza synchronizację pionową.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "Generowanie klatek NVIDIA DLSS zwiększa liczbę klatek na sekundę przez użycie sztucznej inteligencji w celu renderowania dodatkowych klatek. Ustawienie 2x wymaga karty graficznej GeForce RTX serii 40 lub nowszej, a wyższe ustawienie i tryb dynamiczny wymagają karty graficznej GeForce RTX serii 50 lub nowszej.\n\nTa funkcja automatycznie włącza funkcję NVIDIA Reflex z niskim opóźnieniem i wyłącza synchronizację pionową.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "Nie można korzystać równocześnie z funkcji NVIDIA Reflex Frame Warp i z funkcji generowania klatek NVIDIA DLSS.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "Do korzystania z funkcji generowania klatek NVIDIA DLSS wymagane jest włączenie opcji „Planowanie przyspieszanego sprzętowo procesora GPU” w ustawieniach graficznych systemu Windows.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "Włączenie generowania klatek NVIDIA DLSS wymaga ponownego uruchomienia aplikacji, by zmiany zostały zastosowane.",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Aktualizacja: jutro",
     "ID_TIME_DAYS": "{0} dni",
     "ID_TIME_HOURS": "{0} godz.",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "Zostało {0}",
     "ID_TIME_MINUTES_SHORT": "{0} min",
     "ID_TIME_MONTHS": "{0} mies.",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=dni, one=dzień, few=dni, many=dni, other=dni)"

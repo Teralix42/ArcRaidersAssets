@@ -8,28 +8,28 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds.DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_SniperRifle_BoltAction_Medium_01_StraightBolt'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_StraightBolt.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_StraightBolt.DA_Upgrade_SniperRifle_BoltAction_Medium_01_StraightBolt",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint.DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint",
+          "SubPathString": ""
         }
       ],
       "IncompatibleNodeGroups": [
         {
           "Nodes": [
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds.DA_Upgrade_SniperRifle_BoltAction_Medium_01_TrackerRounds",
+              "SubPathString": ""
             },
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/SniperRifle_BoltAction_Medium_01/Ascended/Upgrades/DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint.DA_Upgrade_SniperRifle_BoltAction_Medium_01_AntiWeakPoint",
+              "SubPathString": ""
             }
           ]
         }

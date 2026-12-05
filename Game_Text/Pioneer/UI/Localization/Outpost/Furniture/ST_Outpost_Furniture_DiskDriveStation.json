@@ -1,0 +1,16 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_Outpost_Furniture_DiskDriveStation",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Pioneer/UI/Localization/Outpost/Furniture/ST_Outpost_Furniture_DiskDriveStation",
+    "StringTable": {
+      "TableNamespace": "ST_Outpost_Furniture",
+      "KeysToEntries": {
+        "ID_OUTPOST_FURNITURE_DISKDRIVESTATION": "DiskDriveStation"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

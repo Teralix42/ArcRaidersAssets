@@ -1,4 +1,4 @@
-ARC Raiders 2.2.0 — Tian Wen
+ARC Raiders 2.8.0 — Tian Wen
 
 [ST_VoiceLines/00B0DA354BCA9852017CA09E3F8AAED1]
 That works. I’ll spare you a thought when I’m snacking on my own homegrown food.
@@ -19,6 +19,10 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/
 [ST_VoiceLines/08D11E274069A8A0CEC011914FF4BF48]
 You’ve got the look of someone who actually pulled it off. Huh.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Completed_rec_dbed.uasset
+
+[ST_VoiceLines/0B8EEA3C4C38AA5032E595B2FFAFB306]
+I have another job. It’s.. about my mum. Those First Wave sites I sent you to before? I actually hoped you’d find something of my mother’s. She fought in the Raider resistance. It was a long shot; but now I've got an actual lead.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_MajorsFootlocker_New_rec_f4bb.uasset
 
 [ST_VoiceLines/0DCB3C864EBA739F5C87DF9661B3D210]
 Ever since we expanded the tunnels to the Blue Gate, some rare pieces have started appearing on the black market. Meanwhile, I'm stuck here peddling battered old Rattlers. If I don't find new supply lines, I'll be left in the dust.
@@ -168,10 +172,6 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/
 Any Burletta will do. Buy one, craft one, loot one. Just don’t be stupid and put your own modified Burletta in there, if you even have one.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_IndustrialEspionage_Accepted_rec_5300.uasset
 
-[ST_VoiceLines/58F28CAA4D5E514927D4E6BC7CF830E9]
-I have another job. It’s.. about my mom. Those First Wave sites I sent you to before? I actually hoped you’d find something of my mother’s. She fought in the Raider resistance. It was a long shot; but now I've got an actual lead.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_MajorsFootlocker_New_rec_f4bb.uasset
-
 [ST_VoiceLines/5E9FE0FF4E1F02D43798889FA3D319DC]
 If there’s one thing I’ve learned, it’s that locked doors tend to guard the tastiest hauls.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_BlueGateArmoredTransports_Accepted_rec_6126.uasset
@@ -223,10 +223,6 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/
 [ST_VoiceLines/7562C8174AE24F0D7C079FA1A8F2E186]
 About my mum’s things… You’ve already done a lot for me. I just want you to know that it’s okay if you don’t find it. Really.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_MajorsFootlocker_Accepted_rec_f88f.uasset
-
-[ST_VoiceLines/7950A18B4C8EB12D0BF48FA9D79BA814]
-All of Speranza is buzzing about Stella Montis right now, and I admit it’s caught my attention. Let the others sort out the whats and hows; I’m interested in the tech inside.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_StellaMontisIntroThree_New_rec_7d74.uasset
 
 [ST_VoiceLines/7A5843EB47494EE0F1AAD280D26B0573]
 Remember the fertilizer I asked you to get? I’d tell you to look out for planters, but you can probably just follow your nose.
@@ -576,6 +572,10 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Any/Dialo
 You sure know how to waste a second chance.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Accepted_rec_9589.uasset
 
+[ST_VoiceLines/FAFEC09D4ABBE9365EE1DEB042C4224E]
+All of Speranza is buzzing about Stella Montis right now, and I admit it’s caught my attention. Let the others sort out the what’s and how’s; I’m interested in the tech inside.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_StellaMontisIntroThree_New_rec_7d74.uasset
+
 [ST_VoiceLines/FCE9128B47B240AA57B4E89458E0F8F9]
 Raider. I need you for something. If you're up to it.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_New_rec_60c3.uasset
@@ -583,3 +583,13 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/
 [ST_VoiceLines/FDFE5CD94FD982F6E4644696D6E52EC2]
 You know I don’t do idle chatter. Finish the job.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Accepted_rec_6746.uasset
+
+Historical recordings retained from earlier exports:
+
+[ST_VoiceLines/58F28CAA4D5E514927D4E6BC7CF830E9]
+I have another job. It’s.. about my mom. Those First Wave sites I sent you to before? I actually hoped you’d find something of my mother’s. She fought in the Raider resistance. It was a long shot; but now I've got an actual lead.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_MajorsFootlocker_New_rec_f4bb.uasset
+
+[ST_VoiceLines/7950A18B4C8EB12D0BF48FA9D79BA814]
+All of Speranza is buzzing about Stella Montis right now, and I admit it’s caught my attention. Let the others sort out the whats and hows; I’m interested in the tech inside.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/TianWen_Quests/Frontend/Dialogue_TianWen_Quests_Frontend_EnterQuest_Quest_StellaMontisIntroThree_New_rec_7d74.uasset

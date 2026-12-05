@@ -124,7 +124,8 @@
         "ID_CUSTOMIZATION_CHARM_JOYSTICKCHARM": "Joystick",
         "ID_CUSTOMIZATION_CHARM_KEYBOARD": "Keyboard",
         "ID_CUSTOMIZATION_CHARM_JOYSTICKCORSAIR": "Joystick - Black Yellow",
-        "ID_CUSTOMIZATION_CHARM_COMPUTERMOUSEBLACKYELLOW": "Mouse - Black Yellow"
+        "ID_CUSTOMIZATION_CHARM_COMPUTERMOUSEBLACKYELLOW": "Mouse - Black Yellow",
+        "ID_CUSTOMIZATION_CHARM_PUMPOILER": "Pump Oiler"
       },
       "KeysToMetaData": {
         "ID_CUSTOMIZATION_CHARM_FISH": {
@@ -473,6 +474,9 @@
           "Status": "approved"
         },
         "ID_CUSTOMIZATION_CHARM_COMPUTERMOUSEBLACKYELLOW": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_CHARM_PUMPOILER": {
           "Status": "approved"
         }
       }

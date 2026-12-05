@@ -71,7 +71,13 @@
         "ID_ITEMSKINS_STATIONMASTER_UNLOCK_REQUIREMENT": "Requires learning the Common Blue Stencil",
         "ID_ITEMSKINS_BANSHEE_UNLOCK_REQUIREMENT": "Requires learning the Common Blue Stencil",
         "ID_ITEMSKINS_BANSHEE": "Common Blue",
-        "ID_ITEMSKINS_LABEL_STENCIL_APPLIED": "Stencil applied"
+        "ID_ITEMSKINS_LABEL_STENCIL_APPLIED": "Stencil applied",
+        "ID_ITEMSKINS_RELICTERRACOTTA": "Sundog",
+        "ID_ITEMSKINS_SHRINEVIRIDIAN": "Malocchio",
+        "ID_ITEMSKINS_GREASEDINDEX": "Taurus",
+        "ID_ITEMSKINS_RELICTERRACOTTA_UNLOCK_REQUIREMENT": "Requires learning the Sundog Stencil",
+        "ID_ITEMSKINS_SHRINEVIRIDIAN_UNLOCK_REQUIREMENT": "Requires learning the Malocchio Stencil",
+        "ID_ITEMSKINS_GREASEDINDEX_UNLOCK_REQUIREMENT": "Requires learning the Taurus Stencil"
       },
       "KeysToMetaData": {
         "ID_ITEMSKINS_STENCIL_ALREADY_APPLIED": {

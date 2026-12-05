@@ -8,12 +8,12 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_LowTier_01_MoreReload'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_LowTier_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_LowTier_01_MoreReload.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_LowTier_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_LowTier_01_MoreReload.DA_Upgrade_AssaultRifle_LowTier_01_MoreReload",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_LowTier_01_IncendiaryRounds'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_LowTier_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_LowTier_01_IncendiaryRounds.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_LowTier_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_LowTier_01_IncendiaryRounds.DA_Upgrade_AssaultRifle_LowTier_01_IncendiaryRounds",
+          "SubPathString": ""
         }
       ],
       "DisplayName": {

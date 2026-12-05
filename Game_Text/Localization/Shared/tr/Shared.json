@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}g",
     "ID_FORMAT_SHORT_HOURS": "{0}sa",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0} milyon",
     "ID_FORMAT_SHORT_MONTHS": "{0}a",
     "ID_FORMAT_SHORT_WEEKS": "{0}h"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS Kare Oluşturma",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS Kare Oluşturma yapay zekâ yardımıyla ek görüntüler oluşturarak kare hızını artırır. 2x özelliği için GeForce RTX 40 Serisi ve üzeri ekran kartı gerekirken 3x ve 4x için RTX 50 Serisi ekran kartı gerekir.\r\n\r\nBu özellik otomatikman NVIDIA Reflex Low Latency'yi etkinleştirir ve VSync'i devre dışı bırakır.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS Kare Oluşturma, yapay zekâ kullanarak ek kareler oluşturur ve böylece kare hızını artırır. 2X seçeneği GeForce RTX 40 Serisi ve üstünde desteklenirken daha üst seçenekler ile \"Dinamik\" modu yalnızca GeForce RTX 50 Serisi ve üstünde desteklenmektedir.\n\nBu özellik, otomatik olarak NVIDIA Reflex Düşük Gecikme'yi etkinleştirir ve dikey senkronizasyonu kapatır.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "NVIDIA DLSS Kare Oluşturma, NVIDIA Reflex Frame Warp ile birlikte kullanılamaz.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "NVIDIA DLSS Kare Oluşturma'yı açabilmek için Windows grafik ayarlarından \"Donanım Hızlandırmalı GPU Zamanlama\" seçeneğinin açılması gereklidir.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "NVIDIA DLSS Kare Oluşturma özelliğinin devreye girmesi için uygulamanın yeniden başlatılması gerekir.",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Yarın güncellenecek",
     "ID_TIME_DAYS": "{0} gün",
     "ID_TIME_HOURS": "{0} saat",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "{0} kaldı",
     "ID_TIME_MINUTES_SHORT": "{0} dk.",
     "ID_TIME_MONTHS": "{0} ay",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=gün, one=gün, few=gün, many=gün, other=gün)"

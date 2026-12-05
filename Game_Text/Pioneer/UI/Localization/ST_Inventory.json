@@ -223,7 +223,9 @@
         "ID_INVENTORY_ITEM_TOOLTIP_DESIGN_ADDED_COLLECTION": "A new design will be added to your collection.",
         "ID_INVENTORY_ITEM_TOOLTIP_STENCIL_ADDED_COLLECTION": "A new stencil will be added to your collection.",
         "ID_INVENTORY_ITEM_TOOLTIP_BLUEPRINT_ADDED_COLLECTION": "A new blueprint will be added to your collection.",
-        "ID_INVENTORY_ITEM_TOOLTIP_UNLOCK_ADDED_COLLECTION": "A new unlock will be added to your collection."
+        "ID_INVENTORY_ITEM_TOOLTIP_UNLOCK_ADDED_COLLECTION": "A new unlock will be added to your collection.",
+        "ID_INVENTORY_LEARN_RECIPE_NOTIF_TITLE_GAME": "Install Game",
+        "ID_INVENTORY_LEARN_RECIPE_NOTIF_BODY_GAME": "You'll spend the following resources to install this game:"
       },
       "KeysToMetaData": {
         "ID_INVENTORY_STASH_OVERFLOWING_EXPAND": {

@@ -39,14 +39,22 @@
   {
     "Type": "BP_UpgradeWeaponMod_HandCannon_SingleAction_01_XRounds_C",
     "Name": "Default__BP_UpgradeWeaponMod_HandCannon_SingleAction_01_XRounds_C",
-    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Items/Firearms/HandCannon_SingleAction_01/Ascended/Upgrades/BP_UpgradeWeaponMod_HandCannon_SingleAction_01_XRounds.BP_UpgradeWeaponMod_HandCannon_SingleAction_01_XRounds_C'",
     "Package": "/Game/Pioneer/Items/Firearms/HandCannon_SingleAction_01/Ascended/Upgrades/BP_UpgradeWeaponMod_HandCannon_SingleAction_01_XRounds",
     "Properties": {
       "ModData": {
+        "StatModifiers": {
+          "ObjectName": "WeaponStatModifierSet'DA_StatModifiers_HandCannon_SingleAction_01_XRounds'",
+          "ObjectPath": "/Game/Pioneer/Items/Firearms/HandCannon_SingleAction_01/Ascended/Upgrades/DA_StatModifiers_HandCannon_SingleAction_01_XRounds.0"
+        },
+        "bHasGeneratedBakedModifiers": true,
         "BakedModifiersDelta": {
           "PhysicalDamage": {
             "Add": 5.0
+          },
+          "CriticalDamageMultiplier": {
+            "Add": -0.25
           },
           "HorizontalRecoil": {
             "AddMultiply": 1.3
@@ -57,7 +65,7 @@
           "LaunchSpeed": {
             "AddMultiply": 0.5
           },
-          "BitMask": 131457
+          "BitMask": 131459
         }
       }
     }

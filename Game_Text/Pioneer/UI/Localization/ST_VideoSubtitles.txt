@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_VideoSubtitles
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_VIDEOSUB_EXPEDITIONDEPARTURE_0010]
 Hey, heard you're leaving!
@@ -19,6 +19,57 @@ Hey, who the hell is gonna look after
 
 [ID_VIDEOSUB_EXPEDITIONDEPARTURE_0060]
 that damn chicken, huh?
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_010]
+You heading to Speranza after this?
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_020]
+I’d cross the Rust Belt naked for that much free food. Of course I’m going.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_020_ALT]
+Free food? Of course I’m going.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_030]
+It sounds like a tea kettle in there. Is that normal?
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_040]
+How long you been working here, man? Definitely not normal. It was like this when I got in this morning.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_050]
+You think they’re overworking the pipes getting ready for the dinner?
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_060]
+That’s the theory I’m going to go with. Because anything else would keep me here all day, and I’m hungry.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_070]
+Cheers to that.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_080]
+Shani, up, up! No, a little more down.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_090]
+Up and down are opposites. You can’t have both at the same time. Careful, you’re going to drop it!
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_100]
+I think we executed that seamlessly.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_110]
+Living in delusion isn’t a great trait in a leader, you know.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_120]
+I wish I was a little more delusional.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_130]
+You worried the contradas won’t be able to hold hands and sing along?
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_140]
+A little. But I’ll make them. They will enjoy themselves, by force.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_150]
+Yes. That’s… famously how fun goes.
+
+[ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_160]
+Oh, be quiet and sit down. It’s time to see the gift I got you.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0010]
 You called for me.
@@ -45,7 +96,7 @@ I’m not interested.
 The northern route is suicide this time of year.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0090]
-This one's different.
+This one is different.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0100]
 There’s a high chance of some rare tech.
@@ -72,13 +123,13 @@ Up north.
 According to who?
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0180]
-Three separate scouting parties..
+Three separate scouting parties...
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0190]
 before they vanished.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0200]
-Ah.Dead witnesses.
+Dead witnesses.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0210]
 Very convincing.
@@ -87,16 +138,16 @@ Very convincing.
 One of the big walkers is down.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0230]
-Wait, what do you mean, down?
+What do you mean, down?
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0240]
 An Emperor?
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0250]
-Swarms of ARC are headed there.
+Swarms of ARC are already headed there,
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0260]
-We need to beat them to it.
+So we've got to beat them to it.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0270]
 You’re not selling this well.
@@ -114,7 +165,7 @@ It sounds like a death trap.
 It might be.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0320]
-I trust you’re competent enough to handle it.
+But I trust you’re competent enough to handle it.
 
 [ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0330]
 Was that supposed to be a compliment?

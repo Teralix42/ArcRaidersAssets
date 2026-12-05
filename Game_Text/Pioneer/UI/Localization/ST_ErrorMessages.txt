@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_ErrorMessages
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_ERRORMESSAGES_ACCOUNT_BLOCKED]
 ACCOUNT BLOCKED
@@ -30,11 +30,13 @@ You need to change your crossplay settings to matchmake together with your party
 Required setting: {0}
 
 [ID_ERROR_MATCHMAKING_PREREQUISITE_SUSPENDED_PERMANENT]
-Your account has been permanently suspended for behavior that violates our code of conduct.
+Your account has been permanently suspended for behavior that violates our code of conduct.
+
 Due to the severity of your violation, access to your account will not be restored.
 
 [ID_ERROR_MATCHMAKING_PREREQUISITE_SUSPENDED_TEMPORARY]
-Your account has been temporarily suspended for behavior that violates our code of conduct.
+Your account has been temporarily suspended for behavior that violates our code of conduct.
+
 Your access will be restored: {0}.
 
 [ID_ERROR_MATCHMAKING_PREREQUISITE_SUSPENDED_UNKNOWN]
@@ -42,6 +44,39 @@ Your account has been suspended for behavior that violates our code of conduct.
 
 [ID_ERROR_MATCHMAKING_PREREQUISITE_TITLE]
 Account suspended
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION]
+Your purchase could not be completed because the Steam Overlay is currently disabled.
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION_ALT1]
+We could not complete your purchase as Steam Overlay is currently disabled.
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION_ALT2]
+Store purchases cannot be completed while the Steam Overlay is disabled.
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER]
+Steam Overlay disabled
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER_ALT1]
+Steam Overlay currently disabled
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER_GENERIC]
+Purchase Error
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_FULL]
+Go to Steam / Settings / In Game and make sure you have the "Enable the Steam Overlay while in-game" option enabled. You then have to restart the game.
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_SHORT]
+Please enable the Steam Overlay in your Steam Settings.
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_SHORT_ALT]
+Please enable the Steam Overlay in your Steam Settings and restart the game.
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_NOTE]
+Some Store content cannot be displayed.
+
+[ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_NOTE_ALT1]
+We currently cannot display this content as Steam Overlay is disabled.
 
 [ID_ERROR_NETWORK_FAILURE]
 Network connection has failed

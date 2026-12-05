@@ -455,7 +455,7 @@
         "ID_OPTION_CAMERA_GRAIN": "Camera Grain",
         "ID_OPTION_CAMERA_GRAIN_DESCRIPTION": "Adds a subtle grain effect to the camera view.",
         "ID_OPTION_CAMERA_BOB": "Camera Bob",
-        "ID_OPTION_CAMERA_BOB_DESCRIPTION": "Adds a subtle bobbing movement to the camera while moving.",
+        "ID_OPTION_CAMERA_BOB_DESCRIPTION": "The front facing camera will have a slight bobbing movement while moving.",
         "ID_OPTION_CAMERA_SWAY_BOUNCE": "Camera Sway",
         "ID_OPTION_CAMERA_SWAY_BOUNCE_DESCRIPTION": "Adds a subtle sway movement to the camera while moving.",
         "ID_OPTION_CAMERA_PICTURES_SAVED_PATH": "Camera photos are saved in: {0}",
@@ -474,7 +474,11 @@
         "ID_OPTION_CROSSPLAY_DESCRIPTION_TIME_ADDITION_ALT": "Matchmaking time might be longer if Crossplay is not set to \"On\".",
         "ID_OPTION_CROSSPLAY_DESCRIPTION_TIME_ADDITION_ALT2": "Matchmaking time might be increased if your crossplay setting is {0} or {1}.",
         "ID_OPTION_CROSSPLAY_DESCRIPTION_TIME_ADDITION_ALT3": "If Crossplay is not set to \"On\", your matchmaking times might be longer.",
-        "ID_OPTION_CROSSPLAY_DESCRIPTION_ALT3": "Crossplay settings can not be changed during matchmaking, or if controlled by your system settings. If Crossplay is not set to \"On\", your matchmaking times might be longer."
+        "ID_OPTION_CROSSPLAY_DESCRIPTION_ALT3": "Crossplay settings can not be changed during matchmaking, or if controlled by your system settings. If Crossplay is not set to \"On\", your matchmaking times might be longer.",
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_FULL": "Crossplay settings determine which players you can be matched with.On: Match with players on all platforms. This usually results in the shortest matchmaking times.Other settings: Match only with players on certain platforms, depending on which platform you play on. Matchmaking might take longer.",
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART1": "Crossplay settings determine which players you can be matched with, based on your own and their hardware platform.",
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART2": "On: Match with players on all platforms. This often results in the shortest matchmaking times.",
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART3": "Other settings: Match only with players on certain platforms, depending on which platform you play on. Matchmaking might take longer."
       },
       "KeysToMetaData": {
         "ID_OPTION_GAMEPAD_FOV_SENSITIVITY_SCALING_SONY_CERT": {
@@ -2095,6 +2099,20 @@
           "Status": "approved"
         },
         "ID_OPTION_CROSSPLAY_ON": {
+          "Status": "approved"
+        },
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_FULL": {
+          "Note": "Description for Crossplay Settings on the side of the respective Setting. We're adding an option called \"Console-Only (BETA)\" which now results in this not being a binary choice anymore, so we describe this setting with \"On\" and \"Everything other than \"On\"\". This description aims to explain to players a bit better what this setting entails and what the implication on their experience is (matchmaking times). ",
+          "Status": "approved"
+        },
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART1": {
+          "Note": "As above but split up in 3 parts",
+          "Status": "approved"
+        },
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART2": {
+          "Status": "approved"
+        },
+        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART3": {
           "Status": "approved"
         }
       }

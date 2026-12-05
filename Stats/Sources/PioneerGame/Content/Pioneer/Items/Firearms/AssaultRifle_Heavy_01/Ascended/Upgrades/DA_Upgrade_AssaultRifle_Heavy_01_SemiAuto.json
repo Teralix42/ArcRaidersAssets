@@ -8,8 +8,8 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Heavy_01_XRounds'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_XRounds.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Heavy_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Heavy_01_XRounds.DA_Upgrade_AssaultRifle_Heavy_01_XRounds",
+          "SubPathString": ""
         }
       ],
       "WeaponMod": {

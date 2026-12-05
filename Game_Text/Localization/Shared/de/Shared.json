@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}T",
     "ID_FORMAT_SHORT_HOURS": "{0}S",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0} Mio.",
     "ID_FORMAT_SHORT_MONTHS": "{0} M",
     "ID_FORMAT_SHORT_WEEKS": "{0}W"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS Frame Generation",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS Frame Generation erhöht die Framerates mithilfe von KI zur Wiedergabe zusätzlicher Frames. 2x wird von einer Grafikkarte der GeForce RTX 40-Serie oder höher unterstützt, für 3x und 4x wird eine Grafikkarte der GeForce RTX 50-Serie benötigt.\r\n\r\nDurch diese Funktion wird NVIDIA Reflex Low Latency automatisch aktiviert und VSync deaktiviert.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS Frame Generation erhöht die Framerates mithilfe von KI zur Wiedergabe zusätzlicher Frames. 2x wird von einer Grafikkarte der GeForce RTX 40-Serie oder höher unterstützt, für höhere Multiplikatoren und den „Dynamic“-Modus wird eine Grafikkarte der GeForce RTX 50-Serie oder höher benötigt.\n\nDurch diese Funktion wird NVIDIA Reflex Low Latency automatisch aktiviert und VSync deaktiviert.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "NVIDIA DLSS Frame Generation kann nicht zusammen mit NVIDIA Reflex Frame Warp verwendet werden.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "NVIDIA DLSS Frame Generation erfordert die Aktivierung der hardwarebeschleunigten GPU-Planung in den Grafikeinstellungen von Windows.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "NVIDIA DLSS Frame Generation erfordert einen Neustart der Anwendung",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Wird morgen aktualisiert",
     "ID_TIME_DAYS": "{0} Tage",
     "ID_TIME_HOURS": "{0} Stunden",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "{0} übrig",
     "ID_TIME_MINUTES_SHORT": "{0} Min.",
     "ID_TIME_MONTHS": "{0} Monate",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=Tage, one=Tag, few=Tage, many=Tage, other=Tage)"

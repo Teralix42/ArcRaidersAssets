@@ -8,12 +8,12 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_BattleRifle_LeverAction_01_MoreReload'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/BattleRifle_LeverAction_01/Ascended/Upgrades/DA_Upgrade_BattleRifle_LeverAction_01_MoreReload.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/BattleRifle_LeverAction_01/Ascended/Upgrades/DA_Upgrade_BattleRifle_LeverAction_01_MoreReload.DA_Upgrade_BattleRifle_LeverAction_01_MoreReload",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_BattleRifle_LeverAction_01_Scoped'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/BattleRifle_LeverAction_01/Ascended/Upgrades/DA_Upgrade_BattleRifle_LeverAction_01_Scoped.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/BattleRifle_LeverAction_01/Ascended/Upgrades/DA_Upgrade_BattleRifle_LeverAction_01_Scoped.DA_Upgrade_BattleRifle_LeverAction_01_Scoped",
+          "SubPathString": ""
         }
       ],
       "DisplayName": {

@@ -23,12 +23,12 @@
 | **[3D models](Objects/Arc/)** | 27 textured ARC `.blend` files. Contain packed textures, probably only work on Blender 5.0+. |
 | **[Images](Images/)** | Extracted icons, UI elements, cosmetics, items, store artwork, maps, and other images. |
 | **[Game text](Game_Text/)** | In-game text, translations, dialogue and credits. |
-| **[Mappings](Mappings/)** | `.usmap` mappings and AES key to use in fmodel ([2.4 Steam mapping](Mappings/ArcRaiders_2.3.0_UE5.7.4_CL1438640.usmap)). |
+| **[Mappings](Mappings/)** | `.usmap` mappings and AES key to use in fmodel ([latest Steam mapping](Mappings/ArcRaiders_2.6.0_UE5.7.4_CL1458797.usmap)). |
 | **[Renders](Renders/)** | ARC renders. |
 | **[Branding](docs/Branding/)** | Blueprint banners and headers. |
 | **[Combat stats](Stats/)** | ARC and Raiders health, shields, weapon damage and game files. |
 
-**Last Updated:** game version **2.4.0**. Some collections and models may be from different versions.
+**Last Updated:** game version **2.8.0**. Some collections and models may be from different versions.
 
 ### Combat stats
 
@@ -84,11 +84,11 @@
 The old Ninja Ripper method is outdated. Use **[FModel](https://fmodel.app/)** with the ARC Raiders game files instead.
 
 1. Install or update FModel and select **`GAME_ArcRaiders`** as the game profile.
-2. Point FModel torwards your ARC Raiders game files (Probably "C:\Program Files (x86)\Steam\steamapps\common\ARC Raiders\PioneerGame\Content\Paks").
+2. Point FModel at your ARC Raiders game files (Probably "C:\Program Files (x86)\Steam\steamapps\common\ARC Raiders\PioneerGame\Content\Paks").
 3. Add the AES key from **[Mappings/AES.txt](Mappings/AES.txt)** and use the latest **[mapping (`.usmap`) file](Mappings/)**.
 4. Browse and export the assets you need.
 
-Version 2.4 uses changelist `1438640`. [Mappings](Mappings/ArcRaiders_2.3.0_UE5.7.4_CL1438640.usmap)
+The latest store update is [2.8.0](https://arcraiders.com/news/store-update-2-8-0). It uses the current Steam client build `26619995`, changelist `1458797` (2.6.0). Use the matching [CL1458797 mapping](Mappings/ArcRaiders_2.6.0_UE5.7.4_CL1458797.usmap) from [ARC Data Raiders](https://github.com/ARC-Data-Raiders/DataRaiders/blob/main/Unpacking/ArcRaiders_2.6.0_UE5.7.4_CL1458797.usmap).
 
 For more help and assets, visit the [Blend Raiders Discord](https://discord.gg/8xZHEudWN2) or the [community archive](https://drive.google.com/drive/folders/1BSm-QteBKxMn7CyHkg72xkPnjQRQJnJP?usp=sharing).
 

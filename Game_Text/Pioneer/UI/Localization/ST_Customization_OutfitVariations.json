@@ -289,7 +289,9 @@
         "ID_OUTFITVARIATION_PALESHADOW": "Pale Shadow",
         "ID_OUTFITVARIATION_BLACKANDGOLD": "Black Gold",
         "ID_OUTFITVARIATION_BLUEGRAFFITI": "Blue Graffiti",
-        "ID_OUTFITVARIATION_BLACKBEIGE": "Black Beige"
+        "ID_OUTFITVARIATION_BLACKBEIGE": "Black Beige",
+        "ID_OUTFITVARIATION_TEALOCHRE": "Teal Ochre",
+        "ID_OUTFITVARIATION_OLIVEGREEN": "Olive Green"
       },
       "KeysToMetaData": {
         "ID_OUTFITVARIATION_ALABASTER": {
@@ -1138,6 +1140,12 @@
           "Status": "approved"
         },
         "ID_OUTFITVARIATION_BLUEGRAFFITI": {
+          "Status": "approved"
+        },
+        "ID_OUTFITVARIATION_TEALOCHRE": {
+          "Status": "approved"
+        },
+        "ID_OUTFITVARIATION_OLIVEGREEN": {
           "Status": "approved"
         }
       }

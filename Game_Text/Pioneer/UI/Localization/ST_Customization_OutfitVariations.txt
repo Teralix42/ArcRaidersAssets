@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.8.0 — English
 ST_Customization_OutfitVariations
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_OUTFITVARIATION_AETHERIAL]
 Aetherial
@@ -539,6 +539,9 @@ Obsidian Light
 [ID_OUTFITVARIATION_OCHRE]
 Ochre
 
+[ID_OUTFITVARIATION_OLIVEGREEN]
+Olive Green
+
 [ID_OUTFITVARIATION_ONYX]
 Onyx
 
@@ -754,6 +757,9 @@ Tangerine
 
 [ID_OUTFITVARIATION_TEAL]
 Teal
+
+[ID_OUTFITVARIATION_TEALOCHRE]
+Teal Ochre
 
 [ID_OUTFITVARIATION_TEALSHIMMER]
 Teal Shimmer

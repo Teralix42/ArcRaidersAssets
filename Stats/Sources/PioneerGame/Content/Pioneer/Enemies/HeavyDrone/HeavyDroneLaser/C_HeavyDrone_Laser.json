@@ -96,7 +96,7 @@
   {
     "Type": "C_HeavyDrone_Laser_C",
     "Name": "Default__C_HeavyDrone_Laser_C",
-    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/HeavyDrone/HeavyDroneLaser/C_HeavyDrone_Laser.C_HeavyDrone_Laser_C'",
     "Package": "/Game/Pioneer/Enemies/HeavyDrone/HeavyDroneLaser/C_HeavyDrone_Laser",
     "Template": {
@@ -184,7 +184,8 @@
         "Quest.Groups.Enemies.AllARC",
         "Quest.Groups.Enemies.Flying",
         "Quest.Groups.Enemies.Bastion&Leaper&Rocketeer",
-        "Quest.Groups.Enemies.Armored"
+        "Quest.Groups.Enemies.Armored",
+        "Quest.Groups.Enemies.ARCDealingFireDamage"
       ],
       "ScriptInputComponent": {
         "ObjectName": "InputComponent'Default__C_HeavyDrone_Laser_C:ScriptInputComponent'",
@@ -544,7 +545,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_VerySmall_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_VerySmall.0"
             },
-            "bSelfDamage": false,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -553,8 +553,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -568,7 +567,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_Small_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_Small.0"
             },
-            "bSelfDamage": false,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -577,8 +575,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -592,7 +589,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_Medium_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_Medium.0"
             },
-            "bSelfDamage": false,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -601,8 +597,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -616,7 +611,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_Heavy_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_Heavy.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -625,8 +619,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         },
         {
@@ -640,7 +633,6 @@
               "ObjectName": "BlueprintGeneratedClass'GETT_HeavyDroneCollision_VeryHeavy_C'",
               "ObjectPath": "/Game/Pioneer/Enemies/Shared/CollisionEffects/GETT_HeavyDroneCollision_VeryHeavy.0"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -649,8 +641,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": true
+            }
           }
         }
       ]

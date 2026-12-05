@@ -8,8 +8,8 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_BattleRifle_EnergyBurst_01_IncreasedBurst'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/BattleRifle_EnergyBurst_01/Ascended/Upgrades/DA_Upgrade_BattleRifle_EnergyBurst_01_IncreasedBurst.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/BattleRifle_EnergyBurst_01/Ascended/Upgrades/DA_Upgrade_BattleRifle_EnergyBurst_01_IncreasedBurst.DA_Upgrade_BattleRifle_EnergyBurst_01_IncreasedBurst",
+          "SubPathString": ""
         }
       ],
       "WeaponMod": {

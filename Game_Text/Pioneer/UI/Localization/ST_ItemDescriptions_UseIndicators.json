@@ -52,7 +52,7 @@
         "ID_ITEMDESC_THROWSMALLFIRE": "Can be thrown to create small fires.",
         "ID_ITEMDESC_CRAFTINGWEAPONSRECYCLINGSCRAP": "Used to craft weapons. Can be recycled into scrap metal.",
         "ID_ITEMDESC_OBTAINARCCRAFTINGCOMPONENTSRECYCLINGALLOY": "Obtained from ARC enemies or activities. Used to craft components. Can be recycled into ARC Alloy.",
-        "ID_ITEMDESC_REPAIRARMOR": "Can be used to repair shields.",
+        "ID_ITEMDESC_REPAIRARMOR": "Can be used to recharge shields.",
         "ID_ITEMDESC_OBTAINRECYCLEARCCRAFTINGCOMPONENTS": "Obtained from ARC enemies or activities, or by recycling certain ARC parts. Used to craft components.",
         "ID_ITEMDESC_OBTAINARCRECYCLINGFABRIC": "Obtained from ARC enemies or activities. Can be recycled into fabric.",
         "ID_ITEMDESC_OBTAINARCRECYCLINGSCRAP": "Obtained from ARC enemies or activities. Can be recycled into scrap metal.",
@@ -96,7 +96,7 @@
         "ID_ITEMDESC_USEINDICATORS_TICKPART": "Can be deployed to jump at nearby Raiders.",
         "ID_ITEMDESC_USEINDICATORS_TICKPART_ALTERNATIVE": "Can be thrown to create a diversion.",
         "ID_ITEMDESC_USEINDICATORS_FIREFLYPART": "A volatile canister that vents fire when shot.",
-        "ID_ITEMDESC_USEINDICATORS_FIREFLYPART_02": "§ A volatile canister that can be thrown and will vent fire on impact.",
+        "ID_ITEMDESC_USEINDICATORS_FIREFLYPART_02": "A volatile canister that can be thrown.",
         "ID_ITEMDESC_ASCENDEDSALVAGE": "Used to craft amplified weapons."
       },
       "KeysToMetaData": {
@@ -366,6 +366,10 @@
           "Status": "approved"
         },
         "ID_ITEMDESC_ASCENDEDSALVAGE": {
+          "Status": "approved"
+        },
+        "ID_ITEMDESC_USEINDICATORS_FIREFLYPART_02": {
+          "Note": "",
           "Status": "approved"
         }
       }

@@ -1,0 +1,16 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_Outpost_Furniture_Recipe_Res_Bed_02_A",
+    "Flags": "RF_Public | RF_Standalone | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Pioneer/UI/Localization/Outpost/Recipes/ST_Outpost_Furniture_Recipe_Res_Bed_02_A",
+    "StringTable": {
+      "TableNamespace": "ST_Outpost_Furniture_Recipes",
+      "KeysToEntries": {
+        "ID_OUTPOST_FURNITURE_RECIPE_RES_BED_02_A": "Res Bed 02 A"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

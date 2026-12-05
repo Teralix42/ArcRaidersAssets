@@ -8,28 +8,28 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Pistol_01_Burst'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_Burst.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_Burst.DA_Upgrade_Pistol_01_Burst",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Pistol_01_FullAuto'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_FullAuto.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_FullAuto.DA_Upgrade_Pistol_01_FullAuto",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Pistol_01_SprintShooting'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_SprintShooting.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_SprintShooting.DA_Upgrade_Pistol_01_SprintShooting",
+          "SubPathString": ""
         }
       ],
       "IncompatibleNodeGroups": [
         {
           "Nodes": [
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Pistol_01_Burst'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_Burst.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_Burst.DA_Upgrade_Pistol_01_Burst",
+              "SubPathString": ""
             },
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Pistol_01_FullAuto'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_FullAuto.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/Pistol_01/Ascended/Upgrades/DA_Upgrade_Pistol_01_FullAuto.DA_Upgrade_Pistol_01_FullAuto",
+              "SubPathString": ""
             }
           ]
         }

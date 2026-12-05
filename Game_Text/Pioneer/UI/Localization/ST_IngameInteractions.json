@@ -109,7 +109,8 @@
         "ID_INGAMEINTERACTIONS_BREACH_POWER_CORE": "Breach Power Core",
         "ID_INGAMEINTERACTIONS_TETHERLAUNCHER_PRIMARY_ONE": "Launch Tether Anchor",
         "ID_INGAMEINTERACTIONS_TETHERLAUNCHER_PRIMARY_TWO": "Designate Tether Target",
-        "ID_INTERACTION_DISRUPT": "Disrupt"
+        "ID_INTERACTION_DISRUPT": "Disrupt",
+        "ID_INTERACTION_EXTRACT_AUTO": "Awaiting automatic extraction"
       },
       "KeysToMetaData": {
         "ID_INGAMEINTERACTIONS_PRESS_TO_TOGGLE_ZOOM_STRENGTH": {
@@ -418,6 +419,9 @@
           "Status": "approved"
         },
         "ID_INTERACTION_DISRUPT": {
+          "Status": "approved"
+        },
+        "ID_INTERACTION_EXTRACT_AUTO": {
           "Status": "approved"
         }
       }

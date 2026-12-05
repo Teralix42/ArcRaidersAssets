@@ -28,7 +28,13 @@
         "ID_CUSTOMIZATION_STENCIL_OUTLANDER_UNLOCK": "Bulwark (Unlock)",
         "ID_CUSTOMIZATION_STENCIL_YETI_UNLOCK": "Serac (Unlock)",
         "ID_CUSTOMIZATION_STENCIL_EMPYREAN_UNLOCK": "Empyrean (Unlock)",
-        "ID_CUSTOMIZATION_STENCIL_DRAGON_UNLOCK": "Dragon's Breath (Unlock)"
+        "ID_CUSTOMIZATION_STENCIL_DRAGON_UNLOCK": "Dragon's Breath (Unlock)",
+        "ID_CUSTOMIZATION_STENCIL_SUNDOG": "Sundog",
+        "ID_CUSTOMIZATION_STENCIL_MALOCCHIO": "Malocchio",
+        "ID_CUSTOMIZATION_STENCIL_TAURUS": "Taurus",
+        "ID_CUSTOMIZATION_STENCIL_MALOCCHIO_UNLOCK": "Malocchio (Unlock)",
+        "ID_CUSTOMIZATION_STENCIL_TAURUS_UNLOCK": "Taurus (Unlock)",
+        "ID_CUSTOMIZATION_STENCIL_SUNDOG_UNLOCK": "Sundog (Unlock)"
       },
       "KeysToMetaData": {
         "ID_CUSTOMIZATION_STENCIL_DRAGON": {
@@ -98,6 +104,24 @@
         },
         "ID_CUSTOMIZATION_STENCIL_DRAGON_UNLOCK": {
           "Note": "Unlocks the ability directly, doesn't give you the item you need to learn and consume",
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_SUNDOG": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_MALOCCHIO": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_TAURUS": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_MALOCCHIO_UNLOCK": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_SUNDOG_UNLOCK": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_TAURUS_UNLOCK": {
           "Status": "approved"
         }
       }

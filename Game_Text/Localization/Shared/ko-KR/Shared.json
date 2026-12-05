@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}일",
     "ID_FORMAT_SHORT_HOURS": "{0}시간",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0}백만",
     "ID_FORMAT_SHORT_MONTHS": "{0}달",
     "ID_FORMAT_SHORT_WEEKS": "{0}주"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS 프레임 생성",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS 프레임 생성은 AI를 사용해 추가적인 프레임을 렌더링함으로써 프레임레이트를 높입니다. 2X는 GeForce RTX 40 시리즈 이상의 그래픽 카드에서 지원되며, 3x, 4x는 GeForce RTX 50 시리즈 그래픽 카드에서 지원됩니다.\n\n이 기능은 자동으로 NVIDIA Reflex Low Latency를 활성화하고 VSync를 비활성화합니다.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS Frame Generation은 AI를 사용해 추가적인 프레임을 렌더링함으로써 프레임레이트를 높입니다. GeForce RTX 40 시리즈 이상의 그래픽 카드에서는 2X가 지원되며, GeForce RTX 50 시리즈 이상의 그래픽 카드에서는 더 높은 배율과 '동적' 모드가 지원됩니다.\n\n이 기능은 자동으로 NVIDIA Reflex Low Latency를 활성화하고 VSync를 비활성화합니다.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "NVIDIA Reflex Frame Warp는 NVIDIA DLSS Frame Generation 기능과 함께 사용할 수 없습니다.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "NVIDIA DLSS Frame Generation을 사용하려면 Windows 그래픽 설정에서 '하드웨어 가속 GPU 스케줄링'을 활성화해야 합니다.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "NVIDIA DLSS 프레임 생성 효과를 적용하려면 애플리케이션을 재시작해야 합니다",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "내일 업데이트",
     "ID_TIME_DAYS": "{0}일",
     "ID_TIME_HOURS": "{0}시간",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "{0} 남음",
     "ID_TIME_MINUTES_SHORT": "{0}분",
     "ID_TIME_MONTHS": "{0}달",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=일, one=일, few=일, many=일, other=일)"

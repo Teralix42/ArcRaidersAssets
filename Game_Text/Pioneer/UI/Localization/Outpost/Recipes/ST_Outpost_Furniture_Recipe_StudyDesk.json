@@ -1,0 +1,16 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_Outpost_Furniture_Recipe_StudyDesk",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Pioneer/UI/Localization/Outpost/Recipes/ST_Outpost_Furniture_Recipe_StudyDesk",
+    "StringTable": {
+      "TableNamespace": "ST_Outpost_Furniture_Recipes",
+      "KeysToEntries": {
+        "ID_OUTPOST_FURNITURE_RECIPE_STUDYDESK": "StudyDesk"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

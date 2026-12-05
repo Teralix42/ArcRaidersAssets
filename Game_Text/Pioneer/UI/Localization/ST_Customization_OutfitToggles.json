@@ -73,7 +73,7 @@
         "ID_OUTFITTOGGLE_LILY": "Lily",
         "ID_OUTFITTOGGLE_FLOWER": "Flower",
         "ID_OUTFITTOGGLE_ATTACHMENT": "Attachment",
-        "ID_OUTFITTOGGLE_GAUNTLET": "Guantlet",
+        "ID_OUTFITTOGGLE_GAUNTLET": "Gauntlet",
         "ID_OUTFITTOGGLE_SASH": "Sash",
         "ID_OUTFITTOGGLE_HOOD": "Hood",
         "ID_OUTFITTOGGLE_NOPADS": "No Pads",
@@ -186,7 +186,13 @@
         "ID_OUTFITTOGGLE_ONLYRESPIRATOR": "Only Respirator",
         "ID_OUTFITTOGGLE_CANNISTER": "Cannister",
         "ID_OUTFITTOGGLE_TATTOOSLEEVE": "Tattoo Sleeve",
-        "ID_OUTFITTOGGLE_PANTSCHAINS": "Pants Chains"
+        "ID_OUTFITTOGGLE_PANTSCHAINS": "Pants Chains",
+        "ID_OUTFITTOGGLE_EYEPATCH": "Eyepatch",
+        "ID_OUTFITTOGGLE_RESPIRATOR": "Respirator",
+        "ID_OUTFITTOGGLE_POUCH": "Pouch",
+        "ID_OUTFITTOGGLE_CROSSBODY": "Crossbody Bag",
+        "ID_OUTFITTOGGLE_ONLYSTRAP": "Only Strap",
+        "ID_OUTFITTOGGLE_NECKTUBE": "Neck Tube"
       },
       "KeysToMetaData": {
         "ID_OUTFITTOGGLE_OFF": {
@@ -385,7 +391,8 @@
           "Status": "approved"
         },
         "ID_OUTFITTOGGLE_GAUNTLET": {
-          "Status": "approved"
+          "Status": "approved",
+          "Note": ""
         },
         "ID_OUTFITTOGGLE_SASH": {
           "Status": "approved"
@@ -724,6 +731,21 @@
           "Status": "approved"
         },
         "ID_OUTFITTOGGLE_PANTSCHAINS": {
+          "Status": "approved"
+        },
+        "ID_OUTFITTOGGLE_EYEPATCH": {
+          "Status": "approved"
+        },
+        "ID_OUTFITTOGGLE_RESPIRATOR": {
+          "Status": "approved"
+        },
+        "ID_OUTFITTOGGLE_POUCH": {
+          "Status": "approved"
+        },
+        "ID_OUTFITTOGGLE_CROSSBODY": {
+          "Status": "approved"
+        },
+        "ID_OUTFITTOGGLE_ONLYSTRAP": {
           "Status": "approved"
         }
       }

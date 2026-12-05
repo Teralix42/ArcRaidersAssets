@@ -103,7 +103,11 @@
         "ID_PLAYERSKIN_OUTLANDER": "Deadwire",
         "ID_PLAYERSKIN_BUTTERO": "Dead Eye",
         "ID_PLAYERSKIN_STATIONMASTER": "Caposta",
-        "ID_PLAYERSKIN_NOXIOUS": "Noxious"
+        "ID_PLAYERSKIN_NOXIOUS": "Noxious",
+        "ID_PLAYERSKIN_BANDIT": "Bandit",
+        "ID_PLAYERSKIN_OUTLAW": "Outlaw",
+        "ID_PLAYERSKIN_CATTIVO": "Cattivo",
+        "ID_PLAYERSKIN_NESSUNO": "Nessuno"
       },
       "KeysToMetaData": {
         "ID_PLAYERSKIN_ENFORCER": {
@@ -392,6 +396,18 @@
           "Status": "approved"
         },
         "ID_PLAYERSKIN_NOXIOUS": {
+          "Status": "approved"
+        },
+        "ID_PLAYERSKIN_BANDIT": {
+          "Status": "approved"
+        },
+        "ID_PLAYERSKIN_OUTLAW": {
+          "Status": "approved"
+        },
+        "ID_PLAYERSKIN_CATTIVO": {
+          "Status": "approved"
+        },
+        "ID_PLAYERSKIN_NESSUNO": {
           "Status": "approved"
         }
       }

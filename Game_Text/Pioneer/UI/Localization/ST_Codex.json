@@ -476,6 +476,9 @@
         },
         "ID_CODEX_COLLECTIONS_TITLE": {
           "Status": "approved"
+        },
+        "ID_CODEX_PLAYERSTATS_STATS_REVIVED_BY_STRANGER": {
+          "Status": "approved"
         }
       }
     }

@@ -36,7 +36,18 @@
         "ID_ERROR_UPDATE_REQUIRED": "Update required",
         "ID_ERROR_ACCOUNT_SHARED_BLOCKED_DESC": "Your access has been suspended because the account that shares this game with you is currently restricted.",
         "ID_ERROR_MATCHMAKING_PREREQUISITE_NO_VALID_PLATFORM_ALT": "You need to change your crossplay settings to matchmake together with your party.",
-        "ID_ERROR_MATCHMAKING_PREREQUISITE_NO_VALID_PLATFORM_REQUIREMENT": "Required setting: {0}"
+        "ID_ERROR_MATCHMAKING_PREREQUISITE_NO_VALID_PLATFORM_REQUIREMENT": "Required setting: {0}",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER": "Steam Overlay disabled",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER_ALT1": "Steam Overlay currently disabled",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER_GENERIC": "Purchase Error",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION": "Your purchase could not be completed because the Steam Overlay is currently disabled.",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION_ALT1": "We could not complete your purchase as Steam Overlay is currently disabled.",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION_ALT2": "Store purchases cannot be completed while the Steam Overlay is disabled.",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_FULL": "Go to Steam / Settings / In Game and make sure you have the \"Enable the Steam Overlay while in-game\" option enabled. You then have to restart the game.",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_SHORT": "Please enable the Steam Overlay in your Steam Settings.",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_NOTE": "Some Store content cannot be displayed.",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_NOTE_ALT1": "We currently cannot display this content as Steam Overlay is disabled.",
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_SHORT_ALT": "Please enable the Steam Overlay in your Steam Settings and restart the game."
       },
       "KeysToMetaData": {
         "ID_ERROR_ONLINE_QUEST_SYNC_FAILED": {
@@ -125,6 +136,50 @@
           "Status": "approved"
         },
         "ID_ERROR_MATCHMAKING_PREREQUISITE_NO_VALID_PLATFORM_REQUIREMENT": {
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER": {
+          "Note": "Max chars.: 30 Header for an error modal which shows up when players are trying to purchase DLC with the Steam overlay disabled. Right now it results in an endless processing loop but with this header, it should be very clear what the issue is and what they need to do ",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER_ALT1": {
+          "Note": "Max chars.: 40 as above, just with the \"currently\" addition which can be used in other places is needed",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_HEADER_GENERIC": {
+          "Note": "Max chars.: 30 a generic header in case we ever need to make this platform-agnostic",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION": {
+          "Note": "A description of the issue and the cause. Steam Overlay is a specific name that should fit exactly the name used in any localized version of Steam. In English, both starting letters of Steam Overlay are capitalized (so we should follow that)",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION_ALT1": {
+          "Note": "as above",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_DESCRIPTION_ALT2": {
+          "Note": "as above, Store refers to our own ingame Store name",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_FULL": {
+          "Note": "this String should exactly show the path names used on any localized Steam platform version. In English, players have to click (on the Steam window) on Steam -> Settings -> In Game -> \"Enable the Steam Overlay while in-game\". All names used are exactly as spelled in the Steam platform. This should match in every language we translate this to. ",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_SHORT": {
+          "Note": "a short version that serves as a backup",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_NOTE": {
+          "Note": "this is also a backup string in case the technical solution isn't working as intended (we plan to now show the DLC content which we currently don't do). In case anything isnt'working out, we would let the players know that they actually cannot view all content in the Store.",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_NOTE_ALT1": {
+          "Note": "as above",
+          "Status": "approved"
+        },
+        "ID_ERROR_MESSAGES_STEAM_OVERLAY_DISABLED_INSTRUCTION_SHORT_ALT": {
+          "Note": "a short version that serves as a backup",
           "Status": "approved"
         }
       }

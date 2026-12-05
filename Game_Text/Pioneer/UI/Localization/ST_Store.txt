@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.8.0 — English
 ST_Store
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_STORE_AVAILABLE]
 Available
@@ -146,6 +146,9 @@ Store refreshing soon
 [ID_STORE_SECTION_EXPIRATION_TIMER]
 New offers in {0}
 
+[ID_STORE_STEAM_OVERLAY_DISABLED]
+Some store offers are unavailable because the Steam Overlay is turned off. Enable it in Steam and restart the game to see them.
+
 [ID_STORE_UPSELL_BUTTON_PREVIEW]
 Preview
 
@@ -160,6 +163,12 @@ Upgrade to the premium edition
 
 [ID_STORE_USA_LEGAL_PURCHASE_DESCRIPTION]
 Purchasing virtual currency or a digital item only grants you a license to use the currency or item on an Embark service.
+
+[ST_STORE_BUNDLE_PREVIEW_STENCIL_DISCLAIMER]
+Weapon not included
+
+[ST_STORE_BUNDLE_PREVIEW_STENCIL_DISCLAIMER_PLURAL]
+Weapons not included
 
 [ST_STORE_VIEW_CURRENCY]
 Currency

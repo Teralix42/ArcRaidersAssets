@@ -149,7 +149,8 @@
         "ID_ITEMDISPLAYTAG_UNLOCK_STENCIL_ALT2": "Unlock: Stencil",
         "ID_ITEMDISPLAYTAG_UNLOCK_STENCIL": "Unlock Stencil",
         "ID_ITEMDISPLAYTAG_STENCIL_UNLOCK_ALT2": "Stencil (Unlock)",
-        "ID_ITEMDISPLAYTAG_UNLOCK": "Unlock"
+        "ID_ITEMDISPLAYTAG_UNLOCK": "Unlock",
+        "ID_ITEMDISPLAYTAG_PLR_GAME": "Game"
       },
       "KeysToMetaData": {
         "ID_ITEMDISPLAYTAG_GENERATOR": {

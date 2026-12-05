@@ -1,4 +1,4 @@
-ARC Raiders 2.2.0 — Celeste
+ARC Raiders 2.8.0 — Celeste
 
 [ST_VoiceLines/00841A2D4E4157882617848D6B8ED827]
 Things are delicate enough without pointing fingers… But we can’t afford to be naive, either.
@@ -26,7 +26,7 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Any/Dia
 
 [ST_VoiceLines/1E5C94EF4DA73F8563F4DF90D3B8D7D3]
 They say there’s a Raider in Murteta who dragged an entire piano into a Cargo Elevator. Foolish, but impressive.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_735a.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_rec_735a.uasset
 
 [ST_VoiceLines/1FB664D84A703A312CD33590C7C9D7D4]
 Check if any of the androids around Stella Montis have retained more information about this Project Pathos.
@@ -254,11 +254,11 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Any/Dia
 
 [ST_VoiceLines/D6D98708435BE2A7043D358E68E93AC0]
 Be courteous to the envoys, but keep your wits about you.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_b21d.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_rec_b21d.uasset
 
 [ST_VoiceLines/D943792E46CCC4B2B9352DAB33FC9438]
 I like your outfit.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_10d0.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_rec_10d0.uasset
 
 [ST_VoiceLines/DED2A3CC4234A57E7F438F80B25FA204]
 If we can figure out the Frigates’ purpose, we may be able to fend them off.
@@ -286,7 +286,7 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Fronten
 
 [ST_VoiceLines/F3AE9FBA4314B08B02B8329DF15D660C]
 Don't forget to stretch.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_0bce.uasset
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_rec_0bce.uasset
 
 [ST_VoiceLines/F49334864DF101A3CAB410AA355AB474]
 There's days I'm grateful how hard it is to get to the other contradas. And then there's days I'm not.
@@ -295,3 +295,21 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Fronten
 [ST_VoiceLines/F778CDDE4E5C3510D3DF51A205AD704E]
 I like to change up which cantina I go to. You know, to keep an eye on things.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_Tier2_rec_65b4.uasset
+
+Historical recordings retained from earlier exports:
+
+[ST_VoiceLines/1E5C94EF4DA73F8563F4DF90D3B8D7D3]
+They say there’s a Raider in Murteta who dragged an entire piano into a Cargo Elevator. Foolish, but impressive.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_735a.uasset
+
+[ST_VoiceLines/D6D98708435BE2A7043D358E68E93AC0]
+Be courteous to the envoys, but keep your wits about you.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_b21d.uasset
+
+[ST_VoiceLines/D943792E46CCC4B2B9352DAB33FC9438]
+I like your outfit.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_10d0.uasset
+
+[ST_VoiceLines/F3AE9FBA4314B08B02B8329DF15D660C]
+Don't forget to stretch.
+Historical audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Celeste_2026_Oct/Frontend/Dialogue_Celeste_2026_Oct_Frontend_TradeBanter_0bce.uasset

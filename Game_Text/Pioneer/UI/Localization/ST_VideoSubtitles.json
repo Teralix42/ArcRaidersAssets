@@ -535,7 +535,7 @@
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0060": "by the way.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0070": "I’m not interested.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0080": "The northern route is suicide this time of year.",
-        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0090": "This one's different.",
+        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0090": "This one is different.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0100": "There’s a high chance of some rare tech.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0110": "Stuff we’ve never touched before.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0120": "I got all I need.",
@@ -544,21 +544,21 @@
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0150": "something out there.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0160": "Up north.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0170": "According to who?",
-        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0180": "Three separate scouting parties..",
+        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0180": "Three separate scouting parties...",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0190": "before they vanished.",
-        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0200": "Ah.Dead witnesses.",
+        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0200": "Dead witnesses.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0210": "Very convincing.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0220": "One of the big walkers is down.",
-        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0230": "Wait, what do you mean, down?",
+        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0230": "What do you mean, down?",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0240": "An Emperor?",
-        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0250": "Swarms of ARC are headed there.",
-        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0260": "We need to beat them to it.",
+        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0250": "Swarms of ARC are already headed there,",
+        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0260": "So we've got to beat them to it.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0270": "You’re not selling this well.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0280": "I’m not trying to sell it.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0290": "I don't know about this.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0300": "It sounds like a death trap.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0310": "It might be.",
-        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0320": "I trust you’re competent enough to handle it.",
+        "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0320": "But I trust you’re competent enough to handle it.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0330": "Was that supposed to be a compliment?",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0340": "Don’t get used to it.",
         "ID_VIDEOSUB_FROZENTRAIL_INTROMOVIE_0350": "Even if I agreed,",
@@ -625,7 +625,24 @@
         "ID_VIDEOSUB_PROJECT_SOULSOFFERING_100": "And you think this \"ritual\" will help?",
         "ID_VIDEOSUB_PROJECT_SOULSOFFERING_110": "Well, it’s the one thing we can all agree on.",
         "ID_VIDEOSUB_PROJECT_SOULSOFFERING_120": "What?",
-        "ID_VIDEOSUB_PROJECT_SOULSOFFERING_130": "The human cost."
+        "ID_VIDEOSUB_PROJECT_SOULSOFFERING_130": "The human cost.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_010": "You heading to Speranza after this?",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_020": "I’d cross the Rust Belt naked for that much free food. Of course I’m going.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_020_ALT": "Free food? Of course I’m going.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_030": "It sounds like a tea kettle in there. Is that normal?",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_040": "How long you been working here, man? Definitely not normal. It was like this when I got in this morning.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_050": "You think they’re overworking the pipes getting ready for the dinner?",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_060": "That’s the theory I’m going to go with. Because anything else would keep me here all day, and I’m hungry.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_070": "Cheers to that.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_080": "Shani, up, up! No, a little more down.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_090": "Up and down are opposites. You can’t have both at the same time. Careful, you’re going to drop it!",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_100": "I think we executed that seamlessly.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_110": "Living in delusion isn’t a great trait in a leader, you know.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_120": "I wish I was a little more delusional.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_130": "You worried the contradas won’t be able to hold hands and sing along?",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_140": "A little. But I’ll make them. They will enjoy themselves, by force.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_150": "Yes. That’s… famously how fun goes.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_160": "Oh, be quiet and sit down. It’s time to see the gift I got you."
       },
       "KeysToMetaData": {
         "ID_VIDEOSUB_ONSCREEN_EMBARKPRESENTS": {
@@ -2838,6 +2855,57 @@
         },
         "ID_VIDEOSUB_PROJECT_SOULSOFFERING_120": {
           "Note": "Shani",
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_160": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_010": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_020": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_020_ALT": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_030": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_040": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_050": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_060": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_070": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_080": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_090": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_100": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_110": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_120": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_130": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_140": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_150": {
           "Status": "approved"
         }
       }

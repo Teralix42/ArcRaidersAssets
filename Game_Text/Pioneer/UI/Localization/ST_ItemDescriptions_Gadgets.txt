@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.8.0 — English
 ST_ItemDescriptions_Gadgets
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1458797-9DFA055D-BK5004
 
 [ID_ITEMDESC_ACCORDION]
 A playable accordion used to attract ARC's attention, and impress other Raiders.
@@ -53,6 +53,9 @@ A playable piano used to attract ARC's attention, and impress other Raiders.
 [ID_ITEMDESC_POWEREDDESCENDER]
 Reduces fall speed when used in the air, but has a wind-up time before reaching full force. Shuts down once out of power.
 
+[ID_ITEMDESC_SAXOPHONE]
+§SAXOPHONE Desc
+
 [ID_ITEMDESC_SHAKER]
 A rhythmic instrument used to attract ARC's attention, and impress other Raiders.
 
@@ -70,3 +73,6 @@ A two-shot tether launcher that anchors a line to whatever it hits, linking both
 
 [ID_ITEMDESC_UDU]
 A playable udu instrument used to attract ARC's attention, and impress other Raiders.
+
+[ID_ITEMDESC_VIOLIN]
+§Violin desc

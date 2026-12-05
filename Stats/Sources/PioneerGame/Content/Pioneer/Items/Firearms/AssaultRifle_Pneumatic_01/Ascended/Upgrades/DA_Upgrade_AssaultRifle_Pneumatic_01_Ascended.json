@@ -8,40 +8,40 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield.DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto.DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto",
+          "SubPathString": ""
         },
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds.DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds",
+          "SubPathString": ""
         }
       ],
       "IncompatibleNodeGroups": [
         {
           "Nodes": [
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds.DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds",
+              "SubPathString": ""
             },
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield.DA_Upgrade_AssaultRifle_Pneumatic_01_AntiShield",
+              "SubPathString": ""
             }
           ]
         },
         {
           "Nodes": [
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds.DA_Upgrade_AssaultRifle_Pneumatic_01_XRounds",
+              "SubPathString": ""
             },
             {
-              "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto'",
-              "ObjectPath": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto.0"
+              "AssetPathName": "/Game/Pioneer/Items/Firearms/AssaultRifle_Pneumatic_01/Ascended/Upgrades/DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto.DA_Upgrade_AssaultRifle_Pneumatic_01_FullAuto",
+              "SubPathString": ""
             }
           ]
         }

@@ -85,7 +85,9 @@
         "ID_MAPSELECTION_PVE": "PvE",
         "ID_MAPSELECTION_PVE_BETA": "PvE (Beta)",
         "ID_MAPSELECTION_PVE_ONLY_BETA": "PvE Only (Beta)",
-        "ID_MAPSELECTION_PVE_ONLY": "PvE Only"
+        "ID_MAPSELECTION_PVE_ONLY": "PvE Only",
+        "ID_MAPSELECTION_FRACTURE_TITLE": "Fracture",
+        "ID_MAPSELECTION_FRACTURE_DESCRIPTION": "This is a placeholder description for Fracture. Ouch!"
       },
       "KeysToMetaData": {
         "ID_MAPSELECTION_PARTYLEADER_ACCESS_AVAILABLE_DESTINATION": {
@@ -336,6 +338,9 @@
         },
         "ID_MAPSELECTION_PVE_ONLY": {
           "Note": "Label for toogle that allows player to play PvE Matchmaking Max. char. limit: 20",
+          "Status": "approved"
+        },
+        "ID_MAPSELECTION_LOCATION_LIST": {
           "Status": "approved"
         }
       }

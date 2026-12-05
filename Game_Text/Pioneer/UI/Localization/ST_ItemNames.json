@@ -398,7 +398,9 @@
         "ID_ITEMNAMES_ROCKSALT": "Rock Salt",
         "ID_ITEMNAMES_RAILWAYLANTERN": "Railway Lantern",
         "ID_ITEMNAMES_DEADFLOWERS": "Dead Flowers",
-        "ID_ITEMNAMES_WITHEREDFLOWERS": "Withered Flowers"
+        "ID_ITEMNAMES_WITHEREDFLOWERS": "Withered Flowers",
+        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM": "Blizzard Item placeholder",
+        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM_EXPIRED": "Blizzard Expired Item placeholder"
       },
       "KeysToMetaData": {
         "ID_ITEMNAMES_POSTER_NATURAL_WONDERS": {
@@ -1561,6 +1563,15 @@
         },
         "ID_ITEMNAMES_SHEETMETAL": {
           "Note": "",
+          "Status": "approved"
+        },
+        "ID_ITEMNAMES_VAULTOOFFERING": {
+          "Status": "approved"
+        },
+        "ID_ITEMNAMES_FERROVIAOFFERING": {
+          "Status": "approved"
+        },
+        "ID_ITEMNAMES_MURTETAOFFERING": {
           "Status": "approved"
         }
       }

@@ -1,4 +1,4 @@
-ARC Raiders 2.2.0 — Cassio
+ARC Raiders 2.8.0 — Cassio
 
 [ST_VoiceLines/0C058A6544298CF1E75C7F86C2E08B68]
 Remember: the open skies are most cleansing at their highest points.
@@ -32,6 +32,10 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Fronten
 Good. You have done for us what we could not do ourselves. Such a debt is not lightly regarded.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_CompleteQuest_Quest_NomadCleanHands_rec_e6b6.uasset
 
+[ST_VoiceLines/33AFF90B4399621E4679AFB9DD0FE4E9]
+There are places along the pass that were once secure to us. Since the large one fell, they are no longer so. Go there, if you are willing. Some of our people have left their own accounts behind. Hear them before you decide what our part in this means.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_AcceptQuest_Quest_NomadRadioVoices_rec_a66b.uasset
+
 [ST_VoiceLines/3FF82707484E799280858E9B7444B0A4]
 Make sure to cleanse your outposts regularly.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_TradeBanter_Tier2_rec_da00.uasset
@@ -47,10 +51,6 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Any/Dia
 [ST_VoiceLines/45982C2745288F644568F887B757C6A3]
 Let us collaborate.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_EnterTrade_Tier1_rec_ffb8.uasset
-
-[ST_VoiceLines/461E719345319CA2BDBEBEA76FD114F4]
-There are places along the pass that were once secure to us. Since the large one fell, they are no longer so.Go there, if you are willing. Some of our people have left their own accounts behind. Hear them before you decide what our part in this means.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_AcceptQuest_Quest_NomadRadioVoices_rec_a66b.uasset
 
 [ST_VoiceLines/4D3D46D74228BAA275669AA01FF0C67C]
 Our exchange has proven fruitful, and the world has proven treacherous. We are glad to have extended our presence in your settlement.
@@ -83,10 +83,6 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Fronten
 [ST_VoiceLines/610481724F1774638F56578B999240B6]
 A matter remains at Pendola Pass which should have been settled by our own hands. That path is no longer open to us, so we must ask another.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_EnterQuest_Quest_NomadCleanHands_New_rec_b2ae.uasset
-
-[ST_VoiceLines/675C565C4A7BE19750A064BBC304CA6E]
-So. Speranza knows what happened at Pendola Pass.What was done there has cost your people dearly. Ours have not been spared the consequence.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_EnterQuest_Quest_NomadRadioVoices_New_rec_ccd0.uasset
 
 [ST_VoiceLines/6B35E303452D72A38F4EC4A5178F6BFB]
 Ermal spoke highly of you.
@@ -144,6 +140,10 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Fronten
 You are already beyond our sight. We would ask you to remember what you see, and share it with us later.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Any/Dialogue_Juanito_2026_Oct_Any_SessionSpawn_Quest_NomadTakingStock_rec_6eb4.uasset
 
+[ST_VoiceLines/933FD4D048A6B1D23334D38F6B6E2E46]
+So. Speranza knows what happened at Pendola Pass. What was done there has cost your people dearly. Ours have not been spared the consequence.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_EnterQuest_Quest_NomadRadioVoices_New_rec_ccd0.uasset
+
 [ST_VoiceLines/9D4AD6B143E1F430F5740B91C7E0F019]
 We've been sighting more of your outposts emerging across the Rust Belt. We are impressed.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_TradeBanter_Tier2_rec_fbbc.uasset
@@ -159,6 +159,10 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Fronten
 [ST_VoiceLines/ACCD2EFA401B74AAF75BA0A6C1B514FF]
 Ermal was relieved to return to the trail, I'm sure.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_TradeBanter_Tier2_rec_3d94.uasset
+
+[ST_VoiceLines/AE342F1B41A885AFCA3677B2DA703822]
+We will not ask you to forgive what happened. Only to understand that one act does not reveal the whole of a people.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_CompleteQuest_Quest_NomadRadioVoices_rec_d0e8.uasset
 
 [ST_VoiceLines/AE90A4DE417D86136E48D8A93B207DDE]
 The vast, open sky will hasten what time would otherwise have to finish.
@@ -200,10 +204,6 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Fronten
 A deal well struck.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_TradeBuyItem_rec_07e1.uasset
 
-[ST_VoiceLines/F5D329BD490B7D5C9AA1D0B8CB8F1C69]
-We will not ask you to forgive what happened.Only to understand that one act does not reveal the whole of a people.
-Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_CompleteQuest_Quest_NomadRadioVoices_rec_d0e8.uasset
-
 [ST_VoiceLines/FD9867E24FE7DDB8CE1952962EF109D4]
 How do your engineers keep your pipes from bursting?
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_TradeBanter_Tier2_rec_6317.uasset
@@ -211,3 +211,17 @@ Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Fronten
 [ST_VoiceLines/FFA8A247444CC23419DDAAA3F658FD51]
 A roof over your head keeps away rain and sunshine both. I had not considered that, before I got here.
 Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_TradeBanter_Tier2_rec_215e.uasset
+
+Historical recordings retained from earlier exports:
+
+[ST_VoiceLines/461E719345319CA2BDBEBEA76FD114F4]
+There are places along the pass that were once secure to us. Since the large one fell, they are no longer so.Go there, if you are willing. Some of our people have left their own accounts behind. Hear them before you decide what our part in this means.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_AcceptQuest_Quest_NomadRadioVoices_rec_a66b.uasset
+
+[ST_VoiceLines/675C565C4A7BE19750A064BBC304CA6E]
+So. Speranza knows what happened at Pendola Pass.What was done there has cost your people dearly. Ours have not been spared the consequence.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_EnterQuest_Quest_NomadRadioVoices_New_rec_ccd0.uasset
+
+[ST_VoiceLines/F5D329BD490B7D5C9AA1D0B8CB8F1C69]
+We will not ask you to forgive what happened.Only to understand that one act does not reveal the whole of a people.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Juanito_2026_Oct/Frontend/Dialogue_Juanito_2026_Oct_Frontend_CompleteQuest_Quest_NomadRadioVoices_rec_d0e8.uasset

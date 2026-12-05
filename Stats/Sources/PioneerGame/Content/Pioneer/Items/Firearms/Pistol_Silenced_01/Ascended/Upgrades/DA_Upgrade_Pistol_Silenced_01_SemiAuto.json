@@ -8,8 +8,8 @@
     "Properties": {
       "Children": [
         {
-          "ObjectName": "ItemUpgradeNodeData'DA_Upgrade_Pistol_Silenced_01_SprintShooting'",
-          "ObjectPath": "/Game/Pioneer/Items/Firearms/Pistol_Silenced_01/Ascended/Upgrades/DA_Upgrade_Pistol_Silenced_01_SprintShooting.0"
+          "AssetPathName": "/Game/Pioneer/Items/Firearms/Pistol_Silenced_01/Ascended/Upgrades/DA_Upgrade_Pistol_Silenced_01_SprintShooting.DA_Upgrade_Pistol_Silenced_01_SprintShooting",
+          "SubPathString": ""
         }
       ],
       "WeaponMod": {

@@ -1,0 +1,26 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_Location_Fracture",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Pioneer/UI/Localization/ST_Location_Fracture",
+    "StringTable": {
+      "TableNamespace": "ST_Location_Fracture",
+      "KeysToEntries": {
+        "ID_LOCATION_FRACTURE_DISTRICT1": "District 1",
+        "ID_LOCATION_FRACTURE_DISTRICT2": "District 2",
+        "ID_LOCATION_FRACTURE_DISTRICT3": "District 3",
+        "ID_LOCATION_FRACTURE_DISTRICT4": "District 4",
+        "ID_LOCATION_FRACTURE_TOWER": "Tower",
+        "ID_LOCATION_FRACTURE_HIGHWAY": "Highway",
+        "ID_LOCATION_FRACTURE_REGION": "Region",
+        "ID_LOCATION_FRACTURE_ARENA": "Arena",
+        "ID_LOCATION_FRACTURE_OUTSKIRTS1": "Outskirts",
+        "ID_LOCATION_FRACTURE_DISTRICT5": "District 5",
+        "ID_LOCATION_FRACTURE_DISTRICT6": "District 6"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

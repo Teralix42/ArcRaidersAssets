@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}天",
     "ID_FORMAT_SHORT_HOURS": "{0}小時",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0}百萬",
     "ID_FORMAT_SHORT_MONTHS": "{0}個月",
     "ID_FORMAT_SHORT_WEEKS": "{0}週"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS影格生成",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS影格生成透過AI繪製額外影格來增加影格數。GeForce RTX 40系列以上的顯示卡支援2x，GeForce RTX 50系列顯示卡則支援3x和4x。\r\n\r\n此功能會自動啟用NVIDIA Reflex低延遲並停用垂直同步。",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "NVIDIA DLSS影格生成透過AI繪製額外影格來提升影格率。GeForce RTX 40系列以上的顯示卡支援2倍，GeForce RTX 50系列或更新的顯示卡則支援更高倍率與「動態」模式。\n\n此功能會自動啟用NVIDIA Reflex低延遲並停用垂直同步。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "NVIDIA DLSS影格生成無法與NVIDIA Reflex Frame Warp併用。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "NVIDIA DLSS影格生成功能需要在Windows圖形設定中啟用「硬體加速GPU排程」。",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "NVIDIA DLSS影格生成需要重新啟動應用程式才會生效",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "明天更新",
     "ID_TIME_DAYS": "{0}天",
     "ID_TIME_HOURS": "{0}小時",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "剩下{0}",
     "ID_TIME_MINUTES_SHORT": "{0}分",
     "ID_TIME_MONTHS": "{0}個月",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=天, one=天, few=天, many=天, other=天)"

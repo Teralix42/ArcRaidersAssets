@@ -36,10 +36,8 @@
     },
     "Properties": {
       "VisualArmorType": "EArmorType::Light",
-      "MaxArmorPlates": 1,
-      "ArmorPerPlate": 40.0,
+      "MaxArmorHealth": 40.0,
       "DamageMitigationPerPlate": 0.4,
-      "BaseArmorValue": 40.0,
       "bAllowMobileRepair": true,
       "ArmorZones": [
         "EArmorZone::Body",

@@ -642,7 +642,6 @@
               "ObjectName": "Class'PioneerSphereTargetType'",
               "ObjectPath": "/Script/Angelscript"
             },
-            "bSelfDamage": true,
             "bCreateShockwave": false,
             "Shockwave": {
               "ObjectTypeHelper": "EForceApplicationObjectTypeHelper::PhysicsAndPlayer",
@@ -651,8 +650,7 @@
               "Radius": 1000.0,
               "ForceMagnitudeRadius": "EForceMagnitude::Medium",
               "FalloffType": "ERadialImpulseFalloff::RIF_Linear"
-            },
-            "bDebug": false
+            }
           }
         }
       ]

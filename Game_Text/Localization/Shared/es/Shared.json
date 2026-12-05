@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}di",
     "ID_FORMAT_SHORT_HOURS": "{0}h",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0} mills.",
     "ID_FORMAT_SHORT_MONTHS": "{0} me.",
     "ID_FORMAT_SHORT_WEEKS": "{0}sm"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "Generación de fotogramas de NVIDIA DLSS",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "La generación de fotogramas DLSS de NVIDIA emplea IA para renderizar fotogramas adicionales y aumentar la cantidad de FPS posible. x2 está disponible con tarjetas gráficas de la serie GeForce RTX 40, mientras que x3 y x4 están disponibles con tarjetas gráficas de la serie GeForce RTX 50.\r\n\r\nDe forma automática, esta característica habilita el modo de baja latencia de NVIDIA Reflex y deshabilita la sincronización vertical.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "La generación de fotogramas DLSS de NVIDIA emplea IA para renderizar fotogramas adicionales y aumentar la cantidad de FPS posible. x2 está disponible con tarjetas gráficas de la serie GeForce RTX 40 o superior, mientras que los multiplicadores más altos y el modo «Dinámico» están disponibles con tarjetas gráficas de la serie GeForce RTX 50 o superior.\n\nDe forma automática, esta característica habilita el modo de baja latencia de NVIDIA Reflex y deshabilita la sincronización vertical.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "La generación de fotogramas DLSS de NVIDIA no se puede usar en combinación con Frame Warp de NVIDIA Reflex.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "Debes habilitar la \"Programación de GPU acelerada por hardware\" en la configuración de gráficos de Windows para poder utilizar la generación de fotogramas DLSS de NVIDIA.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "Debes reiniciar la aplicación para que la generación de fotogramas DLSS de NVIDIA surta efecto.",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Se actualiza mañana",
     "ID_TIME_DAYS": "{0} días",
     "ID_TIME_HOURS": "{0} horas",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "Restante: {0}",
     "ID_TIME_MINUTES_SHORT": "{0} min",
     "ID_TIME_MONTHS": "{0} meses",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=día, one=día, few=días, many=días, other=días)"

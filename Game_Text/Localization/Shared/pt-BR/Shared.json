@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}d",
     "ID_FORMAT_SHORT_HOURS": "{0}h",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0}M",
     "ID_FORMAT_SHORT_MONTHS": "{0}m",
     "ID_FORMAT_SHORT_WEEKS": "{0}s"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS Frame Generation",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "O NVIDIA DLSS Frame Generation aumenta as taxas de quadro usando IA para renderizar quadros extras. A geração de quadros em 2x é compatível em placas da série GeForce RTX 40 ou superior, enquanto 3x e 4x são compatíveis em placas da série RTX 50.\r\n\r\nEsse recurso habilita automaticamente o NVIDIA Reflex Low Latency e desabilita o VSync.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "O NVIDIA DLSS Frame Generation aumenta as taxas de quadro usando IA para renderizar quadros extras. 2x é compatível em placas da série GeForce RTX 40 ou superior, enquanto multiplicadores maiores e o modo \"Dinâmico\" são compatíveis em placas da série GeForce RTX 50 ou superior.\n\nEsse recurso habilita automaticamente o NVIDIA Reflex Low Latency e desabilita o VSync.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "O NVIDIA DLSS Frame Generation não pode ser usado em conjunto com o NVIDIA Reflex Frame Warp.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "A geração de quadros DLSS da NVIDIA requer que o \"agendamento de GPU com aceleração de hardware\" esteja ativado nas configurações de gráficos do Windows.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "É necessário reiniciar o aplicativo para que o NVIDIA DLSS Frame Generation funcione.",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Atualiza amanhã",
     "ID_TIME_DAYS": "{0} dias",
     "ID_TIME_HOURS": "{0} horas",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "{0} restante",
     "ID_TIME_MINUTES_SHORT": "{0} min",
     "ID_TIME_MONTHS": "{0} meses",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=dia, one=dia, few=dias, many=dias, other=dias)"

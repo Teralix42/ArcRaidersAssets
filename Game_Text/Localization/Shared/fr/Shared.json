@@ -25,7 +25,7 @@
     "ID_FORMAT_TEXT_LINE_BREAK": "{0}\\n{1}",
     "ID_FORMAT_SHORT_DAYS": "{0}j",
     "ID_FORMAT_SHORT_HOURS": "{0}h",
-    "ID_FORMATS_NUMBER_MILLIONS": "{0}m",
+    "ID_FORMATS_NUMBER_MILLIONS": "{0} M",
     "ID_FORMAT_SHORT_MONTHS": "{0} m",
     "ID_FORMAT_SHORT_WEEKS": "{0}s"
   },
@@ -419,7 +419,7 @@
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLAA": "NVIDIA DLAA",
     "ID_SHARED_VIDEO_OPTION_RESOLUTION_SCALING_DLSS": "NVIDIA DLSS",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION": "NVIDIA DLSS Frame Generation",
-    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "La génération d'images NVIDIA DLSS améliore la fréquence d'images en utilisant l'IA afin de générer des images supplémentaires. L'option 2x est prise en charge par les cartes graphiques de type GeForce RTX 40 Series ou supérieures, tandis que les options 3x et 4x requièrent une carte de type GeForce RTX 50 Series.\r\n\r\nCette fonction active automatiquement NVIDIA Reflex Low Latency et désactive la synchronisation verticale.",
+    "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_TOOLTIP": "La génération d'images NVIDIA DLSS augmente la fréquence d'images en utilisant l'IA pour générer des images supplémentaires. Le mode 2X est pris en charge sur les cartes graphiques GeForce RTX série 40 ou ultérieures, tandis que les multiplicateurs supérieurs et le mode « Dynamique » sont pris en charge sur les cartes graphiques GeForce RTX série 50 ou ultérieures.\n\nCette fonctionnalité active automatiquement NVIDIA Reflex Low Latency et désactive la synchronisation verticale (VSync).",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED_FRAME_WARP": "La génération d'images NVIDIA DLSS ne peut pas être utilisée en même temps que NVIDIA Reflex Frame Warp.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_LOCKED": "La génération d'images NVIDIA DLSS nécessite l'activation de l'option « Planification de processeur graphique à accélération matérielle » dans les paramètres graphiques de Windows.",
     "ID_SHARED_VIDEO_OPTION_DLSS_FRAME_GENERATION_RESTART_INFO": "La génération d'images NVIDIA DLSS requiert un redémarrage de l'application.",
@@ -512,7 +512,7 @@
     "ID_TIME_UPDATES_TOMORROW": "Mise à jour demain",
     "ID_TIME_DAYS": "{0} jour(s)",
     "ID_TIME_HOURS": "{0} heures",
-    "ID_TIME_LEFT": "{0} left",
+    "ID_TIME_LEFT": "Encore {0}",
     "ID_TIME_MINUTES_SHORT": "{0} min",
     "ID_TIME_MONTHS": "{0} mois",
     "ID_TIME_DAYS_TEXT": "{0}|plural(zero=jour, one=jour, few=jours, many=jours, other=jours)"

@@ -39,11 +39,15 @@
   {
     "Type": "BP_UpgradeWeaponMod_SMG_Medium_01_SprintShooting_C",
     "Name": "Default__BP_UpgradeWeaponMod_SMG_Medium_01_SprintShooting_C",
-    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Items/Firearms/SMG_Medium_01/Ascended/Upgrades/BP_UpgradeWeaponMod_SMG_Medium_01_SprintShooting.BP_UpgradeWeaponMod_SMG_Medium_01_SprintShooting_C'",
     "Package": "/Game/Pioneer/Items/Firearms/SMG_Medium_01/Ascended/Upgrades/BP_UpgradeWeaponMod_SMG_Medium_01_SprintShooting",
     "Properties": {
       "ModData": {
+        "StatModifiers": {
+          "ObjectName": "WeaponStatModifierSet'DA_StatModifiers_SMG_Medium_01_SprintShooting'",
+          "ObjectPath": "/Game/Pioneer/Items/Firearms/SMG_Medium_01/Ascended/Upgrades/DA_StatModifiers_SMG_Medium_01_SprintShooting.0"
+        },
         "bHasGeneratedBakedModifiers": true,
         "BakedModifiersDelta": {
           "BlockSprintOverride": {

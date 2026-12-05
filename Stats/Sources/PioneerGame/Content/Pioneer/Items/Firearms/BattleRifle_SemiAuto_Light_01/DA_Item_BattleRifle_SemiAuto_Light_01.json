@@ -19,7 +19,7 @@
         "AssetPathName": "/Game/Pioneer/Items/Firearms/BattleRifle_SemiAuto_Light_01/SM_BattleRifle_SemiAuto_Light_01_A.SM_BattleRifle_SemiAuto_Light_01_A",
         "SubPathString": ""
       },
-      "Weight": 7.0,
+      "Weight": 6.0,
       "DialogueObjectTag": {
         "TagName": "DialogueBucketParameter.Item.Weapon.Stiletto"
       },

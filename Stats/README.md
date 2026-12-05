@@ -17,4 +17,6 @@ Frame and part HP, armor, weak points, and damage resistance for 26 machines. Ma
 | Firefly Burner | Ignites on impact. The thrown burner has a 0.4 s ignition delay and a 3 s explosion timer. [Game config](Sources/PioneerGame/Content/Pioneer/Items/Throwable/FireflyPart_01/BP_WItem_Salvage_Hornetflamethrower_Part.json) |
 | Adrenaline Shot | Usable at full stamina. Effect stacks are capped at one. [Item](Sources/PioneerGame/Content/Pioneer/Items/_GENERATED_/SimpleConsumable/AdrenalinShot/BP_Item_AdrenalinShot.json) · [Effect](Sources/PioneerGame/Content/Pioneer/Items/_GENERATED_/SimpleConsumable/AdrenalinShot/GE_AdrenalinShot.json) |
 
-The stats pages summarize the 2.4 Steam assets. [Extracted game files](Sources/PioneerGame/)
+Cooked source configs were refreshed from Steam changelist `1458797` (store update 2.8.0). The configured weapon damage and ARC health values are unchanged from 2.4; Stiletto’s item-config weight is now 6 kg. [Extracted game files](Sources/PioneerGame/)
+
+Inherited script defaults and damage formulas retain their verified `CL1438640` provenance. The current client’s script-cache wrapper is not decoded by the existing tools. [Source snapshot coverage](Sources/README.md)

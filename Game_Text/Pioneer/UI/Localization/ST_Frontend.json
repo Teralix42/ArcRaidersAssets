@@ -311,7 +311,21 @@
         "ID_FRONTEND_TAB_PASS": "Pass",
         "ID_FRONTEND_TAB_REWARD_PASS": "Reward Pass",
         "ID_FRONTEND_TAB_CRAFT": "Craft",
-        "ID_FRONTEND_TAB_OUTPOST": "Outpost"
+        "ID_FRONTEND_TAB_OUTPOST": "Outpost",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER": "Find a match faster",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT1": "Long queue time?",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT2": "Matchmaking taking too long?",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT3": "Change crossplay for faster match?",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT4": "Change settings for faster match?",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_DESCRIPTION": "We’ve noticed that this queue takes a while. Would you like to change your Crossplay settings to find a match faster?",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_NOTE": "Note: If you change settings, your matchmaking will be cancelled. You will have to ready up again after making changes.",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_NOTE_ALT": "Note: To change crossplay settings, you will have to cancel your matchmaking. You can then make changes and ready up again.",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA": "Change crossplay",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA_ALT1": "Change setting",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA_ALT2": "Cancel Queue & change setting",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA_ALT3": "Cancel queue & change crossplay",
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_OPTION_STAY": "Stay in queue",
+        "ID_FRONTEND_KNOCKOUTS_SCREEN": "Knockouts"
       },
       "KeysToMetaData": {
         "ID_MASTERY_TITLE": {
@@ -1357,6 +1371,54 @@
         },
         "ID_FRONTEND_TAB_OUTPOST": {
           "Note": "Needs to be in line with other places where we refer to Outpost -- used in top nav Max. char. limit: 16",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER": {
+          "Note": "Char. limit: 40; When players are in the queue for over 5 minutes and they have crossplay not set to On, we want to send them a prompt (while staying in queue) that they might want to change their settings in order to find a match faster. This is the header, it should be short and very indicative. Context: Player will be waiting in queue for a while already, so we don't want to annoy them, but offer help",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT1": {
+          "Note": "Char. limit: 40; same as above, alt phrasing",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT2": {
+          "Note": "Char. limit: 48; same as above, alt phrasing",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT3": {
+          "Note": "Char. limit: 48; same as above, alt phrasing",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_HEADER_ALT4": {
+          "Note": "Char. limit: 48; again with settings instead of crossplay due to space",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA": {
+          "Note": "Char. limit: 24; CTA to change the crossplay settings",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA_ALT1": {
+          "Note": "Char. limit: 24; CTA to change the crossplay settings - though settings might be less length in certain languages",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA_ALT2": {
+          "Note": "Char. limit: 36; CTA that implies the queue cancellation (ideally as short as possible, but needs to state the consequence and next step)",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_CTA_ALT3": {
+          "Note": "Char. limit: 40; as above, just with crossplay perhaps being too long in certain localisations",
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_DESCRIPTION": {
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_NOTE": {
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_NOTE_ALT": {
+          "Status": "approved"
+        },
+        "ID_FRONTEND_CROSSPLAY_OFF_QUEUE_TIME_EXCEED_PROMPT_OPTION_STAY": {
           "Status": "approved"
         }
       }

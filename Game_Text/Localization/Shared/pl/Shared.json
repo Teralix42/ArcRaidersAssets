@@ -13,7 +13,7 @@
     "ID_FORMAT_DASH_TEXT_JOINER": "{0} - {1}",
     "ID_FORMAT_SLASH_DIVIDER": "{0} / {1}",
     "ID_FORMAT_VERSUS_SHORT": "{0} vs {1}",
-    "ID_FORMAT_DAYS_HOURS_MINUTES_SECONDS": "{0} d., {1} godz., {2} min, {3} s",
+    "ID_FORMAT_DAYS_HOURS_MINUTES_SECONDS": "{0} {0}|plural(zero=dni, one=dzień, few=dni, many=dni, other=dnia), {1} {1}|plural(zero=godzin, one=godzina, few=godziny, many=godzin, other=godziny), {2} {2}|plural(zero=minut, one=minuta, few=minuty, many=minut, other=minuty), {3} {3}|plural(zero=sekund, one=sekunda, few=sekundy, many=sekund, other=sekundy)",
     "ID_FORMAT_NUMBER_CURRENCYNAME": "{0} {1}",
     "ID_FORMAT_PERCENTAGE": "{0}%",
     "ID_FORMAT_BRACE_TEXT_JOINER": "{0}({1})",
@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "(Przytrzymanie) {0}",
     "ID_SHARED_DISABLED": "Wyłączone",
     "ID_SHARED_ENABLED": "Włączone",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Nieprawidłowe"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Zgłoszono. Powód: {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Nieprawidłowe",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Wulgarny język",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Na razie otrzymujesz losowo wygenerowaną nazwę. Nową wyświetlaną nazwę będzie można wybrać po upływie czasu oczekiwania.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "Możesz spróbować jeszcze {Retries} {Retries}|plural(one=raz,other=razy), zanim otrzymasz losową nazwę i tymczasową blokadę."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "Wykryto korzystanie z oprogramowania Auto Clicker.",

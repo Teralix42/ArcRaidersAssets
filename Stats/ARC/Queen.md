@@ -123,7 +123,7 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | UpperLegGroundContact_01_R_01 | — | — | — |  |
 | UpperLegGroundContact_01_R_02 | — | — | — |  |
 | UpperLegGroundContact_01_R_03 | — | — | — |  |
-| Body_01 | 23100 | Normal | 1 | 0 |
+| Body_01 | 23100 | Sturdy | 0.4 | 0 |
 | Head_01 | 30000 | Normal | 1 | 2 |
 | Core_01 | 30000 | Critical | 1.5 | 3 |
 | Head_01_Armor_01_L_01 | 300 | Armor | 0.4 | 10 |

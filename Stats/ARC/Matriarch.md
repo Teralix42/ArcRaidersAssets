@@ -125,7 +125,7 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | Head_Dispenser_3 | — | — | — |  |
 | Head_Dispenser_2 | — | — | — |  |
 | Head_Dispenser_1 | — | — | — |  |
-| Body_01 | 23100 | Normal | 1 | 0 |
+| Body_01 | 23100 | Sturdy | 0.4 | 0 |
 | Head_01 | 30000 | Normal | 1 | 2 |
 | Core_01 | 30000 | Critical | 1.5 | 3 |
 | Eye_01 | 150000 | Normal | 1 | 9 |

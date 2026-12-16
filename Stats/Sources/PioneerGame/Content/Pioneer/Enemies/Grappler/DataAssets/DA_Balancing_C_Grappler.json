@@ -27,7 +27,7 @@
             "UserDescription": "",
             "AutoDescription": ""
           },
-          "Health": 1100.0
+          "Health": 900.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Sensor",
@@ -49,6 +49,27 @@
             "AutoDescription": ""
           },
           "Health": 100000.0
+        },
+        {
+          "IdentifierQueryName": "Part.Decorator.ID.Tether",
+          "IdentifierQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Tether"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "UserDescription": "",
+            "AutoDescription": ""
+          },
+          "Health": 300.0
         }
       ],
       "DamageData": [

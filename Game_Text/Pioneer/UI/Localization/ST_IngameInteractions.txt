@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_IngameInteractions
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_INGAMEINTERACTIONS_AIM]
 Aim
@@ -204,7 +204,7 @@ Exit Gondola
 Return to Speranza
 
 [ID_INTERACTION_EXTRACT_AUTO]
-Awaiting automatic extraction
+Awaiting automatic return
 
 [ID_INTERACTION_EXTRACT_ONBOARDING]
 To Speranza

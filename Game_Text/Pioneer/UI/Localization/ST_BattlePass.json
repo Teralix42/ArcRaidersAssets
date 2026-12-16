@@ -256,7 +256,52 @@
         "ID_BATTLEPASS_LISTITEM_PREMIUM_PASS_REWARDS_ALT2": "{0} Raider Tokens, Weapon Stencils, Outfit Variants and more",
         "ID_BATTLEPASS_LISTITEM_DLC_EXCLUSIVE_REWARDS": "{0} Exclusive Rewards",
         "ID_BATTLEPASS_LISTITEM_DLC_EXCLUSIVE_REWARDS_PLUS": "+ {0} Exclusive Rewards",
-        "ID_BATTLEPASS_REWARD_PANEL_PREMIUM_REQ_ALT4": "Upgrade to Premium and earn {0} to collect"
+        "ID_BATTLEPASS_REWARD_PANEL_PREMIUM_REQ_ALT4": "Upgrade to Premium and earn {0} to collect",
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_DEFAULT": "Reward Pass",
+        "ID_BATTLEPASS_EVENT_REWARD_PASS": "Event Reward Pass",
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_ACTIVATION_AVAILABLE": "Activation available",
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_ACTIVATION_AVAILABLE_ALT1": "Activate to progress",
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_NOT_ACTIVATED": "Not activated",
+        "ID_RAIDER_PROJECT_CANTINA_WIDGET_LOCKED": "Project Locked",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER": "Activate Event Pass?",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT1": "Activate Event Reward Pass?",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT2": "New Reward Pass Available",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT3": "Event Reward Pass Available",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION": "A new Reward Pass is available for the duration of the {0} event.",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_ALT1": "A new Reward Pass is available for the duration of the Flickering Flames event.",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_ALT2": "A new Reward Pass is available for a limited time.",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_TIME_REMAINING_ALT": "Event Time remaining:",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_TIME_REMAINING": "Time remaining:",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM": "Upgrading this pass to premium will make it available permanently, so it can be progressed and finished outside the Event timeline.",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM_ALT1": "Purchasing a premium upgrade will make this pass available permanently.",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM_ALT2": "If you upgrade this pass to premium, you can progress and earn rewards even after the event ended.",
+        "ID_BATTLEPASS_DISCLAIMER_PERMANENT_AVAILABILITY_DESCRIPTION": "Premium Upgrade makes this pass (including all rewards) available permanently.",
+        "ID_BATTLEPASS_DISCLAIMER_PERMANENT_AVAILABILITY_DESCRIPTION_ALT": "Premium Upgrade makes this pass available permanently.",
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION": "The free track of this pass is available for the duration of the event.",
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT1": "Finish the free track during within the Event.",
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT2": "In order to get all free rewards, you have to finish it within the event.",
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT3": "You can only progress and get all free rewards during the event.",
+        "ID_BATTLEPASS_TRACK_DISCLAIMER_FREE_VERSION": "Free version: you can only progress and get the free track rewards during the event.",
+        "ID_BATTLEPASS_TRACK_DISCLAIMER_PREMIUM_VERSION": "Premium upgrade: you can progress all rewards permanently, even after the event ends.",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA": "Would you like to activate this pass now?",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_ACTIVATE": "Activate Event Pass",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_ACTIVATE_ALT": "Activate New Pass",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_LATER": "Later",
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_LATER_ALT": "Do this later",
+        "ID_BATTLEPASS_FLICKERING_FLAMES_PASS": "Flickering Flames Pass",
+        "ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY": "Permanent availability",
+        "ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY_ALT1": "Permanent pass availability",
+        "ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY_ALT2": "Unlimited pass availability",
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_LONG": "Flickering Flames Reward Pass",
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER": "Flickering Flames",
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_PREMIUM": "Flickering Flames Premium Reward Pass",
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_PREMIUM_ALT1": "Flickering Flames (Premium)",
+        "ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FLICKERING_FLAMES": "Flickering Flames Reward Pass",
+        "ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FLICKERING_FLAMES_ALT1": "Flickering Flames Pass",
+        "ID_BATTLEPASS_UPGRADE_PREMIUM_HEADING_FLICKERING_FLAMES": "Flickering Flames Premium Reward Pass",
+        "ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES": "Flickering Flames Reward Pass completed",
+        "ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES_PREMIUM": "Flickering Flames Premium Pass",
+        "ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES_FREE": "Flickering Flames Reward Pass - Free Track"
       },
       "KeysToMetaData": {
         "ID_BATTLEPASS_BUTTON_UNLOCK": {
@@ -1108,6 +1153,142 @@
         },
         "ID_BATTLEPASS_REWARD_PANEL_PREMIUM_REQ_ALT4": {
           "Note": "Will be shown on the Premium-items you have not reached and when you don't have Premium; max. char. 45",
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FLICKERING_FLAMES_ALT1": {
+          "Note": "Char. limit: 28; these are all Strings taken from the existing Frozen Trail String table, adapted to Flickering Flames",
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_TIME_REMAINING": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_DEFAULT": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_EVENT_REWARD_PASS": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_ACTIVATION_AVAILABLE": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_ACTIVATION_AVAILABLE_ALT1": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_NOT_ACTIVATED": {
+          "Status": "approved"
+        },
+        "ID_RAIDER_PROJECT_CANTINA_WIDGET_LOCKED": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT1": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT2": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT3": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_ALT1": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_ALT2": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_TIME_REMAINING_ALT": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY_ALT2": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM_ALT1": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM_ALT2": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_DISCLAIMER_PERMANENT_AVAILABILITY_DESCRIPTION": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_DISCLAIMER_PERMANENT_AVAILABILITY_DESCRIPTION_ALT": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT1": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT2": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT3": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_TRACK_DISCLAIMER_FREE_VERSION": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_TRACK_DISCLAIMER_PREMIUM_VERSION": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_ACTIVATE": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_ACTIVATE_ALT": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_LATER": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_LATER_ALT": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_FLICKERING_FLAMES_PASS": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY_ALT1": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_LONG": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_PREMIUM": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_PREMIUM_ALT1": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FLICKERING_FLAMES": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_UPGRADE_PREMIUM_HEADING_FLICKERING_FLAMES": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES_PREMIUM": {
+          "Status": "approved"
+        },
+        "ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES_FREE": {
           "Status": "approved"
         }
       }

@@ -29,7 +29,7 @@
       "ModSlotModifications": [
         {
           "Type": "EModSlotUpgradeModificationType::Remove",
-          "position": 1,
+          "Position": 1,
           "AddedModData": {
             "ModSlotAsset": null,
             "DefaultVisual": null,

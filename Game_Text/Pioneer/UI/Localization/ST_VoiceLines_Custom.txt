@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.9.0 — English
 ST_VoiceLines_Custom
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1474595
 
 [ID_ONBOARDINGLEVEL_BEINGAMBUSHED_0010]
 Someone's here!
@@ -25,3 +25,42 @@ No time to waste, let's head back to Speranza.
 
 [ID_ONBOARDINGLEVEL_BEINGAMBUSHED_0050_ALT1]
 No time to waste, let's head back to Toledo.
+
+[ID_VO_LASTEXTRACTION_VAR1]
+Last call to get back to Speranza. We’ll keep the doors open as long as we can, but… I'd hurry.
+
+[ID_VO_LASTEXTRACTION_VAR2]
+Now or never, Raiders: safe window’s about to close. We’re keeping the doors open as long as we can, but no guarantees.
+
+[ID_VO_LASTEXTRACTION_VAR3]
+Tubes won’t hold much longer, Raiders. Get back now, or you’ll be stuck out there.
+
+[ID_VO_LASTEXTRACTION_VAR4]
+This one's the last departure. Get back now, or you're stuck.
+
+[ID_VO_MAPCONDITION_BLIZZARD_SPAWNVO_VAR1]
+Well, the weather’s not doing us any favors today, it seems. The Storm Huts are locked down, so the only way in is with override codes. Hope you’ve got sharp eyes.
+
+[ID_VO_MAPCONDITION_BLIZZARD_SPAWNVO_VAR2]
+Don’t suppose you packed a shovel? Those Strom Hut doors have given up, and their override codes are buried somewhere in all that snow. Better start looking.
+
+[ID_VO_MAPCONDITION_BLIZZARD_SPAWNVO_VAR3]
+Ugh. This blizzard’s playing havoc with the equipment. Storm Hut doors have stopped working, so you’ll have to find the override codes scattered out in the snow if you want to get inside.
+
+[ID_VO_MAPCONDITION_BLIZZARD_SPAWNVO_VAR4]
+Afraid you’ve arrived at a bad time. Blizzard’s making a mess of things, and the Storm Hut doors are out of commission. You’ll need to find some override codes to force them open.
+
+[ID_VO_MAPCONDITION_BLIZZARD_SPAWNVO_VAR5]
+The Storm Huts are holding up rather well, all things considered. The doors, less so. Find yourself an override code somewhere out in that blizzard, and you’re in business.
+
+[ID_VO_MAPCONDITION_BLIZZARD_SPAWNVO_VAR6]
+You might have noticed the weather’s taken a turn. So have the Storm Hut doors--figuratively speaking. They’re not opening without override codes, so you’d better start digging around for some.
+
+[ID_VO_MAPCONDITION_CEASEFIRE_SPAWNVO_VAR1]
+ARC’s really doubling down right now… Whatever feuds you have going on, they can wait. Can’t afford to be sending up any unnecessary flares for a while.
+
+[ID_VO_MAPCONDITION_CEASEFIRE_SPAWNVO_VAR2]
+I’ve never seen ARC this relentless... Now’s not the time to be bickering up there. Take a deep breath when you see another Raider, OK?
+
+[ID_VO_MAPCONDITION_CEASEFIRE_SPAWNVO_VAR3]
+Looks like ARC’s really having a field day. We already have people sharing hospital beds, so unless you want to triple up: save your petty brawls for another day.

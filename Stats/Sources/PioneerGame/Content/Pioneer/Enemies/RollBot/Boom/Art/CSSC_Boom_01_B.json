@@ -23,7 +23,6 @@
         {
           "Key": "Frame_L",
           "Value": [
-            "Part.Decorator.Group.Indestructible",
             "Part.Decorator.ID.Wheel",
             "Part.Decorator.Group.Relative.Left"
           ]
@@ -104,7 +103,6 @@
         {
           "Key": "Frame_R",
           "Value": [
-            "Part.Decorator.Group.Indestructible",
             "Part.Decorator.ID.Wheel",
             "Part.Decorator.Group.Relative.Right"
           ]
@@ -421,7 +419,6 @@
         {
           "Key": "Frame_L",
           "Value": [
-            "Part.Decorator.Group.Indestructible",
             "Part.Decorator.ID.Wheel",
             "Part.Decorator.Group.Relative.Left"
           ]
@@ -507,7 +504,6 @@
         {
           "Key": "Frame_R",
           "Value": [
-            "Part.Decorator.Group.Indestructible",
             "Part.Decorator.ID.Wheel",
             "Part.Decorator.Group.Relative.Right"
           ]

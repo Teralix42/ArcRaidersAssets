@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "En los apartamentos y las casas debería haber lo que necesito. Yo primero miraría en Ciudad enterrada.",
     "365B8E0F43772E2662D809BA40054A16": "Las piezas que necesito no las encontrarás tiradas por ahí; tendrás que ir al sitio donde se prepararon para el Éxodo.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "Habrá un balón de fútbol en la galería de Ciudad enterrada, aunque igual es mejor buscar en otros sitios más seguros. Tú verás."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Dúos contra dúos",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Enfréntate a pelotones como Raider en solitario. Se desbloquea en el nivel {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Lobo solitario",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Bonificación de Lobo solitario",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Lobo solitario desbloqueado",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Jugando a Individual contra pelotones",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Jugando en solitario",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Jugando en grupo",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Individual contra individual",
+    "ID_LONE_WOLF_TITLE": "Individual contra pelotones",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Individual contra pelotones",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Bonificación de Individual contra pelotones",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Individual contra pelotones desbloqueado",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Pelotones contra pelotones",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Ahora tienes la opción de enfrentarte a otros pelotones como Raider en solitario.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Solo puedes jugar en Individual contra pelotones si no estás en un grupo y si la opción de completar pelotón está desactivada.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "No puedes jugar en Individual contra pelotones si la opción de completar pelotón está activada.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "No puedes jugar en Individual contra pelotones si estás en un grupo."
   }
 }

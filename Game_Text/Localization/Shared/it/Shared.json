@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "(Tieni premuto) {0}",
     "ID_SHARED_DISABLED": "No",
     "ID_SHARED_ENABLED": "Sì",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Non valido"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Segnalato per {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Non valido",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Parolacce",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Ora ti abbiamo assegnato un nome generato casualmente. Potrai scegliere un nuovo nome visualizzato una volta terminato il tempo di attesa.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "{Retries} {Retries}|plural(one=tentativo,other=tentativi) a disposizione prima di ricevere un nome casuale e un tempo di attesa."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "È stata rilevata l'esecuzione di \"Auto Clicker\" nel sistema.",

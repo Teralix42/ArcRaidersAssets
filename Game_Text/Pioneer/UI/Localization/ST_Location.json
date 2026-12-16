@@ -378,7 +378,9 @@
         "ID_LOCATION_DAM_CONTROLLEDACCESSZONE": "Controlled Access Zone",
         "ID_LOCATION_DAM_AUXILIARYAREA": "Auxiliary Area",
         "ID_LOCATION_DERAILED_TRAIN": "Derailed Train",
-        "ID_LOCATION_REINFORCED_BUS": "Reinforced Bus"
+        "ID_LOCATION_REINFORCED_BUS": "Reinforced Bus",
+        "ID_LOCATION_OBSCUREDPING": "Obscured Location",
+        "ID_LOCATION_OBSCUREDPING_ALT1": "Unclear Location"
       },
       "KeysToMetaData": {
         "ID_LOCATION_ACERRA_LALBERO": {
@@ -1492,6 +1494,12 @@
           "Status": "approved"
         },
         "ID_LOCATION_REINFORCED_BUS": {
+          "Status": "approved"
+        },
+        "ID_LOCATION_OBSCUREDPING": {
+          "Status": "approved"
+        },
+        "ID_LOCATION_OBSCUREDPING_ALT1": {
           "Status": "approved"
         }
       }

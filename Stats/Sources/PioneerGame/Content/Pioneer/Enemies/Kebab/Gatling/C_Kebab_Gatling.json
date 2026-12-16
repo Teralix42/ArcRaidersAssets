@@ -117,7 +117,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 255,
@@ -153,7 +160,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         },
@@ -227,7 +241,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 255,
@@ -263,7 +284,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         },
@@ -337,7 +365,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 255,
@@ -373,7 +408,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         },
@@ -431,7 +473,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         },
@@ -489,7 +538,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         }
@@ -551,14 +607,25 @@
     "Properties": {
       "SimpleConstructionScript": {
         "ObjectName": "SimpleConstructionScript'C_Kebab_Gatling_C:SimpleConstructionScript_0'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.54"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.56"
       },
       "InheritableComponentHandler": {
         "ObjectName": "InheritableComponentHandler'C_Kebab_Gatling_C:InheritableComponentHandler'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.18"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.19"
       }
     },
     "ChildProperties": [
+      {
+        "Type": "ObjectProperty",
+        "Name": "EyeSocketService",
+        "Flags": "RF_Public | RF_LoadCompleted",
+        "ElementSize": 8,
+        "PropertyFlags": "BlueprintVisible | InstancedReference | NonTransactional",
+        "PropertyClass": {
+          "ObjectName": "Class'EyeSocketService'",
+          "ObjectPath": "/Script/Angelscript"
+        }
+      },
       {
         "Type": "ObjectProperty",
         "Name": "DeathDelayService",
@@ -634,36 +701,36 @@
             "DispersionRules": [
               {
                 "ObjectName": "PioneerConstructableDispersionRuleGameplayTagTarget'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleGameplayTagTarget_4'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.33"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.34"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleDiscovery'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleDiscovery_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.29"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.30"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleTargetDistance'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleTargetDistance_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.38"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.39"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleTargetSpeed'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleTargetSpeed_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.41"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.42"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleClearShot'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleClearShot_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.26"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.27"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionTargetAttribute'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionTargetAttribute_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.44"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.45"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleTargetCharacterStance'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleTargetCharacterStance_0'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.36"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.37"
               }
             ],
             "DispersionShape": {
               "ObjectName": "PioneerConstructableDispersionBoxShape'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionBoxShape_2'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.23"
+              "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.24"
             }
           }
         },
@@ -678,36 +745,36 @@
             "DispersionRules": [
               {
                 "ObjectName": "PioneerConstructableDispersionRuleGameplayTagTarget'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleGameplayTagTarget_6'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.34"
-              },
-              {
-                "ObjectName": "PioneerConstructableDispersionRuleGameplayTagTarget'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleGameplayTagTarget_7'",
                 "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.35"
               },
               {
+                "ObjectName": "PioneerConstructableDispersionRuleGameplayTagTarget'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleGameplayTagTarget_7'",
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.36"
+              },
+              {
                 "ObjectName": "PioneerConstructableDispersionRuleDiscovery'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleDiscovery_3'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.30"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.31"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleTargetDistance'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleTargetDistance_3'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.39"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.40"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleTargetSpeed'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleTargetSpeed_3'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.42"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.43"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleClearShot'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleClearShot_3'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.27"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.28"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionTargetAttribute'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionTargetAttribute_3'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.45"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.46"
               }
             ],
             "DispersionShape": {
               "ObjectName": "PioneerConstructableDispersionBoxShape'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionBoxShape_3'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.24"
+              "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.25"
             }
           }
         },
@@ -722,36 +789,36 @@
             "DispersionRules": [
               {
                 "ObjectName": "PioneerConstructableDispersionRuleGameplayTagTarget'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleGameplayTagTarget_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.31"
-              },
-              {
-                "ObjectName": "PioneerConstructableDispersionRuleGameplayTagTarget'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleGameplayTagTarget_3'",
                 "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.32"
               },
               {
+                "ObjectName": "PioneerConstructableDispersionRuleGameplayTagTarget'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleGameplayTagTarget_3'",
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.33"
+              },
+              {
                 "ObjectName": "PioneerConstructableDispersionRuleDiscovery'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleDiscovery_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.28"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.29"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleTargetDistance'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleTargetDistance_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.37"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.38"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleTargetSpeed'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleTargetSpeed_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.40"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.41"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionRuleClearShot'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionRuleClearShot_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.25"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.26"
               },
               {
                 "ObjectName": "PioneerConstructableDispersionTargetAttribute'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionTargetAttribute_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.43"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.44"
               }
             ],
             "DispersionShape": {
               "ObjectName": "PioneerConstructableDispersionBoxShape'C_Kebab_Gatling_C:BP_ConstructableDispersionServiceAutomaticRifle_GEN_VARIABLE.PioneerConstructableDispersionBoxShape_1'",
-              "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
+              "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.23"
             }
           }
         }
@@ -761,7 +828,7 @@
   {
     "Type": "C_Kebab_Gatling_C",
     "Name": "Default__C_Kebab_Gatling_C",
-    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.C_Kebab_Gatling_C'",
     "Package": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling",
     "Template": {
@@ -771,7 +838,7 @@
     "Properties": {
       "HealthService": {
         "ObjectName": "HealthService'Default__C_Kebab_Gatling_C:HealthService'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.17"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.18"
       },
       "TargetingService": {
         "ObjectName": "ConstructableTargetingServiceComponent'Default__C_Kebab_Gatling_C:TargetingService'",
@@ -783,7 +850,7 @@
       },
       "CapabilityService": {
         "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
       },
       "PerceptionService": {
         "ObjectName": "ConstructableVisualisiblePerceptionComponent'Default__C_Kebab_Gatling_C:PerceptionService'",
@@ -791,7 +858,7 @@
       },
       "HealthGroupService": {
         "ObjectName": "HealthGroupService'Default__C_Kebab_Gatling_C:HealthGroupService'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.16"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.17"
       },
       "SkeletalReplicationService": {
         "ObjectName": "ConstructablePartReplicationServiceComponent'Default__C_Kebab_Gatling_C:SkeletalReplicationService'",
@@ -803,11 +870,11 @@
       },
       "AIStateService": {
         "ObjectName": "PioneerConstructableAIStateService'Default__C_Kebab_Gatling_C:AIStateService'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.20"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
       },
       "TimerService": {
         "ObjectName": "PioneerConstructableTimerService'Default__C_Kebab_Gatling_C:TimerService'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.46"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.47"
       },
       "Style": {
         "ObjectName": "ConstructableStyleAssemblerComponent'Default__C_Kebab_Gatling_C:Style'",
@@ -815,15 +882,15 @@
       },
       "PioneerPingInfoComponent": {
         "ObjectName": "PioneerPingInfoComponent'Default__C_Kebab_Gatling_C:PioneerPingInfoComponent'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.47"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.48"
       },
       "SpawnSizeComponent": {
         "ObjectName": "SpawnSizeComponent'Default__C_Kebab_Gatling_C:SpawnSizeComponent'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.56"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.58"
       },
       "ReplicationSettings": {
         "ObjectName": "ReplicationSettingsComponent'Default__C_Kebab_Gatling_C:ReplicationSettings'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.48"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.49"
       },
       "InvestigationComponent": {
         "ObjectName": "AIInvestigationComponent'Default__C_Kebab_Gatling_C:InvestigationComponent'",
@@ -852,11 +919,11 @@
       ],
       "ScriptInputComponent": {
         "ObjectName": "InputComponent'Default__C_Kebab_Gatling_C:ScriptInputComponent'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.19"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.20"
       },
       "StateInterpolatorComponent": {
         "ObjectName": "StateInterpolatorComponent'Default__C_Kebab_Gatling_C:StateInterpolatorComponent'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.57"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.59"
       },
       "AbilitySystem": {
         "ObjectName": "ConstructableAbilitySystemComponent'Default__C_Kebab_Gatling_C:AbilitySystem'",
@@ -1046,6 +1113,23 @@
     }
   },
   {
+    "Type": "EyeSocketService",
+    "Name": "EyeSocketService_GEN_VARIABLE",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'EyeSocketService'",
+    "Outer": {
+      "ObjectName": "BlueprintGeneratedClass'C_Kebab_Gatling_C'",
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.3"
+    },
+    "Properties": {
+      "WhileTag": {
+        "TagName": "Ability.Turret.Emerge"
+      },
+      "Delay": 2.83,
+      "Socket": "EyeSocket"
+    }
+  },
+  {
     "Type": "HealthGroupService",
     "Name": "HealthGroupService",
     "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_DefaultSubObject | RF_WasLoaded | RF_LoadCompleted",
@@ -1110,7 +1194,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerWhenAllPartsFulfillRequirements",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1443,15 +1529,15 @@
             "Rejection": [
               {
                 "ObjectName": "TargetIsDBNORejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetIsDBNORejection_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.62"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.64"
               },
               {
                 "ObjectName": "TargetIsDeadRejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetIsDeadRejection_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.65"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.67"
               },
               {
                 "ObjectName": "TargetElevationRejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetElevationRejection_1'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.59"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.61"
               }
             ],
             "CustomSort": []
@@ -1518,15 +1604,15 @@
             "Rejection": [
               {
                 "ObjectName": "TargetIsDBNORejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetIsDBNORejection_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.63"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.65"
               },
               {
                 "ObjectName": "TargetIsDeadRejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetIsDeadRejection_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.66"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.68"
               },
               {
                 "ObjectName": "TargetElevationRejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetElevationRejection_2'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.60"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.62"
               }
             ],
             "CustomSort": []
@@ -1593,15 +1679,15 @@
             "Rejection": [
               {
                 "ObjectName": "TargetIsDBNORejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetIsDBNORejection_0'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.61"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.63"
               },
               {
                 "ObjectName": "TargetIsDeadRejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetIsDeadRejection_0'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.64"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.66"
               },
               {
                 "ObjectName": "TargetElevationRejection'Default__C_Kebab_Gatling_C:CapabilityService.TargetElevationRejection_0'",
-                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.58"
+                "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.60"
               }
             ],
             "CustomSort": []
@@ -2499,7 +2585,7 @@
     "Class": "UScriptClass'SCS_Node'",
     "Outer": {
       "ObjectName": "SimpleConstructionScript'C_Kebab_Gatling_C:SimpleConstructionScript_0'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.54"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.56"
     },
     "Properties": {
       "ComponentClass": {
@@ -2508,7 +2594,7 @@
       },
       "ComponentTemplate": {
         "ObjectName": "SceneComponent'C_Kebab_Gatling_C:DefaultSceneRoot_GEN_VARIABLE'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.49"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.50"
       },
       "VariableGuid": "5DFB03C6-4FDD463F-28638EA5-CC574FEE",
       "InternalVariableName": "DefaultSceneRoot"
@@ -2521,7 +2607,7 @@
     "Class": "UScriptClass'SCS_Node'",
     "Outer": {
       "ObjectName": "SimpleConstructionScript'C_Kebab_Gatling_C:SimpleConstructionScript_0'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.54"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.56"
     },
     "Properties": {
       "ComponentClass": {
@@ -2530,7 +2616,7 @@
       },
       "ComponentTemplate": {
         "ObjectName": "SnapSpawnDataService'C_Kebab_Gatling_C:SnapSpawnDataService_GEN_VARIABLE'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.55"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.57"
       },
       "VariableGuid": "09C1D537-4FDAEDE8-C315029B-C9D429C0",
       "InternalVariableName": "SnapSpawnDataService"
@@ -2543,7 +2629,7 @@
     "Class": "UScriptClass'SCS_Node'",
     "Outer": {
       "ObjectName": "SimpleConstructionScript'C_Kebab_Gatling_C:SimpleConstructionScript_0'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.54"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.56"
     },
     "Properties": {
       "ComponentClass": {
@@ -2560,12 +2646,34 @@
   },
   {
     "Type": "SCS_Node",
+    "Name": "SCS_Node_3",
+    "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'SCS_Node'",
+    "Outer": {
+      "ObjectName": "SimpleConstructionScript'C_Kebab_Gatling_C:SimpleConstructionScript_0'",
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.56"
+    },
+    "Properties": {
+      "ComponentClass": {
+        "ObjectName": "Class'EyeSocketService'",
+        "ObjectPath": "/Script/Angelscript"
+      },
+      "ComponentTemplate": {
+        "ObjectName": "EyeSocketService'C_Kebab_Gatling_C:EyeSocketService_GEN_VARIABLE'",
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.16"
+      },
+      "VariableGuid": "FFC2D442-478E297B-06F3C580-006E4CC7",
+      "InternalVariableName": "EyeSocketService"
+    }
+  },
+  {
+    "Type": "SCS_Node",
     "Name": "SCS_Node_4",
     "Flags": "RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
     "Class": "UScriptClass'SCS_Node'",
     "Outer": {
       "ObjectName": "SimpleConstructionScript'C_Kebab_Gatling_C:SimpleConstructionScript_0'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.54"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.56"
     },
     "Properties": {
       "ComponentClass": {
@@ -2593,34 +2701,42 @@
       "RootNodes": [
         {
           "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_2'",
-          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.52"
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.53"
         },
         {
           "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_1'",
-          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.51"
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.52"
         },
         {
           "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_4'",
-          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.53"
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.55"
+        },
+        {
+          "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_3'",
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.54"
         }
       ],
       "AllNodes": [
         {
           "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_2'",
-          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.52"
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.53"
         },
         {
           "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_1'",
-          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.51"
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.52"
         },
         {
           "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_4'",
-          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.53"
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.55"
+        },
+        {
+          "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_3'",
+          "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.54"
         }
       ],
       "DefaultSceneRootNode": {
         "ObjectName": "SCS_Node'C_Kebab_Gatling_C:SimpleConstructionScript_0.SCS_Node_0'",
-        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.50"
+        "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.51"
       }
     }
   },
@@ -2675,7 +2791,7 @@
     "Class": "UScriptClass'TargetElevationRejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     },
     "Properties": {
       "MaxElevationDegrees": 60.0
@@ -2688,7 +2804,7 @@
     "Class": "UScriptClass'TargetElevationRejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     },
     "Properties": {
       "MaxElevationDegrees": 60.0
@@ -2701,7 +2817,7 @@
     "Class": "UScriptClass'TargetElevationRejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     },
     "Properties": {
       "MaxElevationDegrees": 60.0
@@ -2714,7 +2830,7 @@
     "Class": "UScriptClass'TargetIsDBNORejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     },
     "Properties": {
       "bPassIfTrue": false
@@ -2727,7 +2843,7 @@
     "Class": "UScriptClass'TargetIsDBNORejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     },
     "Properties": {
       "bPassIfTrue": false
@@ -2740,7 +2856,7 @@
     "Class": "UScriptClass'TargetIsDBNORejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     },
     "Properties": {
       "bPassIfTrue": false
@@ -2753,7 +2869,7 @@
     "Class": "UScriptClass'TargetIsDeadRejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     }
   },
   {
@@ -2763,7 +2879,7 @@
     "Class": "UScriptClass'TargetIsDeadRejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     }
   },
   {
@@ -2773,7 +2889,7 @@
     "Class": "UScriptClass'TargetIsDeadRejection'",
     "Outer": {
       "ObjectName": "PioneerConstructableCapabilityService'Default__C_Kebab_Gatling_C:CapabilityService'",
-      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.21"
+      "ObjectPath": "/Game/Pioneer/Enemies/Kebab/Gatling/C_Kebab_Gatling.22"
     }
   }
 ]

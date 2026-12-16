@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "你應該能在公寓或住宅裡找到我需要的東西。建議先從埋藏都市開始。",
     "365B8E0F43772E2662D809BA40054A16": "我需要的零件並非隨處都能找到，你得去從前的人為出逃做準備的地方看看。",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "足球大概可以在埋藏都市的畫廊裡找到，雖然其他地方可能比較安全。你自己決定。"
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "雙人對抗雙人",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "以單人掠手的身分對抗小隊。於等級{0}解鎖。",
+    "ID_LONE_WOLF_TITLE_ALT": "孤狼",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "孤狼加成",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "已解鎖「孤狼」",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "遊玩單人對抗小隊",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "以單人形式遊玩",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "以團隊形式遊玩",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "單人對抗單人",
+    "ID_LONE_WOLF_TITLE": "單人對抗小隊",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "單人對抗小隊",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "單人對抗小隊加成",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "已解鎖「單人對抗小隊」",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "小隊對抗小隊",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "您現在能以單人掠手的身分對抗小隊了。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "只有在未參與團隊且「小隊補員」選項已關閉的情況下，才能遊玩「單人對抗小隊」。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "您無法在「小隊補員」已開啟的情況下遊玩「單人對抗小隊」。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "您無法在參與團隊的情況下遊玩「單人對抗小隊」。"
   }
 }

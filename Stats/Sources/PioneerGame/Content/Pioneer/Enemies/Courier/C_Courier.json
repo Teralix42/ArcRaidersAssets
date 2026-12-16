@@ -78,7 +78,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         }
@@ -805,7 +812,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerWhenAllPartsFulfillRequirements",
             "bHealthThresholdTrigger": false,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [
               "EConstructableHealthChangeReason::BrokeFromAttack",
@@ -1382,7 +1391,8 @@
           "bIncludeAllChildrenRecursively": true
         }
       ],
-      "bAddAdditonalCustomProximityCheck": true
+      "bAddAdditonalCustomProximityCheck": true,
+      "CustomProximityCheckDistance": 1000.0
     }
   },
   {

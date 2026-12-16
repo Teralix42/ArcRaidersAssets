@@ -12,7 +12,7 @@ Frame HP is assigned separately from part HP. A dash marks an unknown or unassig
 <summary>More game files</summary>
 
 - [C_Chonk.json](../Sources/PioneerGame/Content/Pioneer/Enemies/Chonk/C_Chonk.json)
-- [CSSM_Chonk_01.json](../Sources/PioneerGame/Content/Pioneer/Enemies/Chonk/Chonk_01/CSSM_Chonk_01.json)
+- [CSSM_Chonk_01.json](../Sources/PioneerGame/Content/Pioneer/Enemies/Chonk/CSSM_Chonk_01.json)
 - [DA_EnemyMetaData_Chonk.json](../Sources/PioneerGame/Content/Pioneer/Enemies/Chonk/DataAssets/DA_EnemyMetaData_Chonk.json)
 
 </details>

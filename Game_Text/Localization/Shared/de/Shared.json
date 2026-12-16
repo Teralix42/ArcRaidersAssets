@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "{0} (gedrückt halten)",
     "ID_SHARED_DISABLED": "Ausgeschaltet",
     "ID_SHARED_ENABLED": "Eingeschaltet",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Ungültig"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Markiert wegen: {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Ungültig",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Obszöne Sprache",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Wir haben dir vorerst einen zufällig generierten Namen gegeben. Du kannst einen neuen Anzeigenamen wählen, sobald die Abklingzeit endet.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "{Retries}{Retries}|plural(one= Versuch,other=Versuche) übrig, bevor du einen zufälligen Namen und eine Abklingzeit erhältst."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "„Auto Clicker“ wurde auf dem System erkannt.",

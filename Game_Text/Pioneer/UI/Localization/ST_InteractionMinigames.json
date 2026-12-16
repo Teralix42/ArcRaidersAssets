@@ -1,0 +1,18 @@
+[
+  {
+    "Type": "StringTable",
+    "Name": "ST_InteractionMinigames",
+    "Flags": "RF_Public | RF_Standalone | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'StringTable'",
+    "Package": "/Game/Pioneer/UI/Localization/ST_InteractionMinigames",
+    "StringTable": {
+      "TableNamespace": "ST_InteractionMinigames",
+      "KeysToEntries": {
+        "ID_INTERACTIONMINIGAMES_SWITCH_DIAL": "Switch dial",
+        "ID_INTERACTIONMINIGAMES_TUNE": "Tune",
+        "ID_INTERACTIONMINIGAMES_COUNT_SEPARATOR": "/"
+      },
+      "KeysToMetaData": {}
+    }
+  }
+]

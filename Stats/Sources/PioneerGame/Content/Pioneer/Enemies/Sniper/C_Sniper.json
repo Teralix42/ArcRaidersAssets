@@ -274,7 +274,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 255,
@@ -313,7 +320,14 @@
                 "ObjectName": "CurveTranslateRotate'Curve_Sniper_UpperArm_AimRotation'",
                 "ObjectPath": "/Game/Pioneer/Enemies/Sniper/Curve_Sniper_UpperArm_AimRotation.0"
               },
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 255,
@@ -345,7 +359,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         }

@@ -1020,7 +1020,7 @@
   {
     "Type": "StuckDetectionService",
     "Name": "StuckDetectionService_GEN_VARIABLE",
-    "Flags": "RF_Public | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
     "Class": "UScriptClass'StuckDetectionService'",
     "Outer": {
       "ObjectName": "BlueprintGeneratedClass'C_RollBot_01_Blockout_Normal_C'",
@@ -1031,6 +1031,8 @@
       "ObjectPath": "/Game/Pioneer/Enemies/RollBot/Shared/C_RollBot_SharedBase.33"
     },
     "Properties": {
+      "AllowedTimeUntilConsideredStuck": 5.0,
+      "MinDistMovedToNotBeStuck": 300.0,
       "DestroyedPartsToMinDistanceMultiplier": {
         "EditorCurveData": {}
       }

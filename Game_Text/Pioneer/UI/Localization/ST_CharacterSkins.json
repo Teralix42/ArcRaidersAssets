@@ -107,7 +107,9 @@
         "ID_PLAYERSKIN_BANDIT": "Bandit",
         "ID_PLAYERSKIN_OUTLAW": "Outlaw",
         "ID_PLAYERSKIN_CATTIVO": "Cattivo",
-        "ID_PLAYERSKIN_NESSUNO": "Nessuno"
+        "ID_PLAYERSKIN_NESSUNO": "Nessuno",
+        "ID_PLAYERSKIN_RAGNO": "Ragno",
+        "ID_PLAYERSKIN_SHEPHERD": "Shepherd"
       },
       "KeysToMetaData": {
         "ID_PLAYERSKIN_ENFORCER": {
@@ -408,6 +410,12 @@
           "Status": "approved"
         },
         "ID_PLAYERSKIN_NESSUNO": {
+          "Status": "approved"
+        },
+        "ID_PLAYERSKIN_RAGNO": {
+          "Status": "approved"
+        },
+        "ID_PLAYERSKIN_SHEPHERD": {
           "Status": "approved"
         }
       }

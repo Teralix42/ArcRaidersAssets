@@ -80,6 +80,10 @@
           ]
         },
         {
+          "Key": "EyeSocket",
+          "Value": []
+        },
+        {
           "Key": "DummyFrame",
           "Value": [
             "Part.Decorator.ID.DummyRoot"
@@ -479,6 +483,10 @@
           "Value": [
             "Part.Decorator.ID.Segment.Bottom"
           ]
+        },
+        {
+          "Key": "EyeSocket",
+          "Value": []
         },
         {
           "Key": "DummyFrame",

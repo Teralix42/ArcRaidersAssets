@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "Dovresti riuscire a trovare quello che mi serve in case e appartamenti. Proverei la Città sepolta, prima.",
     "365B8E0F43772E2662D809BA40054A16": "Non troverai i pezzi che mi servono sparsi in giro; dovrai andare dove si preparavano per l'Esodo.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "Probabilmente puoi trovare un pallone nella galleria della Città sepolta, anche se potrebbero essere più sicuri altri posti. Vedi tu."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Duo contro duo",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Affronta squadre come Raider solitario. Si sblocca al livello {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Lupo solitario",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Bonus Lupo solitario",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Lupo solitario sbloccata",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Giocare Solitaria contro squadre",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Giocare in solitaria",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Giocare come gruppo",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Solitaria contro solitaria",
+    "ID_LONE_WOLF_TITLE": "Solitaria contro squadre",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Solitaria contro squadre",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Bonus Solitaria contro squadre",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Solitaria contro squadre sbloccata",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Squadre contro squadre",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Ora puoi affrontare le squadre come Raider solitario.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Puoi giocare Solitaria contro squadre solo quando non sei in un gruppo e la funzione Completa squadra è disattivata.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Non puoi giocare Solitaria contro squadre quando la funzione Completa squadra è attiva.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Non puoi giocare Solitaria contro squadre mentre sei in un gruppo."
   }
 }

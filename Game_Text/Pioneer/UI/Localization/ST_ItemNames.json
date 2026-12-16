@@ -399,8 +399,8 @@
         "ID_ITEMNAMES_RAILWAYLANTERN": "Railway Lantern",
         "ID_ITEMNAMES_DEADFLOWERS": "Dead Flowers",
         "ID_ITEMNAMES_WITHEREDFLOWERS": "Withered Flowers",
-        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM": "Blizzard Item placeholder",
-        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM_EXPIRED": "Blizzard Expired Item placeholder"
+        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM": "Storm Hut Override Code",
+        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM_EXPIRED": "Expired Override Code"
       },
       "KeysToMetaData": {
         "ID_ITEMNAMES_POSTER_NATURAL_WONDERS": {
@@ -1572,6 +1572,13 @@
           "Status": "approved"
         },
         "ID_ITEMNAMES_MURTETAOFFERING": {
+          "Status": "approved"
+        },
+        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM": {
+          "Status": "approved",
+          "Note": ""
+        },
+        "ID_ITEMNAMES_BLIZZARD_KEY_ITEM_EXPIRED": {
           "Status": "approved"
         }
       }

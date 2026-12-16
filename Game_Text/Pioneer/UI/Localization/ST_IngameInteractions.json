@@ -110,7 +110,7 @@
         "ID_INGAMEINTERACTIONS_TETHERLAUNCHER_PRIMARY_ONE": "Launch Tether Anchor",
         "ID_INGAMEINTERACTIONS_TETHERLAUNCHER_PRIMARY_TWO": "Designate Tether Target",
         "ID_INTERACTION_DISRUPT": "Disrupt",
-        "ID_INTERACTION_EXTRACT_AUTO": "Awaiting automatic extraction"
+        "ID_INTERACTION_EXTRACT_AUTO": "Awaiting automatic return"
       },
       "KeysToMetaData": {
         "ID_INGAMEINTERACTIONS_PRESS_TO_TOGGLE_ZOOM_STRENGTH": {

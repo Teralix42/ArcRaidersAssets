@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.9.0 — English
 ST_BattlePass
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1474595
 
 [ID_BATTLEPASS]
 Raider Deck
@@ -86,6 +86,30 @@ Purchase
 [ID_BATTLEPASS_BUTTON_UNLOCK]
 Unlock
 
+[ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_ACTIVATION_AVAILABLE]
+Activation available
+
+[ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_ACTIVATION_AVAILABLE_ALT1]
+Activate to progress
+
+[ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_DEFAULT]
+Reward Pass
+
+[ID_BATTLEPASS_CANTINA_WIDGET_BUTTON_NOT_ACTIVATED]
+Not activated
+
+[ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER]
+Flickering Flames
+
+[ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_LONG]
+Flickering Flames Reward Pass
+
+[ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_PREMIUM]
+Flickering Flames Premium Reward Pass
+
+[ID_BATTLEPASS_CARD_FLICKERING_FLAMES_HEADER_PREMIUM_ALT1]
+Flickering Flames (Premium)
+
 [ID_BATTLEPASS_CARD_FROZEN_TRAIL_HEADER]
 Frozen Trail
 
@@ -160,6 +184,15 @@ Free Rewards Collected: {0}
 
 [ID_BATTLEPASS_COMPLETE_FREE_REWARDS_COUNT_ALT2]
 Free Rewards: {0}
+
+[ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES]
+Flickering Flames Reward Pass completed
+
+[ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES_FREE]
+Flickering Flames Reward Pass - Free Track
+
+[ID_BATTLEPASS_COMPLETE_HEADING_FLICKERING_FLAMES_PREMIUM]
+Flickering Flames Premium Pass
 
 [ID_BATTLEPASS_COMPLETE_HEADING_FROZEN_TRAIL]
 Frozen Trail Reward Pass completed
@@ -311,17 +344,41 @@ Upgrade to Premium
 [ID_BATTLEPASS_CURRENCY]
 Currency
 
+[ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION]
+The free track of this pass is available for the duration of the event.
+
+[ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT1]
+Finish the free track during within the Event.
+
+[ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT2]
+In order to get all free rewards, you have to finish it within the event.
+
+[ID_BATTLEPASS_DISCLAIMER_LIMITED_AVAILABILITY_DESCRIPTION_ALT3]
+You can only progress and get all free rewards during the event.
+
+[ID_BATTLEPASS_DISCLAIMER_PERMANENT_AVAILABILITY_DESCRIPTION]
+Premium Upgrade makes this pass (including all rewards) available permanently.
+
+[ID_BATTLEPASS_DISCLAIMER_PERMANENT_AVAILABILITY_DESCRIPTION_ALT]
+Premium Upgrade makes this pass available permanently.
+
 [ID_BATTLEPASS_DLC_BANNER]
 Get the unique Renzo outfit with the Frozen Trail Collector Set
 
 [ID_BATTLEPASS_EARN_MORE]
 Earn another <currency id="cred" amount="{0}"/> to unlock
 
+[ID_BATTLEPASS_EVENT_REWARD_PASS]
+Event Reward Pass
+
 [ID_BATTLEPASS_FEATS_WEEKLY_BONUS_HEADER]
 Weekly Bonus
 
 [ID_BATTLEPASS_FEATS_WEEKLY_BONUS_HEADER_ALT1]
 Bonus
+
+[ID_BATTLEPASS_FLICKERING_FLAMES_PASS]
+Flickering Flames Pass
 
 [ID_BATTLEPASS_FREE_PASS]
 Free Pass
@@ -358,6 +415,15 @@ Ryder Deck
 
 [ID_BATTLEPASS_LISTITEM_DLC_EXCLUSIVE_REWARDS_PLUS]
 + {0} Exclusive Rewards
+
+[ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY]
+Permanent availability
+
+[ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY_ALT1]
+Permanent pass availability
+
+[ID_BATTLEPASS_LISTITEM_PERMANENT_AVAILABILITY_ALT2]
+Unlimited pass availability
 
 [ID_BATTLEPASS_LISTITEM_PREMIUM_PASS_REWARDS]
 {0} Raider Tokens, Cosmetics, Weapon Stencils
@@ -427,6 +493,57 @@ Premium Track
 
 [ID_BATTLEPASS_PREVIEW]
 Preview
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_CTA]
+Would you like to activate this pass now?
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_ACTIVATE]
+Activate Event Pass
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_ACTIVATE_ALT]
+Activate New Pass
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_LATER]
+Later
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_CTA_OPTION_LATER_ALT]
+Do this later
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION]
+A new Reward Pass is available for the duration of the {0} event.
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_ALT1]
+A new Reward Pass is available for the duration of the Flickering Flames event.
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_ALT2]
+A new Reward Pass is available for a limited time.
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM]
+Upgrading this pass to premium will make it available permanently, so it can be progressed and finished outside the Event timeline.
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM_ALT1]
+Purchasing a premium upgrade will make this pass available permanently.
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_DESCRIPTION_PREMIUM_ALT2]
+If you upgrade this pass to premium, you can progress and earn rewards even after the event ended.
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER]
+Activate Event Pass?
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT1]
+Activate Event Reward Pass?
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT2]
+New Reward Pass Available
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_HEADER_ALT3]
+Event Reward Pass Available
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_TIME_REMAINING]
+Time remaining:
+
+[ID_BATTLEPASS_PROMPT_ACTIVATION_TIME_REMAINING_ALT]
+Event Time remaining:
 
 [ID_BATTLEPASS_PURCHASED]
 Purchased
@@ -569,11 +686,23 @@ You’ve reached the Cred limit. Spend Cred on Raider Deck rewards or Shani’s 
 [ID_BATTLEPASS_TAB_TOOLIP_CAP_REACHED]
 You’ve reached the Cred limit. Spend Cred on Raider Deck rewards or Shani’s offers.
 
+[ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FLICKERING_FLAMES]
+Flickering Flames Reward Pass
+
+[ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FLICKERING_FLAMES_ALT1]
+Flickering Flames Pass
+
 [ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FROZEN_TRAIL]
 Frozen Trail Reward Pass
 
 [ID_BATTLEPASS_TOPBAR_MENU_REWARD_PASS_FROZEN_TRAIL_ALT1]
 Frozen Trail Pass
+
+[ID_BATTLEPASS_TRACK_DISCLAIMER_FREE_VERSION]
+Free version: you can only progress and get the free track rewards during the event.
+
+[ID_BATTLEPASS_TRACK_DISCLAIMER_PREMIUM_VERSION]
+Premium upgrade: you can progress all rewards permanently, even after the event ends.
 
 [ID_BATTLEPASS_UNLOCKED]
 Unlocked
@@ -665,6 +794,9 @@ Upgrade Pass
 [ID_BATTLEPASS_UPGRADE_PREMIUM_HEADING]
 Frozen Trail Premium Reward Pass
 
+[ID_BATTLEPASS_UPGRADE_PREMIUM_HEADING_FLICKERING_FLAMES]
+Flickering Flames Premium Reward Pass
+
 [ID_BATTLEPASS_UPGRADE_PREMIUM_UPGRADED]
 Purchased
 
@@ -739,6 +871,9 @@ Confirm reroll
 
 [ID_CHALLENGES_WEEKLY_TASKS]
 Weekly Feats
+
+[ID_RAIDER_PROJECT_CANTINA_WIDGET_LOCKED]
+Project Locked
 
 [ST_BATTLEPASS_MILESTONE_DESCRIPTION]
 Complete multiple Feats daily to earn extra Cred!

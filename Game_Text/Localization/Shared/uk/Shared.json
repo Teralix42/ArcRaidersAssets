@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "(Утримання) {0}",
     "ID_SHARED_DISABLED": "Вимкнено",
     "ID_SHARED_ENABLED": "Увімкнено",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Недійсно"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Подано скаргу за причиною: {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Недійсно",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Лайка",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Наразі ми призначили вам випадково згенероване ім’я. Ви зможете вибрати нове ім’я гравця, щойно завершиться час очікування.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "Залишилася {Retries}{Retries}|plural(one=спроба,other=спроб), перш ніж ви отримаєте випадкове ім’я й тимчасове обмеження."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "У системі виявлено роботу програми «Auto Clicker».",

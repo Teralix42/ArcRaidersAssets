@@ -27,7 +27,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.ID.Armor.Body )"
           },
-          "Health": 64.0
+          "Health": 60.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Armor.Heavy",
@@ -48,7 +48,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.ID.Armor.Heavy )"
           },
-          "Health": 32.0
+          "Health": 30.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Armor.Medium",
@@ -69,7 +69,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.ID.Armor.Medium )"
           },
-          "Health": 16.0
+          "Health": 15.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Armor.Light",

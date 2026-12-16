@@ -855,7 +855,50 @@
           "bDriveIntensityFromFiringParts": false,
           "IntensityParameterName": "FiringIntensity",
           "bDriveFireRateFromFiringParts": false,
-          "FireRatePerExtraFiringPart": 1.0
+          "FireRatePerExtraFiringPart": 1.0,
+          "AudioRate": {
+            "RateMultiplier": 1.0,
+            "bUseRateCurve": false,
+            "RateCurve": {
+              "EditorCurveData": {
+                "Keys": [],
+                "DefaultValue": 3.4028235E+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+              },
+              "ExternalCurve": null
+            },
+            "RateCurveTimeScale": {
+              "Min": 1.0,
+              "Max": 1.0
+            },
+            "StartRateScale": {
+              "Min": 1.0,
+              "Max": 1.0
+            },
+            "EndRateScale": {
+              "Min": 1.0,
+              "Max": 1.0
+            },
+            "RateScaleBlendTime": 0.5,
+            "DriftAmount": 0.0,
+            "DriftRate": 4.0,
+            "ReleaseRateCurve": {
+              "EditorCurveData": {
+                "Keys": [],
+                "DefaultValue": 3.4028235E+38,
+                "PreInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant",
+                "PostInfinityExtrap": "ERichCurveExtrapolation::RCCE_Constant"
+              },
+              "ExternalCurve": null
+            },
+            "ReleaseTimeScale": {
+              "Min": 1.0,
+              "Max": 1.0
+            },
+            "bShouldEndReleaseOnLastShot": false
+          },
+          "AudioRateOverrides": []
         }
       ]
     }

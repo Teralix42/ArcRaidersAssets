@@ -234,7 +234,7 @@
   {
     "Type": "C_BullCrab_01_C",
     "Name": "Default__C_BullCrab_01_C",
-    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/Bullcrab/C_BullCrab_01.C_BullCrab_01_C'",
     "Package": "/Game/Pioneer/Enemies/Bullcrab/C_BullCrab_01",
     "Template": {
@@ -1125,8 +1125,8 @@
       "Rules": [
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -1147,8 +1147,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 8,
-            "max": 8
+            "Min": 8,
+            "Max": 8
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -1161,8 +1161,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -1183,8 +1183,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 8,
-            "max": 8
+            "Min": 8,
+            "Max": 8
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -1198,8 +1198,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -1220,8 +1220,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 8,
-            "max": 8
+            "Min": 8,
+            "Max": 8
           },
           "AllowedBehaviors": [
             "ELocomotionTrainingBehaviour::Rotate",
@@ -1234,8 +1234,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -1256,8 +1256,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 0,
-            "max": 7
+            "Min": 0,
+            "Max": 7
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -1270,8 +1270,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -1292,8 +1292,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 0,
-            "max": 7
+            "Min": 0,
+            "Max": 7
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -1307,8 +1307,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -1329,8 +1329,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 0,
-            "max": 7
+            "Min": 0,
+            "Max": 7
           },
           "AllowedBehaviors": [
             "ELocomotionTrainingBehaviour::Rotate",
@@ -1357,7 +1357,7 @@
       "PolicyDefinitions": [
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/NewSystem/INF_BC_PatrolWalk_003_NewSys.INF_BC_PatrolWalk_003_NewSys",
+            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/INF_BC_PatrolWalk_003_01.INF_BC_PatrolWalk_003_01",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -1367,7 +1367,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/NewSystem/INF_BC_Sprint_004_NewSys.INF_BC_Sprint_004_NewSys",
+            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/INF_BC_Sprint_005.INF_BC_Sprint_005",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -1377,7 +1377,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/NewSystem/INF_BC_RotateStop_004_NewSys.INF_BC_RotateStop_004_NewSys",
+            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/INF_BC_RotateStop_004_01.INF_BC_RotateStop_004_01",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -1387,7 +1387,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/NewSystem/INF_BC_DismemPatrol_001_NewSys.INF_BC_DismemPatrol_001_NewSys",
+            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/INF_BC_DismemPatrol_001_01.INF_BC_DismemPatrol_001_01",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -1397,7 +1397,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/NewSystem/INF_BC_DismemRotateStop_003_NewSys.INF_BC_DismemRotateStop_003_NewSys",
+            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/INF_BC_DismemRotateStop_003_01.INF_BC_DismemRotateStop_003_01",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -1407,7 +1407,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/NewSystem/INF_BC_DismemSprint_002_NewSys.INF_BC_DismemSprint_002_NewSys",
+            "AssetPathName": "/Game/Pioneer/Enemies/Bullcrab/Inference/INF_BC_DismemSprint_003.INF_BC_DismemSprint_003",
             "SubPathString": ""
           },
           "BehaviorName": "Default",

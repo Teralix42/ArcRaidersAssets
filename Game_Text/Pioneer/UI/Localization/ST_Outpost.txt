@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.9.0 — English
 ST_Outpost
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1474595
 
 [ID_OUTPOST_ACTION_MENU_HINT]
 More Actions
@@ -106,6 +106,9 @@ Purchase failed
 
 [ID_OUTPOST_CATALOGUE_INSTALL_ITEM]
 Install item
+
+[ID_OUTPOST_CATALOGUE_TAB_DECOR]
+Decor
 
 [ID_OUTPOST_CATALOGUE_TAB_FURNITURE]
 Furniture

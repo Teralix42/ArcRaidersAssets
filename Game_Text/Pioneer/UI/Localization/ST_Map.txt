@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.9.0 — English
 ST_Map
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1474595
 
 [ID_LEGEND_CATEGORY_LOOT]
 Loot
@@ -20,17 +20,137 @@ Loot Category
 [ID_MAP_ANTENNA]
 Antenna
 
+[ID_MAP_CLOSES_IN]
+Closes in {0}
+
+[ID_MAP_CLOSES_IN_ALT1]
+Closes in
+
+[ID_MAP_CLOSES_IN_ALT2]
+Map closes in
+
+[ID_MAP_CLOSES_IN_ALT4]
+Map closes in {0}
+
+[ID_MAP_CLOSES_IN_ALT5]
+{0} closes in
+
+[ID_MAP_CLOSES_IN_ALT6]
+{0} closes in {1}
+
+[ID_MAP_CLOSING_SOON]
+Closing soon
+
+[ID_MAP_CURRENTLY_CLOSED]
+Currently Closed
+
+[ID_MAP_INFO_LIMITED_MAPS]
+Low activity - Limited maps
+
+[ID_MAP_INFO_LIMITED_MAPS_ALT1]
+Limited maps available
+
+[ID_MAP_INFO_LIMITED_MAPS_ALT2]
+Limited map availability
+
+[ID_MAP_INFO_LIMITED_MAPS_ALT3]
+Map limitation active
+
+[ID_MAP_INFO_MAP_ROTATION_ACTIVE]
+Map rotation active
+
 [ID_MAP_LAYER_SURFACE]
 Surface
 
 [ID_MAP_LAYER_UNDERGROUND]
 Underground
 
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_CLOSER]
+While this might seem like a strong restriction for players, we truly believe that matchmaking and overall player experience will be drastically improved with this feature.
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_CLOSER_SURVEY]
+Please be sure to give us feedback, so we can make meaningful improvements.
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_DESC_1]
+Few players online but many maps available means that queue times are very long, and matchmaking quality is potentially lower. To effectively combat this and not have our players waste time in failed queues, we made the decision to limit the amount of maps available at a time.
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_DESC_1_ALT]
+Matchmaking times get very long when there's few players online, yet many destinations available. To effectively combat this, we made the decision to limit the amount of open maps at a time. We believe that this will help players to find high quality matches and not waste time with long queues and cancellations.
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_DESC_2]
+Right now, we are testing this feature only in Oceania, where it is active at all times. During hours with higher player activity, more maps will be available at a time. Based on the data and player feedback, we will then aim to make improvements that allow us to solve this issue for players in other regions.
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_DESC_3]
+You can check the schedule on the map screen for upcoming destinations. You can also check the full daily schedule on our website (https://arcraiders.com/map-conditions).
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_DESC_3_ALT]
+You can check the schedule on the map screen for upcoming destinations, and a more detailed schedule when selecting a map. You can also check the full daily schedule on our website (https://arcraiders.com/map-conditions).
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_HEADER_1]
+Why are some maps currently closed?
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_HEADER_2]
+When and where is this rotation active?
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_FAQ_HEADER_3]
+When will the map I wanted to play be available again?
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_GENERAL]
+Some of the maps are currently on a rotation schedule, meaning you cannot visit these maps for a short amount of time.
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_DESCRIPTION_GENERAL_ALT]
+Some of the maps are temporarily closed and part of an overall map rotation.
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_HEADER]
+Map rotation active
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_HEADER_ALT]
+Map rotation
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_HEADER_ALT2]
+About map rotation
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_HEADER_ALT3]
+About limited map availability
+
+[ID_MAP_MAP_ROTATION_INFO_MODAL_HEADER_ALT4]
+About map limitation
+
 [ID_MAP_NOT_AVAILABLE]
 Map not available
 
 [ID_MAP_NO_SCENARIO_AVAILABLE]
 No scenario is available for your current settings
+
+[ID_MAP_OPENS_IN]
+Opens in {0}
+
+[ID_MAP_OPENS_IN_ALT]
+Opens in
+
+[ID_MAP_OPENS_IN_ALT2]
+Map opens in
+
+[ID_MAP_OPENS_IN_ALT3]
+Map opens in {0}
+
+[ID_MAP_OPENS_IN_ALT4]
+{0} opens in
+
+[ID_MAP_OPENS_IN_ALT5]
+{0} opens in {1}
+
+[ID_MAP_SCHEDULE_OPENING_NEXT]
+Opening Next
+
+[ID_MAP_SCHEDULE_OPENING_NEXT_UP]
+Next Up
+
+[ID_MAP_TEMPORARILY_CLOSED]
+Temporarily Closed
+
+[ID_MAP_TEMPORARILY_LOCKED]
+Temporarily Locked
 
 [ID_MARKER_ARC_CARGO_DROP]
 ARC Cargo Drop

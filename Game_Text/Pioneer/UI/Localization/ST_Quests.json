@@ -42,7 +42,7 @@
         "ID_QUESTS_OPTIONAL_AND_QUEST": "(Optional) {0}",
         "ID_QUESTS_OPTIONAL_ABBREVIATION": "OPT",
         "ID_QUESTS_COMPLETE_N_OF": "Complete {0}",
-        "ID_QUESTS_COMPLETE_EITHER_OR": "Complete either or",
+        "ID_QUESTS_COMPLETE_EITHER_OR": "Complete either",
         "ID_QUESTS_QUEST_SUPPLIES": "Quest supplies",
         "ID_QUESTS_BONUS_REWARDS": "Bonus rewards",
         "ID_QUESTS_MORE": "More",
@@ -189,7 +189,8 @@
           "Status": "approved"
         },
         "ID_QUESTS_COMPLETE_EITHER_OR": {
-          "Status": "approved"
+          "Status": "approved",
+          "Note": ""
         },
         "ID_QUESTS_FRIGATE": {
           "Status": "approved"

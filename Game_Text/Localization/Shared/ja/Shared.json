@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "（長押し）{0}",
     "ID_SHARED_DISABLED": "無効",
     "ID_SHARED_ENABLED": "有効",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "不可"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "{Reasons}の理由で注意が出ています。",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "不可",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "不適切な言葉",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "現在はランダムに生成された名前が設定されています。クールダウン終了後、新しい表示名を選択できるようになります。",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "ランダムな名前に変更され、クールダウンが発生するまで、あと{Retries} {Retries}|plural(one=回,other=回)試行できます。"
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "システム上で「Auto Clicker」が実行中であることが検出されました。",

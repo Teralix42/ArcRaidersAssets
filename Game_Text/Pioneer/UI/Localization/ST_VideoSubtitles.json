@@ -642,7 +642,22 @@
         "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_130": "You worried the contradas won’t be able to hold hands and sing along?",
         "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_140": "A little. But I’ll make them. They will enjoy themselves, by force.",
         "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_150": "Yes. That’s… famously how fun goes.",
-        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_160": "Oh, be quiet and sit down. It’s time to see the gift I got you."
+        "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_160": "Oh, be quiet and sit down. It’s time to see the gift I got you.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_010": "I see the guests have arrived.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_020": "Quite.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_030": "What do you make of them?",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_040": "You know that one, don’t you?",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_050": "You could say that. He’s a good engineer – not much of a talker, though. He was weirdly insistent on getting invited to this. Not something he’d usually be into.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_060": "Well, I’m sure even engineers can have agendas.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_070": "What do you think the Collector wants?",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_080": "I have no idea. We’re always the ones begging Vaulto for old files. I’m just happy one of them came out for some fresh air.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_090": "Right, ‘cause our air is fresh. Maybe to Lance.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_100": "He’ll be the one to keep an eye on.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_110": "Mr. Generalissimo? You don’t say.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_120": "I feel like you might be paranoid.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_130": "In case you forgot, that is my entire job.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_140": "Well, then. I think we’re all finally here.",
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_115": "It’s not all that bravado I’m worried about. Murteta has been talking to us less and less. I feel like they’re keeping things from us."
       },
       "KeysToMetaData": {
         "ID_VIDEOSUB_ONSCREEN_EMBARKPRESENTS": {
@@ -2906,6 +2921,51 @@
           "Status": "approved"
         },
         "ID_VIDEOSUB_FLICKERINGFLAMES_UPDATEMOVIE_150": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_010": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_020": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_030": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_040": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_050": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_060": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_070": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_080": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_090": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_100": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_110": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_120": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_130": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_140": {
+          "Status": "approved"
+        },
+        "ID_VIDEOSUB_FLICKERINGFLAMES20_PROJECTINTROMOVIE_115": {
           "Status": "approved"
         }
       }

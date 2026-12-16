@@ -27,15 +27,18 @@
             "UserDescription": "",
             "AutoDescription": ""
           },
-          "Health": 23100.0
+          "Health": 27500.0
         },
         {
-          "IdentifierQueryName": "[Part.Decorator.ID.Leg] [Part.Decorator.Group.Weakpoint] ",
+          "IdentifierQueryName": "[Part.Decorator.ID.Leg] [Part.Decorator.Group.Relative.Lower] [Part.Decorator.Group.Weakpoint] ",
           "IdentifierQuery": {
             "TokenStreamVersion": 0,
             "TagDictionary": [
               {
                 "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Lower"
               },
               {
                 "TagName": "Part.Decorator.Group.Weakpoint"
@@ -47,16 +50,50 @@
               5,
               2,
               2,
-              1,
+              2,
               0,
+              1,
               3,
               1,
-              1
+              2
             ],
             "UserDescription": "",
-            "AutoDescription": " ALL(  ALL( Part.Decorator.ID.Leg ),\n  NONE( Part.Decorator.Group.Weakpoint ) )"
+            "AutoDescription": " ALL(  ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Lower ),\n  NONE( Part.Decorator.Group.Weakpoint ) )"
           },
-          "Health": 4050.0
+          "Health": 2900.0
+        },
+        {
+          "IdentifierQueryName": "[Part.Decorator.ID.Leg] [Part.Decorator.Group.Relative.Upper] [Part.Decorator.Group.Weakpoint] ",
+          "IdentifierQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Upper"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Weakpoint"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              5,
+              2,
+              2,
+              2,
+              0,
+              1,
+              3,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL(  ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Upper ),\n  NONE( Part.Decorator.Group.Weakpoint ) )"
+          },
+          "Health": 3400.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Head",
@@ -119,7 +156,7 @@
             "UserDescription": "",
             "AutoDescription": " ANY( Part.Decorator.Group.Weakpoint )"
           },
-          "Health": 6000.0
+          "Health": 2180.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.HealthGroup.Base",
@@ -140,7 +177,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.HealthGroup.Base )"
           },
-          "Health": 5250.0
+          "Health": 3150.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.HealthGroup.Legs",
@@ -161,7 +198,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.HealthGroup.Legs )"
           },
-          "Health": 1500.0
+          "Health": 735.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.HealthGroup.SubParts",
@@ -249,7 +286,7 @@
             "UserDescription": "",
             "AutoDescription": " ANY( Part.Decorator.ID.Armor )"
           },
-          "Health": 300.0
+          "Health": 420.0
         },
         {
           "IdentifierQueryName": "Part.HealthGroup.Indestructable",

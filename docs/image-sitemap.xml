@@ -587,6 +587,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_BlueGateNomads_EntryTiles.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_BuriedCity_EntryTile.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_CieloSerenoObservatory_EntryTile.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_HotelPanoramaAzzurro.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_HydroponicDomes_EntryTile.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_LaunchTowers_EntryTile.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_PendolaPass_EntryTile.webp</image:loc></image:image>
@@ -597,7 +598,6 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_WinterEvent_EntryTile_2.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_WinterEvent_EntryTile_3.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_Toledo_BallisticGondola_Landscape_.webp</image:loc></image:image>
-<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_Topside_HotelPanoramaAzzurro_Landscape.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_Topside_MANTIKOR_Landscape.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_WinterEvent_FreeForm.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_WinterEvent_Landscape_1.webp</image:loc></image:image>
@@ -622,6 +622,7 @@
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/codex/other-arc/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_ARC_EntryTile.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_ARC_Landscape.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/codex/other-arccourier/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_ARCCourier_EntryTile.webp</image:loc></image:image>
@@ -739,6 +740,7 @@
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/codex/toledo-outpost/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Toledo_Outpost_EntryTile.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_ARC_Landscape.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/codex/toledo-raider-hatches/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Toledo_RaiderHatches_EntryTile.webp</image:loc></image:image>
@@ -785,7 +787,8 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_Topside_CieloSerenoObservatory_Landscape.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/codex/topside-hotel-panorama-azzurro/</loc>
-<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_Topside_HotelPanoramaAzzurro_Landscape.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_HotelPanoramaAzzurro.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_ARC_Landscape.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/codex/topside-hydroponic-domes/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Topside_HydroponicDomes_EntryTile.webp</image:loc></image:image>
@@ -871,6 +874,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Consumables/AgaveJuice/T_UI_Icon_Consumable_AgaveJuice.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Consumables/Apricot/T_UI_Icon_Consumable_Apricot.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Consumables/Bandage_01/T_UI_Icon_HealingHoT_Small.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Consumables/Defib/T_UI_Icon_Defibrillator.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Consumables/FruitMix/T_UI_Icon_Consumable_FruitMix.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Consumables/HealingHoT_Improvised/T_UI_Icon_HealingHoT_Improvised.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Consumables/Lemon/T_UI_Icon_Consumable_Lemon.webp</image:loc></image:image>
@@ -936,6 +940,8 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Baton_01/T_UI_Icon_Salvage_Baton_01.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Battery/T_UI_Icon_Salvage_Battery.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BicyclePump_01/T_UI_Icon_Salvage_BicyclePump_01.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BlizzardKeyItem/T_UI_Icon_Salvage_BlizzardKeyItem.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BlizzardKeyItem_Expired/T_UI_Icon_Salvage_BlizzardKeyItem_Expired.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BlueGateUtilityKey1/T_UI_Icon_Salvage_BlueGateUtilityKey1.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BlueGateUtilityKey2/T_UI_Icon_Salvage_BlueGateUtilityKey2.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BlueGateUtilityKey3/T_UI_Icon_Salvage_BlueGateUtilityKey3.webp</image:loc></image:image>
@@ -947,6 +953,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BureauDeskLamp/T_UI_Icon_Salvage_BureauDeskLamp.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BuriedCityUtilityKey1/T_UI_Icon_Salvage_BuriedCityUtilityKey1.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BuriedCityUtilityKey2/T_UI_Icon_Salvage_BuriedCityUtilityKey2.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BuriedCityUtilityKey3/T_UI_Icon_Salvage_BuriedCityUtilityKey3.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/BuriedCityUtilityKey4/T_UI_Icon_Salvage_BuriedCityUtilityKey4.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/CameraLens_01/T_UI_Icon_Salvage_CameraLens_01.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/CandleHolder_01/T_UI_Icon_Salvage_CandleHolder.webp</image:loc></image:image>
@@ -1100,7 +1107,9 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Processor/T_UI_Icon_Salvage_Processor.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Projector_01/T_UI_Icon_Salvage_Projector_01.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_AivasPatch/T_UI_Icon_Salvage_Quest_AivasPatch.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_BrokenCompass/T_UI_Icon_Salvage_Quest_BrokenCompass.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_CelesteJournal/T_UI_Icon_Salvage_Quest_CelesteJournal.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_CollectorCircuitry/T_UI_Icon_Salvage_Quest_CollectorCircuitry.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_DodgersNote/T_UI_Icon_Salvage_Quest_DodgersNote.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_ECMeter/T_UI_Icon_Salvage_Quest_ECMeter.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_ESRAnalyzer/T_UI_Icon_Salvage_Quest_ESRAnalyzer.webp</image:loc></image:image>
@@ -1114,7 +1123,9 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_Moisture_Probe/T_UI_Icon_Salvage_Quest_Moisture_Probe.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_Official_Shutdown_Documentation/T_UI_Icon_Salvage_Quest_Official_Shutdown_Documentation.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_OldMarket_Card/T_UI_Icon_Salvage_Quest_OldMarket_Card.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_OldReport/T_UI_Icon_Salvage_Quest_OldReport.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_Plant/T_UI_Icon_Salvage_Quest_Plant.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_PreciousCargo/T_UI_Icon_PreciousHardDrive.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_PrecisionGimbal/T_UI_Icon_Salvage_Quest_PrecisionGimbal.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_RaiderFlag/T_UI_Icon_Salvage_Quest_RaiderFlag.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Items/Salvage/Quest_RareBooks/T_UI_Icon_Salvage_Quest_RareBooks.webp</image:loc></image:image>
@@ -1300,7 +1311,9 @@
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/maps/map-conditions/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/World/MapConditions/T_UI_MapCondition_BirdCity.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/World/MapConditions/T_UI_MapCondition_Blizzard.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/World/MapConditions/T_UI_MapCondition_BuriedTreasure.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/World/MapConditions/T_UI_MapCondition_Ceasefire.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/World/MapConditions/T_UI_MapCondition_ColdSnap.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/World/MapConditions/T_UI_MapCondition_ElectromagneticStorm.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/World/MapConditions/T_UI_MapCondition_Extractor.webp</image:loc></image:image>
@@ -1559,6 +1572,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Angler/T_UI_Icon_Outfit_Angler.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/AntlerShaman/T_UI_Icon_Outfit_AntlerShaman.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/ArcCore/T_UI_Icon_Outfit_ArcCore.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Aries/T_UI_Icon_Outfit_Aries.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Aviator/T_UI_Icon_Outfit_Aviator.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Bandit/T_UI_Icon_Outfit_Bandit.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Banshee/T_UI_Icon_Outfit_Banshee.webp</image:loc></image:image>
@@ -1633,6 +1647,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/StationMaster/T_UI_Icon_Outfit_StationMaster.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Stealth/T_UI_Icon_Outfit_Stealth.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/TheKid/T_UI_Icon_Outfit_TheKid.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Theraphosa/T_UI_Icon_Outfit_Theraphosa.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/TickHunter/T_UI_Icon_Outfit_TickHunter.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Vale/T_UI_Icon_Outfit_Vale.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Vanguard/T_UI_Icon_Outfit_Vanguard.webp</image:loc></image:image>
@@ -1699,7 +1714,10 @@
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/nascosto/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Ghillie/T_UI_Icon_Outfit_Ghillie.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Images/Carousel/T_UI_Carousel_Nascosto_Recolor.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Bundles_Outfit/16_9/T_UI_StoreTile_Nascosto_Recolor_16_9.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Bundles_Outfit/T_UI_StoreTile_Nascosto_9_16.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Bundles_Outfit/T_UI_StoreTile_Nascosto_Recolor_9_16.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/nessuno/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Bandit/T_UI_Icon_Outfit_Bandit.webp</image:loc></image:image>
@@ -1735,6 +1753,9 @@
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/radio-renegade/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Vale/T_UI_Icon_Outfit_Vale.webp</image:loc></image:image>
+</url>
+<url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/ragno/</loc>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Theraphosa/T_UI_Icon_Outfit_Theraphosa.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/rawhide/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/NomadShroud/T_UI_Icon_Outfit_NomadShroud.webp</image:loc></image:image>
@@ -1778,7 +1799,10 @@
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/sandwalker/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/ScourgeRider/T_UI_Icon_Outfit_ScourgeRider.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Images/Carousel/T_UI_Carousel_Sandwalker_Recolor.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Bundles_Outfit/16_9/T_UI_StoreTile_Nascosto_Recolor_16_9.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Bundles_Outfit/T_UI_StoreTile_Sandwalker_9_16.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Bundles_Outfit/T_UI_StoreTile_Sandwalker_Recolor_9_16.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/scorta/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Orvax/T_UI_Icon_Outfit_Orvax.webp</image:loc></image:image>
@@ -1790,6 +1814,10 @@
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/sheath/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/MaskShift/T_UI_Icon_Outfit_MaskShift.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Bundles_Outfit/T_UI_StoreTile_Sheath_9_16.webp</image:loc></image:image>
+</url>
+<url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/shepherd/</loc>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Aries/T_UI_Icon_Outfit_Aries.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Store/Store_2/Store_2_Thumbnails/T_UI_StoreTile_Shepherd_9_16_DLC_Thumbnail.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/outfits/slugger/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Cosmetics/Characters/Skins/Outfit/Sport/T_UI_Icon_Outfit_Sport.webp</image:loc></image:image>
@@ -1913,17 +1941,31 @@
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/people/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Apollo.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Celeste.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Lance.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_People_NomadicEnvoys_EntryTile.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_People_RustBeltMutiny_EntryTile.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Shani.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_TianWen.webp</image:loc></image:image>
+</url>
+<url><loc>https://teralix42.github.io/ArcRaidersAssets/people/lance/</loc>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Lance.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_Lance_Media_FreeForm.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/people/nomadic-envoys/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_People_NomadicEnvoys_EntryTile.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_People_NomadicEnvoys_Landscape.webp</image:loc></image:image>
 </url>
+<url><loc>https://teralix42.github.io/ArcRaidersAssets/people/rust-belt-mutiny/</loc>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_People_RustBeltMutiny_EntryTile.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_People_RustBeltMutiny_Landscape.webp</image:loc></image:image>
+</url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/people/shani/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_Shani.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_Shani_Media_FreeForm.webp</image:loc></image:image>
+</url>
+<url><loc>https://teralix42.github.io/ArcRaidersAssets/people/stella-montis-researchers/</loc>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_People_RustBeltMutiny_EntryTile.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/WithinEntry/T_UI_Codex_People_RustBeltMutiny_Landscape.webp</image:loc></image:image>
 </url>
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/people/tian-wen/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Codex/EntryTile/T_UI_Codex_TianWen.webp</image:loc></image:image>
@@ -1977,6 +2019,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Core/UI/UI_Elements/Icons/Items/T_UI_Item_BOX-Container_Ammobullets.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Core/UI/UI_Elements/Icons/Map/T_UI_Icon_Event-ARC-Probe.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Core/UI/UI_Elements/Icons/Map/T_UI_Icon_Event-Raider-Supply.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Core/UI/UI_Elements/Icons/Map/T_UI_Icon_Extraction-Metro.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Core/UI/UI_Elements/Icons/Map/T_UI_Icon_General-Map-Pin.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Core/UI/UI_Elements/Icons/Map/T_UI_Icon_General-Ping.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Core/UI/UI_Elements/Icons/Map/T_UI_Icon_General-Player.webp</image:loc></image:image>
@@ -2131,11 +2174,13 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PC/T_UI_Input_PC_Space_Alt.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PC/T_UI_Input_PC_Thumb-Mouse-Button-2.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PC/T_UI_Input_PC_Thumb-Mouse-Button.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PC/T_UI_Input_PC_WASD.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Dpad-Down.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Dpad-Left.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Dpad-Right.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Dpad-Up.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Dpad-Up_Down.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Dpad.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Gamepad_FaceButton_Bottom.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Gamepad_FaceButton_Left.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/PS/T_UI_Input_PS_Gamepad_FaceButton_Right.webp</image:loc></image:image>
@@ -2170,6 +2215,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Dpad-Left.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Dpad-Right.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Dpad-Up.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Dpad.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_FaceButton_Bottom.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_FaceButton_Left.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_FaceButton_Right.webp</image:loc></image:image>
@@ -2178,12 +2224,20 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftShoulder.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftThumbstick.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftTrigger.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftX.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftX_Left.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftX_Right.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftY.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftY_Down.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_LeftY_Up.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_Right2D.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_RightShoulder.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_RightThumbstick.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_RightTrigger.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_RightX.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_RightX_Left.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_RightY.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_RightY_Up.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_Special_Left.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Inputs/XB/T_UI_Input_XB_Gamepad_Special_Right.webp</image:loc></image:image>
 </url>
@@ -2249,6 +2303,7 @@
 <url><loc>https://teralix42.github.io/ArcRaidersAssets/ui/map-conditions/</loc>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Map_Conditions/T_Icon_Event.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Map_Conditions/T_Icon_MapCondition_BirdCity.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Map_Conditions/T_Icon_MapCondition_Blizzard.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Map_Conditions/T_Icon_MapCondition_BuriedTreasure.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Map_Conditions/T_Icon_MapCondition_Frost.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/Map_Conditions/T_Icon_MapCondition_LaunchTower.webp</image:loc></image:image>
@@ -2297,6 +2352,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_ClearLoadout.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_CurrencyWallet.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_EoR_DBNO.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_EoR_Revive.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_ExclaimationMark.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_ExpandStash.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_INVENTORY_DropItem.webp</image:loc></image:image>
@@ -2329,6 +2385,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Codex_Video_Play.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Credits.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Currency_Premium.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Daily_Offer.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Eject.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_EnterSurface.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Exchange.webp</image:loc></image:image>
@@ -2340,6 +2397,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Expedition_Badge_5.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Extraction_Fan.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Filter.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Flickering_Flames.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_IncompatibleLoadout.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_LevelUp.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Map_Region.webp</image:loc></image:image>
@@ -2351,6 +2409,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_PC_Cafe_Mission_1h.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_PC_Cafe_Mission_2h.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Payload.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_PvE.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_RO_Legacy_01.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_RP_DLC_01.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_Reroll_01.webp</image:loc></image:image>
@@ -2375,6 +2434,7 @@
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_System_Moreoptions.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_System_Objective_EnemyBoss.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_System_Ping_Bunker.webp</image:loc></image:image>
+<image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_System_Questionmark.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_System_Tiers.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_System_Tiers_Roman.webp</image:loc></image:image>
 <image:image><image:loc>https://teralix42.github.io/ArcRaidersAssets/media/Images/Icons/T_UI_Icon_System_Up-Arrow.webp</image:loc></image:image>

@@ -51,7 +51,8 @@
         "ID_ENEMY_COURIER_NAME": "Courier",
         "ID_ENEMY_FRIGATE": "ARC Frigate",
         "ID_ENEMY_FRIGATE_ALT": "Frigate",
-        "ID_ENEMY_ROSE_NAME_ALT1": "Frigate Ground Cannon"
+        "ID_ENEMY_ROSE_NAME_ALT1": "Frigate Ground Cannon",
+        "ID_ENEMY_HUNTER_NAME": "Hunter"
       },
       "KeysToMetaData": {
         "ID_ENEMY_PEPPERMINT_NAME": {

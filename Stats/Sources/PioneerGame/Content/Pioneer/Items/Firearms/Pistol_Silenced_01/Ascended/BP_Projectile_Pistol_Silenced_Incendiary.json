@@ -61,6 +61,10 @@
         "ObjectName": "EffectDataAsset'DA_Impacts_Incendiary'",
         "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Impacts/DA_Impacts_Incendiary.0"
       },
+      "ExtraDetonationEffectPreset": {
+        "ObjectName": "EffectDataAsset'DA_Impacts_Incendiary_FireAddon'",
+        "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Impacts/DA_Impacts_Incendiary_FireAddon.0"
+      },
       "DetonationEffectSizeParam": 0.4,
       "ImpactEffects": [
         {

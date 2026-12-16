@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "아파트나 주택에서 내가 필요한 걸 찾을 수 있을 거예요. 파묻힌 도시부터 시작해 봐요.",
     "365B8E0F43772E2662D809BA40054A16": "제가 찾는 부품은 아무 데나 널린 게 아니에요. 엑소더스 준비를 하던 곳으로 가셔야 해요.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "파묻힌 도시의 갤러리아에서 축구공을 찾을 수 있을 겁니다. 다른 장소가 더 안전하긴 하겠지만. 좋을 대로 하세요."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "듀오 대 듀오",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "솔로 레이더로 스쿼드를 상대하세요. 레벨 {0}에서 잠금 해제됩니다.",
+    "ID_LONE_WOLF_TITLE_ALT": "외로운 늑대",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "외로운 늑대 보너스",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "외로운 늑대 잠금 해제됨",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "솔로 대 스쿼드 플레이",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "솔로로 플레이",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "파티로 플레이",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "솔로 대 솔로",
+    "ID_LONE_WOLF_TITLE": "솔로 대 스쿼드",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "솔로 대 스쿼드",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "솔로 대 스쿼드 보너스",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "솔로 대 스쿼드 잠금 해제됨",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "스쿼드 대 스쿼드",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "이제 솔로 레이더로 스쿼드를 상대할 수 있습니다.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "'솔로 대 스쿼드'는 파티에 속하지 않은 상태에서 스쿼드 채우기가 꺼져 있을 때만 플레이할 수 있습니다.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "스쿼드 채우기가 켜져 있으면 '솔로 대 스쿼드'를 플레이할 수 없습니다.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "파티에 속해 있으면 '솔로 대 스쿼드'를 플레이할 수 없습니다."
   }
 }

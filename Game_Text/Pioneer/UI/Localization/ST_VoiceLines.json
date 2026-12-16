@@ -2525,7 +2525,15 @@
         "D9432FE84BF984D43D3A50B418826A17": "Celeste thinks she can win everyone over if she tries hard enough. She doesn’t overhear the things I do.",
         "FAA06FD84A300856BE6FE08544FC22CE": "The representative they sent from Murteta is bad news. I think everyone should know their lane, and stay in it.",
         "67F9F89043978329B71F05B90155238C": "Ferrovia seems on edge. I’d like to know why.",
-        "1DE5ABB34D92DD580AB987BB80B1D934": "I see what Celeste is doing. I’d just prefer not to think about the past."
+        "1DE5ABB34D92DD580AB987BB80B1D934": "I see what Celeste is doing. I’d just prefer not to think about the past.",
+        "902502464D45DDF65D94FDB957B3D580": "Makes me happy to see so many Ferrovians in the plaza. Always good to see old friends.",
+        "7E403FBE485826F7BDC3E7AAECC7F2FD": "You know, cooking is kind of like being a kitchen mechanic. I smell nicer after a shift in the kitchens than here, though.",
+        "E72CEA2440CE2963ACE481A7B30D4B01": "Did I see you in the kitchens earlier? I hope you liked my green beans.",
+        "B05B9E19427C19C9FBB7869F2ED68BA3": "The guy from Murteta freaks me out a little. I'm grateful he hasn’t come by the shop.",
+        "7796AEA747A5C0371A4FAA81DBB6B383": "The food smells soooo good. I assume.",
+        "C8AA098E4841D6EA56E666B7E2481F43": "I’ve been trying to talk to that nice lady from Vaulto, but she keeps running away from me. Do I look scary to you?",
+        "B3585CA94E3A3255AB0B718067ECB6D1": "Celeste took away my blow torch. I thought it was a fun way to celebrate.",
+        "6AD46D304E961154D7F8A1BD619D2D43": "A lot of Ferrovians have been asking me for new gear. Smells like trouble to me."
       },
       "KeysToMetaData": {
         "A980331741FB8664EA6021838418924D": {
@@ -12545,46 +12553,92 @@
           "Status": "approved"
         },
         "78C0B6E44A64506F629365AFF6027006": {
-          "Note": "Celeste - Frontend.EnterTrade.Tier1"
+          "Note": "Celeste - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "5B90B66F4B62A4C1B1F3E58C1818A34C": {
-          "Note": "Celeste - Frontend.EnterTrade.Tier1"
+          "Note": "Celeste - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "F15FFBB94118485B40DE249FEA58804B": {
-          "Note": "Celeste - Frontend.EnterTrade.Tier1"
+          "Note": "Celeste - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "2209EC8F4EC122517FDE4A9316188E5B": {
-          "Note": "Celeste - Frontend.EnterTrade.Tier1"
+          "Note": "Celeste - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "266344A94974F188966B05BE49929ACB": {
-          "Note": "Celeste - Frontend.EnterTrade.Tier1"
+          "Note": "Celeste - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "D2B807FF4FF11A919A9343AD9A4BEE3D": {
-          "Note": "Celeste - Frontend.EnterTrade.Tier1"
+          "Note": "Celeste - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "93B7427D4A1F368084D505B79588E041": {
-          "Note": "Celeste - Frontend.EnterTrade.Tier1"
+          "Note": "Celeste - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "27B16CF94756748642701D807A5CA9A3": {
-          "Note": "Shani - Frontend.EnterTrade.Tier1"
+          "Note": "Shani - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "C8EEF5EF44080B72202727BD6654F692": {
-          "Note": "Shani - Frontend.EnterTrade.Tier1"
+          "Note": "Shani - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "465C20DB424E05765ECFADB52C3F81BF": {
-          "Note": "Shani - Frontend.EnterTrade.Tier1"
+          "Note": "Shani - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "D9432FE84BF984D43D3A50B418826A17": {
-          "Note": "Shani - Frontend.EnterTrade.Tier1"
+          "Note": "Shani - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "FAA06FD84A300856BE6FE08544FC22CE": {
-          "Note": "Shani - Frontend.EnterTrade.Tier1"
+          "Note": "Shani - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "67F9F89043978329B71F05B90155238C": {
-          "Note": "Shani - Frontend.EnterTrade.Tier1"
+          "Note": "Shani - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         },
         "1DE5ABB34D92DD580AB987BB80B1D934": {
-          "Note": "Shani - Frontend.EnterTrade.Tier1"
+          "Note": "Shani - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "902502464D45DDF65D94FDB957B3D580": {
+          "Note": "Apollo - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "7E403FBE485826F7BDC3E7AAECC7F2FD": {
+          "Note": "Apollo - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "E72CEA2440CE2963ACE481A7B30D4B01": {
+          "Note": "Apollo - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "B05B9E19427C19C9FBB7869F2ED68BA3": {
+          "Note": "Apollo - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "7796AEA747A5C0371A4FAA81DBB6B383": {
+          "Note": "Lance - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "C8AA098E4841D6EA56E666B7E2481F43": {
+          "Note": "Lance - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "B3585CA94E3A3255AB0B718067ECB6D1": {
+          "Note": "Lance - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
+        },
+        "6AD46D304E961154D7F8A1BD619D2D43": {
+          "Note": "TianWen - Frontend.EnterTrade.Tier1",
+          "Status": "approved"
         }
       }
     }

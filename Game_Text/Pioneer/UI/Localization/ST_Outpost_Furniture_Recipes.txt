@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_Outpost_Furniture_Recipes
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_OUTPOST_FURNITURE_RECIPE_ALPINEWARDROBE_01]
 Alpine Wardrobe Design
@@ -28,6 +28,9 @@ Cafeteria Table Design
 
 [ID_OUTPOST_FURNITURE_RECIPE_CARPOOLTABLE]
 CarPoolTable
+
+[ID_OUTPOST_FURNITURE_RECIPE_CASTIRONSTOVE_DESIGN]
+Cast Iron Stove Design
 
 [ID_OUTPOST_FURNITURE_RECIPE_CA_LAMPDESK_01_A]
 Archive Desk Lamp Design
@@ -135,13 +138,16 @@ Hotel Chair Design
 MidCenturyTable
 
 [ID_OUTPOST_FURNITURE_RECIPE_OFFERINGSCONSOLE]
-OfferingsConsole
+Offering Display Table Design
 
 [ID_OUTPOST_FURNITURE_RECIPE_OFFERINGTABLE]
 Offering Display Table Design
 
 [ID_OUTPOST_FURNITURE_RECIPE_OFFERINGTABLE_UNLOCK]
 Offering Display Table Design (Unlock)
+
+[ID_OUTPOST_FURNITURE_RECIPE_ORNATECOTTAGESOFA]
+Ornate Cottage Sofa Design
 
 [ID_OUTPOST_FURNITURE_RECIPE_PIZZAMASCOT_01]
 PizzaMascot 01

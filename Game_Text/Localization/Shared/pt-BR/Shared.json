@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "(Segurar) {0}",
     "ID_SHARED_DISABLED": "Desativado",
     "ID_SHARED_ENABLED": "Ativado",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Inválido"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Sinalizado por {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Inválido",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Profanidade",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Por hora, demos a você um nome gerado aleatoriamente. Você poderá escolher um novo nome de exibição quando o tempo de espera terminar.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "{Retries} {Retries}|plural(one=tentativa,other=tentativas) restando antes que você receba um nome aleatório e precise esperar para mudá-lo."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "Foi detectado um \"simulador de cliques\" em execução no sistema.",

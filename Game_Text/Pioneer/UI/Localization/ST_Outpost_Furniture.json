@@ -120,7 +120,7 @@
         "ID_OUTPOST_FURNITURE_CLOTHINGRACK": "Clothing Rack",
         "ID_OUTPOST_FURNITURE_FANCYARMCHAIR": "Fancy Armchair",
         "ID_OUTPOST_FURNITURE_OFFERINGTABLE": "Offering Display Table",
-        "ID_OUTPOST_FURNITURE_OFFERINGSCONSOLE": "OfferingsConsole",
+        "ID_OUTPOST_FURNITURE_OFFERINGSCONSOLE": "Offering Display Table",
         "ID_OUTPOST_FURNITURE_MIDCENTURYTABLE": "MidCenturyTable",
         "ID_OUTPOST_FURNITURE_DATACABINET": "Data Cabinet",
         "ID_OUTPOST_FURNITURE_STASH_01_A_DATACABINET": "Battered Data Cabinet",
@@ -134,7 +134,9 @@
         "ID_OUTPOST_FURNITURE_CARPOOLTABLE": "CarPoolTable",
         "ID_OUTPOST_FURNITURE_SPEARFISHTROPHY": "SpearfishTrophy",
         "ID_OUTPOST_FURNITURE_TORCHESSTATUETTES_01_A": "TorchesStatuettes 01 A",
-        "ID_OUTPOST_FURNITURE_TORCHESSTATUETTES_01_B": "TorchesStatuettes 01 B"
+        "ID_OUTPOST_FURNITURE_TORCHESSTATUETTES_01_B": "TorchesStatuettes 01 B",
+        "ID_OUTPOST_FURNITURE_FLICKERINGFLAMESP2REWARD_CASTIRONSTOVE": "Cast Iron Stove",
+        "ID_OUTPOST_FURNITURE_ORNATECOTTAGESOFA": "Ornate Cottage Sofa"
       },
       "KeysToMetaData": {
         "ID_OUTPOST_FURNITURE_WEAPONDISPLAY_01_C": {
@@ -489,6 +491,16 @@
           "Status": "approved"
         },
         "ID_OUTPOST_FURNITURE_WARDROBE_01_B_NEWSTRING": {
+          "Status": "approved"
+        },
+        "ID_OUTPOST_FURNITURE_FLICKERINGFLAMESP2REWARD_CASTIRONSTOVE": {
+          "Status": "approved"
+        },
+        "ID_OUTPOST_FURNITURE_OFFERINGSCONSOLE": {
+          "Note": "",
+          "Status": "approved"
+        },
+        "ID_OUTPOST_FURNITURE_ORNATECOTTAGESOFA": {
           "Status": "approved"
         }
       }

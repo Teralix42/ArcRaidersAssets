@@ -42,7 +42,8 @@
         "ID_CUSTOMIZATION_HAIR_BACKSLICKNEAT": "Slickback Neat",
         "ID_CUSTOMIZATION_HAIR_BACKSLICK": "Slickback",
         "ID_CUSTOMIZATION_HAIR_HIGHPONY": "High Ponytail",
-        "ID_CUSTOMIZATION_HAIR_DREADSSHORT": "Short Dreads"
+        "ID_CUSTOMIZATION_HAIR_DREADSSHORT": "Short Dreads",
+        "ID_CUSTOMIZATION_HAIR_CEASERCUT": "Caesar Cut"
       },
       "KeysToMetaData": {
         "ID_CUSTOMIZATION_HAIR_BUZZCUT": {
@@ -149,6 +150,10 @@
         },
         "ID_CUSTOMIZATION_HAIR_HIGHPONY": {
           "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_HAIR_CEASERCUT": {
+          "Status": "approved",
+          "Note": ""
         }
       }
     }

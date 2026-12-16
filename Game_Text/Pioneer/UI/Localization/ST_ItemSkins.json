@@ -77,7 +77,18 @@
         "ID_ITEMSKINS_GREASEDINDEX": "Taurus",
         "ID_ITEMSKINS_RELICTERRACOTTA_UNLOCK_REQUIREMENT": "Requires learning the Sundog Stencil",
         "ID_ITEMSKINS_SHRINEVIRIDIAN_UNLOCK_REQUIREMENT": "Requires learning the Malocchio Stencil",
-        "ID_ITEMSKINS_GREASEDINDEX_UNLOCK_REQUIREMENT": "Requires learning the Taurus Stencil"
+        "ID_ITEMSKINS_GREASEDINDEX_UNLOCK_REQUIREMENT": "Requires learning the Taurus Stencil",
+        "ID_ITEMSKINS_CUSTOMIZATION_TAB_TITLE": "Stencils",
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_GRID_TITLE": "Weapons in Inventory",
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_PANEL_COMPATIBLE_STENCILS": "Compatible Stencils",
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_SOURCE_INROUND": "Found in round",
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_TAB_LABEL": "Stencils",
+        "ID_ITEMSKINS_THERAPHOSA": "Common Blue",
+        "ID_ITEMSKINS_THERAPHOSA_UNLOCK_REQUIREMENT": "Requires learning the Common Blue Stencil",
+        "ID_ITEMSKINS_RUSTSCRAPE_UNLOCK_REQUIREMENT": "Requires learning the Common Blue Stencil",
+        "ID_ITEMSKINS_RUSTSCRAPE": "Common Blue",
+        "ID_ITEMSKINS_FULGURITE": "Common Blue",
+        "ID_ITEMSKINS_FULGURITE_UNLOCK_REQUIREMENT": "Requires learning the Common Blue Stencil"
       },
       "KeysToMetaData": {
         "ID_ITEMSKINS_STENCIL_ALREADY_APPLIED": {
@@ -222,6 +233,39 @@
         },
         "ID_ITEMSKINS_LABEL_STENCIL_APPLIED": {
           "Note": "When a player selects a stencil tile that's already applied to the weapon, show this string in the right panel",
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_GRID_TITLE": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_PANEL_COMPATIBLE_STENCILS": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_SOURCE_INROUND": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_TAB_LABEL": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_RELICTERRACOTTA": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_SHRINEVIRIDIAN": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_GREASEDINDEX": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_RELICTERRACOTTA_UNLOCK_REQUIREMENT": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_SHRINEVIRIDIAN_UNLOCK_REQUIREMENT": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_GREASEDINDEX_UNLOCK_REQUIREMENT": {
+          "Status": "approved"
+        },
+        "ID_ITEMSKINS_CUSTOMIZATION_TAB_TITLE": {
           "Status": "approved"
         }
       }

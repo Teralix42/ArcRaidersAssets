@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "Você deve conseguir achar o que eu preciso em apartamentos e casas. Eu tentaria a Cidade Soterrada primeiro.",
     "365B8E0F43772E2662D809BA40054A16": "Você não vai achar as peças que eu preciso largadas por aí. Você vai ter que ir até onde o pessoal se preparou pro Êxodo.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "É capaz de encontrar uma bola de futebol na galeria da Cidade Soterrada, se bem que deve ter lugares mais seguros. Você quem sabe."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Duplas vs. Duplas",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Enfrente times como Raider solo. Desbloqueado no nível {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Lobo Solitário",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Bônus Lobo Solitário",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Lobo Solitário desbloqueado",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Jogando Solo vs. Times",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Jogando Solo",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Jogando em Grupo",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Solo vs. Solos",
+    "ID_LONE_WOLF_TITLE": "Solo vs. Times",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Solo vs. Times",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Bônus Solo vs. Times",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Solo vs. Times desbloqueado",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Times vs. Times",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Agora você pode enfrentar times como Raider solo.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Você só pode jogar Solo vs. Times quando não estiver em um grupo e \"Preencher time\" estiver desativado.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Você não pode jogar Solo vs. Times com \"Preencher time\" ativado.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Você não pode jogar Solo vs. Times quando estiver em grupo."
   }
 }

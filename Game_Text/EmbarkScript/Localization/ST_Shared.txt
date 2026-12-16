@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.9.0 — English
 ST_Shared
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1474595
 
 [ID_SHARED_DISABLED]
 Disabled
@@ -13,3 +13,15 @@ Enabled
 
 [ID_SHARED_INVALID_DISPLAY_TEXT]
 Invalid
+
+[ID_SHARED_MODERATION_DISPLAY_NAME_COOLDOWN_STARTED]
+Too many names were flagged. You'll keep your current name and can change it again in {Days} {Days}|plural(one=day,other=days).
+
+[ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED]
+Flagged for {Reasons}
+
+[ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT]
+{Retries} {Retries}|plural(one=try,other=tries) left before name changes go on cooldown
+
+[ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY]
+Profanity

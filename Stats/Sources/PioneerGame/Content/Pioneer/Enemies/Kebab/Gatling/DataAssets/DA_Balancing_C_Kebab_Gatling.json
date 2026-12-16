@@ -27,7 +27,7 @@
             "UserDescription": "Part.Decorator.ID.Frame",
             "AutoDescription": " ANY( Part.Decorator.ID.Frame )"
           },
-          "Health": 1050.0
+          "Health": 900.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Joint",
@@ -48,7 +48,7 @@
             "UserDescription": "Part.Decorator.ID.Joint",
             "AutoDescription": " ANY( Part.Decorator.ID.Joint )"
           },
-          "Health": 550.0
+          "Health": 480.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Core",
@@ -90,7 +90,7 @@
             "UserDescription": "Part.Decorator.ID.Weapon.GatlingGun",
             "AutoDescription": " ANY( Part.Decorator.ID.Weapon.GatlingGun )"
           },
-          "Health": 280.0
+          "Health": 242.0
         },
         {
           "IdentifierQueryName": "Part.Decorator.ID.Armor",
@@ -111,7 +111,7 @@
             "UserDescription": "",
             "AutoDescription": " ALL( Part.Decorator.ID.Armor )"
           },
-          "Health": 100.0
+          "Health": 50.0
         },
         {
           "IdentifierQueryName": "[Part.Decorator.ID.DummyRoot] [Part.Decorator.Group.Indestructible] ",
@@ -160,7 +160,7 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Segment )"
           },
           "DamageType": "EPioneerDamageType::Blunt",
-          "Damage": 1.5
+          "Damage": 1.7
         }
       ]
     }

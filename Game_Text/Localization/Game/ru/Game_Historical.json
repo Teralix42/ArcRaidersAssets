@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "То, что мне нужно, наверняка можно найти в домах и квартирах. Я бы начал с Погребенного города.",
     "365B8E0F43772E2662D809BA40054A16": "Нужные мне запчасти на дороге не валяются. Придется отправиться в место подготовки к Исходу.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "Возможно, тебе удастся найти мяч в галерее Погребенного города, хотя есть и более безопасные места. Тебе решать."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Пары против пар",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Сражайтесь с другими отрядами как рейдер-одиночка. Открывается на ур. {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Одинокий волк",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Бонус за «Одинокого волка»",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Режим «Одинокий волк» разблокирован",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Игра в одиночку против команд",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Игра в одиночку",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Игра в группе",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "В одиночку против одиночек",
+    "ID_LONE_WOLF_TITLE": "В одиночку против команд",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "В одиночку против команд",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Бонус за «В одиночку против команд»",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Режим «В одиночку против команд» разблокирован",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Команды против команд",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Теперь вы можете сражаться с командами в качестве рейдера-одиночки.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Играть в режиме «В одиночку против команд» можно, только если вы не состоите в группе, и функция «Заполнить команду» выключена.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Вы не можете играть в режиме «В одиночку против команд», пока включена функция «Заполнить команду».",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Вы не можете играть в режиме «В одиночку против команд», пока вы состоите в группе."
   }
 }

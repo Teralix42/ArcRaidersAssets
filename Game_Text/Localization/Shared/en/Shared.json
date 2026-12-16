@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "(Hold) {0}",
     "ID_SHARED_DISABLED": "Disabled",
     "ID_SHARED_ENABLED": "Enabled",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Invalid"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Flagged for {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Invalid",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Profanity",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "We've given you a randomly generated name for now. You can pick a new display name once the cooldown ends.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "{Retries} {Retries}|plural(one=try,other=tries) left before you get a random name and a cooldown."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "'Auto Clicker' was detected running on the system.",

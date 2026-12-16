@@ -124,7 +124,6 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | Armor_01_A | 350 | Armor | 0.4 | 3 |
 | Armor_02_A | 40 | Armor | 0.4 | 1 |
 | Armor_03_A | 40 | Armor | 0.4 | 1 |
-| Duct_01_A | 600 | Armor | 0.4 | 12 |
 | Flap_01_A | 150 | Normal | 1 | 8 |
 | UpperLeg_01_A | 640 | Sturdy | 0.4 | 5 |
 | Armor_04_A | 350 | Armor | 0.4 | 3 |
@@ -138,7 +137,6 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | Armor_01_B | 350 | Armor | 0.4 | 3 |
 | Armor_02_B | 40 | Armor | 0.4 | 1 |
 | Armor_03_B | 40 | Armor | 0.4 | 1 |
-| Duct_01_B | 600 | Armor | 0.4 | 12 |
 | Flap_01_B | 150 | Normal | 1 | 8 |
 | UpperLeg_01_B | 640 | Sturdy | 0.4 | 5 |
 | Armor_04_B | 350 | Armor | 0.4 | 3 |
@@ -152,7 +150,6 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | Armor_01_C | 350 | Armor | 0.4 | 3 |
 | Armor_02_C | 40 | Armor | 0.4 | 1 |
 | Armor_03_C | 40 | Armor | 0.4 | 1 |
-| Duct_01_C | 600 | Armor | 0.4 | 12 |
 | Flap_01_C | 150 | Normal | 1 | 8 |
 | UpperLeg_01_C | 640 | Sturdy | 0.4 | 5 |
 | Armor_04_C | 350 | Armor | 0.4 | 3 |
@@ -166,7 +163,6 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | Armor_01_D | 350 | Armor | 0.4 | 3 |
 | Armor_02_D | 40 | Armor | 0.4 | 1 |
 | Armor_03_D | 40 | Armor | 0.4 | 1 |
-| Duct_01_D | 600 | Armor | 0.4 | 12 |
 | Flap_01_D | 150 | Normal | 1 | 8 |
 | UpperLeg_01_D | 640 | Sturdy | 0.4 | 5 |
 | Armor_04_D | 350 | Armor | 0.4 | 3 |
@@ -198,5 +194,5 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | 9 | ID.Foot | 320 | Foot_A, Foot_B, Foot_C, Foot_D |
 | 10 | ID.Spinner | 5000 | CenterSpinner |
 | 11 | ID.Armor.Head | 90000 | Head |
-| 12 | ID.Armor.Body | 600 | Duct_01_A, Duct_01_B, Duct_01_C, Duct_01_D |
+| 12 | ID.Armor.Body | 600 | — |
 | 13 | ID.Subframe | 1200 | SubFrame_01_A, SubFrame_01_B, SubFrame_01_C, SubFrame_01_D |

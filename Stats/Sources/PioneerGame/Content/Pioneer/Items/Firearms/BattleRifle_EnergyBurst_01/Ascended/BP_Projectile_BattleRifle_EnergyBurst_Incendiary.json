@@ -58,8 +58,12 @@
         "ObjectPath": "/Game/Pioneer/Items/Firearms/BattleRifle_EnergyBurst_01/Ascended/BP_Projectile_BattleRifle_EnergyBurst_Incendiary.2"
       },
       "DetonationEffectPreset": {
-        "ObjectName": "EffectDataAsset'DA_Impacts_BeamRifle_Incendiary'",
-        "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Impacts/DA_Impacts_BeamRifle_Incendiary.0"
+        "ObjectName": "EffectDataAsset'DA_Impacts_BeamRifle'",
+        "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Impacts/DA_Impacts_BeamRifle.0"
+      },
+      "ExtraDetonationEffectPreset": {
+        "ObjectName": "EffectDataAsset'DA_Impacts_Incendiary_FireAddon'",
+        "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Impacts/DA_Impacts_Incendiary_FireAddon.0"
       },
       "DetonationEffectSizeParam": 1.4,
       "ImpactEffects": [

@@ -491,6 +491,218 @@
     "Template": {
       "ObjectName": "BP_PartStatusEffectStyleDriver_Default_C'Default__BP_PartStatusEffectStyleDriver_Default_C'",
       "ObjectPath": "/Game/Pioneer/Enemies/Shared/StyleDrivers/StunStyleDrivers/BP_PartStatusEffectStyleDriver_Default.1"
+    },
+    "Properties": {
+      "StunFXPropagations": [
+        {
+          "Source": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.Group.Relative.Front"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Left"
+              },
+              {
+                "TagName": "Part.Decorator.ID.Thruster"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.Group.Relative.Front,\n Part.Decorator.Group.Relative.Left,\n Part.Decorator.ID.Thruster )"
+          },
+          "Destination": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.Group.Relative.Front"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Left"
+              },
+              {
+                "TagName": "Part.HealthGroup.Thruster"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.Group.Relative.Front,\n Part.Decorator.Group.Relative.Left,\n Part.HealthGroup.Thruster )"
+          }
+        },
+        {
+          "Source": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.Group.Relative.Front"
+              },
+              {
+                "TagName": "Part.Decorator.ID.Thruster"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Right"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.Group.Relative.Front,\n Part.Decorator.ID.Thruster,\n Part.Decorator.Group.Relative.Right )"
+          },
+          "Destination": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.Group.Relative.Front"
+              },
+              {
+                "TagName": "Part.HealthGroup.Thruster"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Right"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.Group.Relative.Front,\n Part.HealthGroup.Thruster,\n Part.Decorator.Group.Relative.Right )"
+          }
+        },
+        {
+          "Source": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Thruster"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Rear"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Left"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Thruster,\n Part.Decorator.Group.Relative.Rear,\n Part.Decorator.Group.Relative.Left )"
+          },
+          "Destination": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.HealthGroup.Thruster"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Rear"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Left"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.HealthGroup.Thruster,\n Part.Decorator.Group.Relative.Rear,\n Part.Decorator.Group.Relative.Left )"
+          }
+        },
+        {
+          "Source": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Thruster"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Rear"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Right"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Thruster,\n Part.Decorator.Group.Relative.Rear,\n Part.Decorator.Group.Relative.Right )"
+          },
+          "Destination": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.HealthGroup.Thruster"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Rear"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Right"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              3,
+              0,
+              1,
+              2
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.HealthGroup.Thruster,\n Part.Decorator.Group.Relative.Rear,\n Part.Decorator.Group.Relative.Right )"
+          }
+        }
+      ]
     }
   },
   {

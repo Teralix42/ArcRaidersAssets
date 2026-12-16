@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.9.0 — English
 ST_PreDeploymentChecks
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1474595
 
 [ID_DEPLOYMENTCHECK_BULLETPOINT_BROKENFIREARM]
 Equipped firearm is broken
@@ -79,6 +79,33 @@ Crossplay disabled in system settings
 
 [ID_DEPLOYMENTCHECK_CROSSPLAYOFF_BUTTON_DISMISS]
 Don't show again
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION]
+Matchmaking times may be longer with your current crossplay settings. To improve queue times and match quality, please check if:
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_INGAME_ALT1]
+Crossplay is enabled in-game settings
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_PARTYMEMBER_IF_ALT1]
+Crossplay is enabled for party members
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_SYSTEM_ALT1]
+Crossplay is enabled in hardware/system settings
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER]
+Matchmaking: Longer queue, lower quality
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT1]
+Crossplay: Longer queue, lower quality
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT2]
+Crossplay: Queue Time Warning
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT3]
+Matchmaking might take longer
+
+[ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT4]
+Crossplay: Matchmaking might take longer
 
 [ID_DEPLOYMENTCHECK_CROSSPLAYOFF_TITLE]
 Crossplay is disabled

@@ -140,7 +140,7 @@
   {
     "Type": "C_EliteDrone_Flamethrower_C",
     "Name": "Default__C_EliteDrone_Flamethrower_C",
-    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/EliteDrone/Flamethrower/C_EliteDrone_Flamethrower.C_EliteDrone_Flamethrower_C'",
     "Package": "/Game/Pioneer/Enemies/EliteDrone/Flamethrower/C_EliteDrone_Flamethrower",
     "Template": {
@@ -932,7 +932,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1003,7 +1005,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerWhenAllPartsFulfillRequirements",
             "bHealthThresholdTrigger": false,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [
               "EConstructableHealthChangeReason::BrokeFromAttack",
@@ -1060,9 +1064,13 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerWhenAllPartsFulfillRequirements",
             "bHealthThresholdTrigger": true,
-            "HealthThreshold": 0.5,
+            "bTriggerOnIntervalInsteadOfHealthTotal": true,
+            "HealthThreshold": 0.9,
+            "HealthInterval": 0.15,
             "bCanRetriggerAfterHealing": false,
-            "HealthChangeReasonTriggers": [],
+            "HealthChangeReasonTriggers": [
+              "EConstructableHealthChangeReason::WasDamaged"
+            ],
             "bConstructableDestroyedTrigger": false,
             "bOverrideTargetToDamageInstigator": false,
             "TargetOverrideOrder": null,
@@ -1072,8 +1080,8 @@
             }
           },
           "GameplayAbility": {
-            "ObjectName": "BlueprintGeneratedClass'GA_EliteDrone_Flamethrower_Explosion_C'",
-            "ObjectPath": "/Game/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_Flamethrower_Explosion.0"
+            "ObjectName": "BlueprintGeneratedClass'GA_EliteDrone_ApplyBurningToRandomPart_C'",
+            "ObjectPath": "/Game/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_ApplyBurningToRandomPart.0"
           }
         }
       ]
@@ -1093,17 +1101,17 @@
         {
           "Key": "EAIMovementSpeed::VerySlow",
           "Value": {
-            "MaxLean": 16.0,
-            "RotationSpeed": 0.65,
-            "AdditionalForce": 450.0
+            "MaxLean": 20.0,
+            "RotationSpeed": 1.0,
+            "AdditionalForce": 750.0
           }
         },
         {
           "Key": "EAIMovementSpeed::Slow",
           "Value": {
-            "MaxLean": 20.0,
-            "RotationSpeed": 1.0,
-            "AdditionalForce": 750.0
+            "MaxLean": 24.0,
+            "RotationSpeed": 1.4,
+            "AdditionalForce": 1000.0
           }
         },
         {
@@ -1125,16 +1133,23 @@
         {
           "Key": "EAIMovementSpeed::VeryFast",
           "Value": {
-            "MaxLean": 38.0,
+            "MaxLean": 40.0,
             "RotationSpeed": 8.0,
-            "AdditionalForce": 4000.0
+            "AdditionalForce": 4500.0
           }
         }
       ],
+      "WallAvoidanceStrength": 0.4,
+      "bUseSimpleThrustModel": true,
+      "SimpleThrustModelHeaviness": 0.32,
       "AdditionalSpeedFactorZ": 0.38,
       "MovementSettings": {
         "ObjectName": "HoverMovementSettings'DA_Legacy_HoverMovementSettings'",
         "ObjectPath": "/Game/Pioneer/Enemies/Shared/Movement/DA_Legacy_HoverMovementSettings.0"
+      },
+      "BodySettings": {
+        "ObjectName": "HoverBodySettings'DA_Legacy_HoverBodySettings'",
+        "ObjectPath": "/Game/Pioneer/Enemies/Shared/Movement/DA_Legacy_HoverBodySettings.0"
       },
       "DestroyedThrusterUnstableFactor": 0.2,
       "ThrusterPartQuery": {

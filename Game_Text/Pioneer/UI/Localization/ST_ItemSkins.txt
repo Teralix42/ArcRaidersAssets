@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_ItemSkins
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_ITEMSKINS_ACTIONMENU_SHORTCUT]
 Stencils
@@ -62,6 +62,9 @@ Corto
 [ID_ITEMSKINS_CORTO_UNLOCK_REQUIREMENT]
 Requires learning the Corto Stencil
 
+[ID_ITEMSKINS_CUSTOMIZATION_TAB_TITLE]
+Stencils
+
 [ID_ITEMSKINS_DISPLAY_TAG]
 Stencil
 
@@ -79,6 +82,12 @@ Fractured Cascade
 
 [ID_ITEMSKINS_FRACTURED_CASCADE_UNLOCK_REQUIREMENT]
 Requires learning the Fractured Cascade Stencil
+
+[ID_ITEMSKINS_FULGURITE]
+Common Blue
+
+[ID_ITEMSKINS_FULGURITE_UNLOCK_REQUIREMENT]
+Requires learning the Common Blue Stencil
 
 [ID_ITEMSKINS_GREASEDINDEX]
 Taurus
@@ -122,6 +131,18 @@ Common Blue
 [ID_ITEMSKINS_OUTLANDER_UNLOCK_REQUIREMENT]
 Requires learning the Common Blue Stencil
 
+[ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_GRID_TITLE]
+Weapons in Inventory
+
+[ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_PANEL_COMPATIBLE_STENCILS]
+Compatible Stencils
+
+[ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_SOURCE_INROUND]
+Found in round
+
+[ID_ITEMSKINS_RAIDER_CUSTOMIZATION_STENCIL_TAB_LABEL]
+Stencils
+
 [ID_ITEMSKINS_RECIPE_AVAILABLE_BUT_NOT_LEARNED]
 You have not yet learned this stencil
 
@@ -138,6 +159,12 @@ Requires learning the Sundog Stencil
 Common Blue
 
 [ID_ITEMSKINS_RENZO_UNLOCK_REQUIREMENT]
+Requires learning the Common Blue Stencil
+
+[ID_ITEMSKINS_RUSTSCRAPE]
+Common Blue
+
+[ID_ITEMSKINS_RUSTSCRAPE_UNLOCK_REQUIREMENT]
 Requires learning the Common Blue Stencil
 
 [ID_ITEMSKINS_SHOCKWARDEN]
@@ -193,6 +220,12 @@ Used to apply Stencils to weapons.
 
 [ID_ITEMSKINS_TABNAME]
 Stencils
+
+[ID_ITEMSKINS_THERAPHOSA]
+Common Blue
+
+[ID_ITEMSKINS_THERAPHOSA_UNLOCK_REQUIREMENT]
+Requires learning the Common Blue Stencil
 
 [ID_ITEMSKINS_TORTOISE]
 Tortoise

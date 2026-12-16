@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_MapCondition
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_ARCOPERATION]
 ARC Operation
@@ -36,10 +36,13 @@ Blizzard
 Whiteout
 
 [ID_MAPCONDITION_BLIZZARD_DESC]
-A blizzard is severely reducing visibility. Valuable loot is hidden in the snow.
+A blizzard has broken the entrances to the Storm Huts, locking research loot inside. Override codes and other valuables are buried in the snow, and some containers.
 
 [ID_MAPCONDITION_BLIZZARD_DESC_ALT1]
-A blizzard has broken the entrances to the Snow Huts, locking valuable loot inside. Override keys are buried in the snow.
+A blizzard has broken the entrances to the Storm Huts, locking valuable loot inside. Override codes are buried in the snow.
+
+[ID_MAPCONDITION_BLIZZARD_DESC_ALT2]
+A blizzard is severely reducing visibility. Valuable loot is hidden in the snow.
 
 [ID_MAPCONDITION_BULLETPOINT_ACTIVATEAIRPURIFIERS]
 Activate Air Purifiers
@@ -110,6 +113,9 @@ Emperor Beacons active
 [ID_MAPCONDITION_BULLETPOINT_EMPERORBEACONSANDRELAYSACTIVE]
 Emperor Relays and Beacons active
 
+[ID_MAPCONDITION_BULLETPOINT_EMPERORCLOSED]
+Fallen Emperor can not be opened
+
 [ID_MAPCONDITION_BULLETPOINT_EMPERORSIGNALSACTIVE]
 Emperor Relays active
 
@@ -124,6 +130,9 @@ Fewer Raiders
 
 [ID_MAPCONDITION_BULLETPOINT_FRIGATE]
 ARC Frigate appears
+
+[ID_MAPCONDITION_BULLETPOINT_FROSTDAMAGE]
+Frost damage over time
 
 [ID_MAPCONDITION_BULLETPOINT_HIGHERLOOTVALUE]
 Increased loot value
@@ -176,6 +185,9 @@ Valuable loot buried in the snow
 [ID_MAPCONDITION_BULLETPOINT_LOOTINSNOW_ALT1]
 More loot buried in the snow
 
+[ID_MAPCONDITION_BULLETPOINT_LOWERLOOTVALUE]
+Decreased loot value
+
 [ID_MAPCONDITION_BULLETPOINT_LOWERTHREATARC]
 Lower-threat ARC
 
@@ -187,6 +199,9 @@ Limited map visibility
 
 [ID_MAPCONDITION_BULLETPOINT_MATRIARCHDEFENDSFALLENEMPEROR]
 Matriarch defends Fallen Emperor
+
+[ID_MAPCONDITION_BULLETPOINT_MOREARC]
+Heightened ARC presence
 
 [ID_MAPCONDITION_BULLETPOINT_MOREFROZENDOORS]
 More doors are frozen
@@ -212,6 +227,9 @@ No active locked doors
 [ID_MAPCONDITION_BULLETPOINT_ONERETURNPOINTUNLOCK]
 One Return Point unlocks after some time
 
+[ID_MAPCONDITION_BULLETPOINT_PVPDISABLED]
+PvP damage disabled
+
 [ID_MAPCONDITION_BULLETPOINT_QUEENDEFENDSFALLENEMPEROR]
 Queen defends Fallen Emperor
 
@@ -230,17 +248,23 @@ Retrieve data from the bunker
 [ID_MAPCONDITION_BULLETPOINT_SECURITYCODES]
 Collect Security Codes
 
+[ID_MAPCONDITION_BULLETPOINT_SNOWHUTCLOSED]
+Storm Huts require Override Codes to open
+
 [ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY]
-Snow Hut Overrides buried in the snow
+Override Codes buried in the snow
 
 [ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT1]
-Snow Hut Overrides buried in Snow Piles
+Override Codes buried in Snow Piles
 
 [ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT2]
-Snow Hut Overrides found with Mountaineer’s Detector
+Override Codes found with Mountaineer’s Detector
 
 [ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOT]
-Valuable loot inside Snow Huts
+Valuable loot inside Storm Huts
+
+[ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOTRESEARCH]
+Research loot inside Storm Huts
 
 [ID_MAPCONDITION_BULLETPOINT_UNLOCKGATE]
 Unlock Outer Gate
@@ -265,6 +289,21 @@ Uncovered Caches
 
 [ID_MAPCONDITION_CACHE_THEM_ALL_DESC]
 Storms have unearthed a number of old Raider Caches, but they are rigged to explode should they be exposed for too long. Hurry up and find them all.
+
+[ID_MAPCONDITION_CEASEFIRE]
+Ceasefire
+
+[ID_MAPCONDITION_CEASEFIRE_ALT1]
+Reluctant Ceasefire
+
+[ID_MAPCONDITION_CEASEFIRE_ALT2]
+Uneasy Truce
+
+[ID_MAPCONDITION_CEASEFIRE_DESC]
+ARC’s presence in this area is relentless and unpredictable, leaving no room for Raider-on-Raider conflict.
+
+[ID_MAPCONDITION_CEASEFIRE_DESC_ALT1]
+ARC’s presence in this area is relentless and unpredictable. Even the most quarrelsome Raiders seem to understand that now is not the time to settle feuds.
 
 [ID_MAPCONDITION_CLOSING_SOON]
 Condition closing soon

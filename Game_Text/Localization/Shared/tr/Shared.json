@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "(Basılı Tut) {0}",
     "ID_SHARED_DISABLED": "Devre Dışı",
     "ID_SHARED_ENABLED": "Etkin",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Geçersiz"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Şu nedenlerle bildirildi: {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Geçersiz",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Kutsal Değerlere Saygısızlık",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Sana şimdilik rastgele oluşturulmuş bir ad verdik. Bekleme süresi sona erdiğinde yeni bir kullanıcı adı seçebilirsin.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "{Retries} {Retries}|plural(one=deneme,other=deneme) sonra rastgele bir ad ve bekleme süresi alacaksın."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "Sistemde çalışan \"Auto Clicker\" tespit edildi.",

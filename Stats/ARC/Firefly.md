@@ -13,6 +13,7 @@ Frame HP is assigned separately from part HP. A dash marks an unknown or unassig
 
 - [CS_EliteDrone_Flamethrower.json](../Sources/PioneerGame/Content/Pioneer/Enemies/EliteDrone/Flamethrower/CS_EliteDrone_Flamethrower.json)
 - [C_EliteDrone_Flamethrower.json](../Sources/PioneerGame/Content/Pioneer/Enemies/EliteDrone/Flamethrower/C_EliteDrone_Flamethrower.json)
+- [GA_EliteDrone_ApplyBurningToRandomPart.json](../Sources/PioneerGame/Content/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_ApplyBurningToRandomPart.json)
 - [GA_EliteDrone_Flamethrower_Explosion.json](../Sources/PioneerGame/Content/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_Flamethrower_Explosion.json)
 - [CSSC_EliteDrone_FlameThrower.json](../Sources/PioneerGame/Content/Pioneer/Enemies/EliteDrone/Flamethrower/DataAssets/CSSC_EliteDrone_FlameThrower.json)
 - [DA_EnemyMetaData_EliteDrone_Flamethrower.json](../Sources/PioneerGame/Content/Pioneer/Enemies/EliteDrone/Flamethrower/DataAssets/DA_EnemyMetaData_EliteDrone_Flamethrower.json)
@@ -106,23 +107,23 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 | Thruster_R_02_Socket | — | — | — |  |
 | Frame | 200 | Normal | 1 | 6 |
 | Head | 1300 | Fragile | 1.2 | 5 |
-| ShieldLower_01 | 64 | Armor | 0.4 | 0 |
+| ShieldLower_01 | 60 | Armor | 0.4 | 0 |
 | Hatch_L | 6 | Armor | 0.4 | 3 |
 | Hatch_R | 6 | Armor | 0.4 | 3 |
-| ShieldUpper_01 | 32 | Armor | 0.4 | 1 |
-| ShieldWing_L | 32 | Armor | 0.4 | 1 |
-| ShieldWing_R | 32 | Armor | 0.4 | 1 |
+| ShieldUpper_01 | 30 | Armor | 0.4 | 1 |
+| ShieldWing_L | 30 | Armor | 0.4 | 1 |
+| ShieldWing_R | 30 | Armor | 0.4 | 1 |
 | Thruster_L_01 | 30 | Fragile | 1.2 | 7 |
-| ShieldThruster_L_01 | 16 | Armor | 0.4 | 2 |
+| ShieldThruster_L_01 | 15 | Armor | 0.4 | 2 |
 | Thruster_L_02 | 30 | Fragile | 1.2 | 7 |
-| ShieldThruster_L_02 | 16 | Armor | 0.4 | 2 |
+| ShieldThruster_L_02 | 15 | Armor | 0.4 | 2 |
 | Thruster_R_01 | 30 | Fragile | 1.2 | 7 |
-| ShieldThruster_R_01 | 16 | Armor | 0.4 | 2 |
+| ShieldThruster_R_01 | 15 | Armor | 0.4 | 2 |
 | Thruster_R_02 | 30 | Fragile | 1.2 | 7 |
-| ShieldThruster_R_02 | 16 | Armor | 0.4 | 2 |
+| ShieldThruster_R_02 | 15 | Armor | 0.4 | 2 |
 | WeaponAttachment | 1000 | Sturdy | 0.4 | 4 |
 | Core | 167 | Critical | 1.5 | 9 |
-| ShieldCore_01 | 32 | Armor | 0.4 | 1 |
+| ShieldCore_01 | 30 | Armor | 0.4 | 1 |
 | Weapon | 1000 | Sturdy | 0.4 | 8 |
 | EyeDummyPart | — | — | — |  |
 
@@ -130,9 +131,9 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 
 | Rule | Tag query | HP | Matched parts |
 | --- | --- | --- | --- |
-| 0 | ID.Armor.Body | 64 | ShieldLower_01 |
-| 1 | ID.Armor.Heavy | 32 | ShieldUpper_01, ShieldWing_L, ShieldWing_R, ShieldCore_01 |
-| 2 | ID.Armor.Medium | 16 | ShieldThruster_L_01, ShieldThruster_L_02, ShieldThruster_R_01, ShieldThruster_R_02 |
+| 0 | ID.Armor.Body | 60 | ShieldLower_01 |
+| 1 | ID.Armor.Heavy | 30 | ShieldUpper_01, ShieldWing_L, ShieldWing_R, ShieldCore_01 |
+| 2 | ID.Armor.Medium | 15 | ShieldThruster_L_01, ShieldThruster_L_02, ShieldThruster_R_01, ShieldThruster_R_02 |
 | 3 | ID.Armor.Light | 6 | Hatch_L, Hatch_R |
 | 4 | ALL(Group.Indestructible, NONE(ID.Weapon.Rifle)) | 1000 | WeaponAttachment |
 | 5 | ID.Head | 1300 | Head |

@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "俺が探してるものはアパートや家の中で見つかるはずだ。俺だったら埋もれた街から始めるね。",
     "365B8E0F43772E2662D809BA40054A16": "私が欲しいパーツはどこにでも転がってるってわけじゃない。エクソダスの準備をしていた場所に向かう必要がある。",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "埋もれた街のガレリアでサッカーボールが見つかると思うけど、他の場所の方が安全かもしれない。君に任せる。"
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "デュオVSデュオ",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "ソロレイダーとしてチームに挑む。レベル{0}でアンロック。",
+    "ID_LONE_WOLF_TITLE_ALT": "一匹狼",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "一匹狼ボーナス",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "「一匹狼」解放",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "ソロVSチームをプレイ中",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "ソロでプレイ中",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "パーティーとしてプレイ中",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "ソロVSソロ",
+    "ID_LONE_WOLF_TITLE": "ソロVSチーム",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "ソロVSチーム",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "ソロVSチーム ボーナス",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "「ソロVSチーム」解放",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "チームVSチーム",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "ソロでチームと戦えるようになりました。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "「ソロVSチーム」はパーティーに参加しておらず、「チームを埋める」がオフになっている場合のみプレイ可能です。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "「チームを埋める」がオンになっている間、「ソロVSチーム」はプレイできません。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "パーティーに入っている間、「ソロVSチーム」はプレイできません。"
   }
 }

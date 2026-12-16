@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "(Maintenir) {0}",
     "ID_SHARED_DISABLED": "Désactivé",
     "ID_SHARED_ENABLED": "Activé",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Non valide"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Motif de signalement : {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Non valide",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Grossièretés",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Un nom généré aléatoirement vous a été attribué pour le moment. Vous pourrez choisir un nouveau nom d’affichage à la fin du délai d’attente.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "Il vous reste {Retries} {Retries}|plural(one=tentative,other=tentatives) avant qu'un nom aléatoire vous soit attribué et qu'un délai d'attente soit appliqué."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "« Auto Clicker » a été détecté comme fonctionnant sur le système.",

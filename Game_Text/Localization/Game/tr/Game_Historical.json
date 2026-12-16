@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "İhtiyacım olan şeyi apartmanlarda ve evlerde bulabilirsin. Ben olsam önce Gömülü Şehir'e bakardım.",
     "365B8E0F43772E2662D809BA40054A16": "Aradığım parçaları sağda solda bulamazsın. Exodus için hazırlandıkları yere gitmen gerekiyor.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "Muhtemelen Gömülü Şehir'deki galeride futbol topu bulabilirsin, başka yerler daha güvenli olabilir gerçi. Seçim senin."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "İkili vs. İkili Modu",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Tek başına bir Raider olarak ekiplerle yüzleş. {0} seviyesinde kilidi açılır.",
+    "ID_LONE_WOLF_TITLE_ALT": "Tek Tabanca",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Tek Tabanca Bonusu",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Tek Tabanca Modunun kilidi açıldı",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Tek Başına vs. Ekip Modu oynuyor",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Tek Başına oynuyor",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Takım olarak oynuyor",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Tek Başına vs. Tek Başına Modu",
+    "ID_LONE_WOLF_TITLE": "Tek Başına vs. Ekip Modu",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Tek Başına vs. Ekip Modu",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Tek Başına vs. Ekip Bonusu",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Tek Başına vs. Ekip Modunun kilidi açıldı",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Ekip vs. Ekip",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Artık tek tabanca bir Raider olarak ekiplere karşı oynayabilirsin.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Tek Başına vs. Ekip modunu yalnızca bir grupta değilken ve “Ekibi Doldur” seçeneği kapalıyken oynayabilirsin.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Ekibi Doldur seçeneği açıkken Tek Başına vs. Ekip modunu oynayamazsın.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Bir gruptayken Tek Başına vs. Ekip modunu oynayamazsın."
   }
 }

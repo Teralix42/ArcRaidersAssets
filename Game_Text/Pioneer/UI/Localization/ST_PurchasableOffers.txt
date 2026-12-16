@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_PurchasableOffers
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_PURCHASABLEOFFER_ANTLER_SHAMAN_SKIN_NAME]
 Bonecrown
@@ -536,6 +536,9 @@ The Ombra Set
 [ID_PURCHASABLEOFFER_STOREBUNDLE_OMBRASET_DESCRIPTION]
 The elusive Ombra moves like a coyote through the Rust Belt’s wilderness. A lone wolf with a hidden identity, if you ever see a glimpse of their face, you’ll know the end is near.
 
+[ID_PURCHASABLEOFFER_STOREBUNDLE_PREMIUMFLICKERINGFLAMESPASS]
+Flickering Flames Premium Reward Pass
+
 [ID_PURCHASABLEOFFER_STOREBUNDLE_PREMIUMFROZENTRAILPASS]
 Frozen Trail Premium Reward Pass
 
@@ -833,11 +836,23 @@ The Maestro Set
 [ID_PURCHASABLE_BUNDLE_THEPOPSTARSET_DESC]
 The Maestro embraces the idea that standing apart can encourage others to stand taller themselves. It is worn by Raiders unafraid to become a spectacle in service of a greater purpose.
 
+[ID_PURCHASABLE_BUNDLE_THERANGOSET]
+The Ragno Set
+
+[ID_PURCHASABLE_BUNDLE_THERANGOSET_DESC]
+Drop in like a spider on a silk line. This many-eyed scout takes in the whole fight at once and is gone before ARC ever notices.
+
 [ID_PURCHASABLE_BUNDLE_THEREAVERSET]
 The Reaver Set
 
 [ID_PURCHASABLE_BUNDLE_THEREAVERSET_DESC]
 The Rust Belt breeds all kinds of hunters; the battleground-prowling Reaver is the one everything else routes around. Approach uninvited, and you'll find out the antlers aren't just for show.
+
+[ID_PURCHASABLE_BUNDLE_THEREMNANTSTENCILSET]
+The Remnant Stencil Set
+
+[ID_PURCHASABLE_BUNDLE_THEREMNANTSTENCILSET_DESC]
+Dispatch machines under the dusking sun with ghostly stencils for the Bobcat, Burletta, and Renegade.
 
 [ID_PURCHASABLE_BUNDLE_THERENZOSET]
 The Renzo Set
@@ -850,6 +865,12 @@ The Sheath Set
 
 [ID_PURCHASABLE_BUNDLE_THESHEATHSET_DESC]
 For those who operate on their own frequency.  The satellite dish stapled to the Sheath’s helmet is no longer operational, but the suit’s sleek shape and visorless helmet broadcasts its own message.
+
+[ID_PURCHASABLE_BUNDLE_THESHEPHERDSET]
+The Shepherd Set
+
+[ID_PURCHASABLE_BUNDLE_THESHEPHERDSET_DESC]
+Lead the flock like a cunning old ram. This horned trickster lures ARC away from the herd and leaves them chasing the sound of bells.
 
 [ID_PURCHASABLE_BUNDLE_THESHOCKWARDENSET]
 The Static Set

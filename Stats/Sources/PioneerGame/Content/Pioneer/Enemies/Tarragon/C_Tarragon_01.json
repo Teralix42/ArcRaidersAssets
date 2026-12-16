@@ -80,7 +80,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         },
@@ -140,7 +147,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         }
@@ -1319,7 +1333,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1404,7 +1420,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1489,7 +1507,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1574,7 +1594,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1653,7 +1675,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": false,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [
               "EConstructableHealthChangeReason::BrokeFromAttack",
@@ -1716,6 +1740,8 @@
           ],
           "AutoDescription": " ALL(  ANY( Part.Decorator.ID.Thruster,\n Part.Decorator.ID.Leg,\n Part.Decorator.ID.Head,\n Part.Decorator.ID.Weapon.Grenade,\n Part.Decorator.ID.Weapon.Shotgun,\n Part.Decorator.ID.Frame ),\n  NONE( Part.Decorator.ID.Armor ) )"
         },
+        "MaxStunHealthFrameHealthMultiplier": 0.2,
+        "ParentDrainMultiplier": 1.0,
         "CustomStunPropagations": [
           {
             "Source": {
@@ -2632,8 +2658,8 @@
       "Rules": [
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 80.0
+            "Min": 0.0,
+            "Max": 80.0
           },
           "BlockedTags": [
             "AI.IsStuck"
@@ -2656,8 +2682,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 8,
-            "max": 8
+            "Min": 8,
+            "Max": 8
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -2672,8 +2698,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -2694,8 +2720,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 8,
-            "max": 8
+            "Min": 8,
+            "Max": 8
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -2708,8 +2734,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 80.0
+            "Min": 0.0,
+            "Max": 80.0
           },
           "BlockedTags": [
             "AI.IsStuck"
@@ -2732,8 +2758,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 8,
-            "max": 8
+            "Min": 8,
+            "Max": 8
           },
           "AllowedBehaviors": [
             "ELocomotionTrainingBehaviour::Rotate",
@@ -2746,8 +2772,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 80.0
+            "Min": 0.0,
+            "Max": 80.0
           },
           "BlockedTags": [
             "AI.IsStuck"
@@ -2770,8 +2796,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 0,
-            "max": 7
+            "Min": 0,
+            "Max": 7
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -2786,8 +2812,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 180.0
+            "Min": 0.0,
+            "Max": 180.0
           },
           "BlockedTags": [],
           "PartQuery": {
@@ -2808,8 +2834,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 0,
-            "max": 7
+            "Min": 0,
+            "Max": 7
           },
           "AllowedBehaviors": [],
           "AllowedSpeeds": [
@@ -2822,8 +2848,8 @@
         },
         {
           "AllowedVerticalAngleRange": {
-            "min": 0.0,
-            "max": 80.0
+            "Min": 0.0,
+            "Max": 80.0
           },
           "BlockedTags": [
             "AI.IsStuck"
@@ -2846,8 +2872,8 @@
             "AutoDescription": " ALL( Part.Decorator.ID.Leg )"
           },
           "AllowedPartCountRange": {
-            "min": 0,
-            "max": 7
+            "Min": 0,
+            "Max": 7
           },
           "AllowedBehaviors": [
             "ELocomotionTrainingBehaviour::Rotate",
@@ -2874,7 +2900,7 @@
       "PolicyDefinitions": [
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_PatrolWalk_10.INF_Tarragon_01_PatrolWalk_10",
+            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_PatrolWalk_10_01.INF_Tarragon_01_PatrolWalk_10_01",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -2884,7 +2910,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Gallop_08.INF_Tarragon_01_Gallop_08",
+            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Gallop_08_01.INF_Tarragon_01_Gallop_08_01",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -2894,7 +2920,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_RotateStop_07.INF_Tarragon_01_RotateStop_07",
+            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_RotateStop_07_02.INF_Tarragon_01_RotateStop_07_02",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -2904,7 +2930,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Dismem_PatrolWalk_06.INF_Tarragon_01_Dismem_PatrolWalk_06",
+            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Dismem_PatrolWalk_06_02.INF_Tarragon_01_Dismem_PatrolWalk_06_02",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -2914,7 +2940,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Dismem_Gallop_05.INF_Tarragon_01_Dismem_Gallop_05",
+            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Dismem_Gallop_05_02.INF_Tarragon_01_Dismem_Gallop_05_02",
             "SubPathString": ""
           },
           "BehaviorName": "Default",
@@ -2924,7 +2950,7 @@
         },
         {
           "ModelData": {
-            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Dismem_RotateStop_05.INF_Tarragon_01_Dismem_RotateStop_05",
+            "AssetPathName": "/Game/Pioneer/Enemies/Tarragon/Inference/INF_Tarragon_01_Dismem_RotateStop_05_02.INF_Tarragon_01_Dismem_RotateStop_05_02",
             "SubPathString": ""
           },
           "BehaviorName": "Default",

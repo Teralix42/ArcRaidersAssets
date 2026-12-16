@@ -1,0 +1,63 @@
+[
+  {
+    "Type": "BlueprintGeneratedClass",
+    "Name": "GA_EliteDrone_ApplyBurningToRandomPart_C",
+    "Flags": "RF_Public | RF_Transactional | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "UScriptClass'BlueprintGeneratedClass'",
+    "Package": "/Game/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_ApplyBurningToRandomPart",
+    "SuperStruct": {
+      "ObjectName": "Class'PartGameplayEffectAbility'",
+      "ObjectPath": "/Script/Angelscript"
+    },
+    "ClassFlags": "CLASS_CompiledFromBlueprint",
+    "ClassWithin": {
+      "ObjectName": "Class'Object'",
+      "ObjectPath": "/Script/CoreUObject"
+    },
+    "ClassConfigName": "Engine",
+    "bCooked": true,
+    "ClassDefaultObject": {
+      "ObjectName": "GA_EliteDrone_ApplyBurningToRandomPart_C'Default__GA_EliteDrone_ApplyBurningToRandomPart_C'",
+      "ObjectPath": "/Game/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_ApplyBurningToRandomPart.1"
+    },
+    "EditorTags": {
+      "BlueprintType": "BPTYPE_Normal"
+    }
+  },
+  {
+    "Type": "GA_EliteDrone_ApplyBurningToRandomPart_C",
+    "Name": "Default__GA_EliteDrone_ApplyBurningToRandomPart_C",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_ApplyBurningToRandomPart.GA_EliteDrone_ApplyBurningToRandomPart_C'",
+    "Package": "/Game/Pioneer/Enemies/EliteDrone/Flamethrower/Capabilities/GA_EliteDrone_ApplyBurningToRandomPart",
+    "Properties": {
+      "GameplayEffect": {
+        "ObjectName": "BlueprintGeneratedClass'GE_Burning_Small_C'",
+        "ObjectPath": "/Game/Pioneer/Core/Gameplay/StatusEffects/GE_Burning_Small.1"
+      },
+      "PartQuery": {
+        "TagDictionary": [
+          {
+            "TagName": "Part.Decorator.ID.Frame"
+          },
+          {
+            "TagName": "Part.Decorator.ID.Armor"
+          },
+          {
+            "TagName": "Part.Decorator.ID.Thruster"
+          }
+        ],
+        "QueryTokenStream": [
+          0,
+          1,
+          1,
+          3,
+          0,
+          1,
+          2
+        ],
+        "AutoDescription": " ANY( Part.Decorator.ID.Frame,\n Part.Decorator.ID.Armor,\n Part.Decorator.ID.Thruster )"
+      }
+    }
+  }
+]

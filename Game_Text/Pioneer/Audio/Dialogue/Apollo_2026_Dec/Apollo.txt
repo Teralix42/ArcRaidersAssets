@@ -1,0 +1,9 @@
+ARC Raiders 2.9.0 — Apollo
+
+[ST_VoiceLines_Custom/ID_VO_MAPCONDITION_BLIZZARD_SPAWNVO_VAR5]
+The Storm Huts are holding up rather well, all things considered. The doors, less so. Find yourself an override code somewhere out in that blizzard, and you’re in business.
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Apollo_2026_Dec/Any/Dialogue_Apollo_2026_Dec_Any_SessionSpawn_RoundConfig_Blizzard_320c.uasset
+
+[ST_VoiceLines_Custom/ID_VO_MAPCONDITION_CEASEFIRE_SPAWNVO_VAR2]
+I’ve never seen ARC this relentless... Now’s not the time to be bickering up there. Take a deep breath when you see another Raider, OK?
+Audio asset: PioneerGame/Content/Pioneer/Audio/Dialogue/Apollo_2026_Dec/Any/Dialogue_Apollo_2026_Dec_Any_SessionSpawn_RoundConfig_Ceasefire_0064.uasset

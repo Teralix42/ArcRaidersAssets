@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_CharacterSkins
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_PLAYERSKIN_ABANDONEDASTRONAUT]
 Cosmo
@@ -218,6 +218,9 @@ Maestro
 [ID_PLAYERSKIN_RACHETTA]
 Rachetta
 
+[ID_PLAYERSKIN_RAGNO]
+Ragno
+
 [ID_PLAYERSKIN_RAGS]
 Patchwork
 
@@ -247,6 +250,9 @@ Sandwalker
 
 [ID_PLAYERSKIN_SCOUT]
 Velati
+
+[ID_PLAYERSKIN_SHEPHERD]
+Shepherd
 
 [ID_PLAYERSKIN_SHOCKWARDEN]
 Static

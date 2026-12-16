@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.9.0 — English
 ST_Quests
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1474595
 
 [ID_QUESTS]
 Quests
@@ -33,7 +33,7 @@ Completed
 Complete all optional objectives
 
 [ID_QUESTS_COMPLETE_EITHER_OR]
-Complete either or
+Complete either
 
 [ID_QUESTS_COMPLETE_N_OF]
 Complete {0}

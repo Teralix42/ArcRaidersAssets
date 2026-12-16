@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "{0} (길게 누르기)",
     "ID_SHARED_DISABLED": "비활성화됨",
     "ID_SHARED_ENABLED": "활성화됨",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "유효하지 않음"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "표시 이름에 문제가 감지됐습니다(사유: {Reasons}).",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "유효하지 않음",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "욕설",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "현재 임의로 생성된 이름이 지정되었습니다. 이름 변경 제한 시간이 끝나면 표시 이름을 새로 선택할 수 있습니다.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "{Retries}{Retries}|plural(one=번,other=번) 남았습니다. 모두 소진하면 무작위 이름이 부여되고 일정 시간 동안 이름을 변경할 수 없습니다."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "시스템에서 실행 중인 'Auto Clicker'가 감지되었습니다.",

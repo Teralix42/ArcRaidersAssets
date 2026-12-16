@@ -154,29 +154,42 @@
         "ID_MAPCONDITION_BULLETPOINT_EMPERORBEACONSACTIVE": "Emperor Beacons active",
         "ID_MAPCONDITION_BULLETPOINT_EMPERORBEACONSANDRELAYSACTIVE": "Emperor Relays and Beacons active",
         "ID_MAPCONDITION_BLIZZARD": "Snowblind",
-        "ID_MAPCONDITION_BLIZZARD_DESC": "A blizzard is severely reducing visibility. Valuable loot is hidden in the snow.",
+        "ID_MAPCONDITION_BLIZZARD_DESC": "A blizzard has broken the entrances to the Storm Huts, locking research loot inside. Override codes and other valuables are buried in the snow, and some containers.",
         "ID_MAPCONDITION_BLIZZARD_ALT1": "Blizzard",
-        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOT": "Valuable loot inside Snow Huts",
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOT": "Valuable loot inside Storm Huts",
         "ID_MAPCONDITION_BULLETPOINT_LIMITEDVISIBILITY": "Limited visibility",
         "ID_MAPCONDITION_BULLETPOINT_QUEENDEFENDSFALLENEMPEROR": "Queen defends Fallen Emperor",
         "ID_MAPCONDITION_BULLETPOINT_MATRIARCHDEFENDSFALLENEMPEROR": "Matriarch defends Fallen Emperor",
         "ID_MAPCONDITION_BULLETPOINT_ARCDEFENDSFALLENEMPEROR": "ARC enemies defend Fallen Emperor",
-        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY": "Snow Hut Overrides buried in the snow",
-        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT1": "Snow Hut Overrides buried in Snow Piles",
-        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT2": "Snow Hut Overrides found with Mountaineer’s Detector",
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY": "Override Codes buried in the snow",
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT1": "Override Codes buried in Snow Piles",
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT2": "Override Codes found with Mountaineer’s Detector",
         "ID_MAPCONDITION_BULLETPOINT_MOREFROZENDOORS": "More doors are frozen",
         "ID_MAPCONDITION_BULLETPOINT_ARCTARGETSDOWNED": "ARC targets downed Raiders",
         "ID_MAPCONDITION_BULLETPOINT_ARCTARGETSDOWNED_ALT1": "ARC continues targeting downed Raiders",
         "ID_MAPCONDITION_BULLETPOINT_ARCMOREAGGRESSIVE": "ARC is more aggressive",
         "ID_MAPCONDITION_BLIZZARD_ALT2": "Whiteout",
-        "ID_MAPCONDITION_BLIZZARD_DESC_ALT1": "A blizzard has broken the entrances to the Snow Huts, locking valuable loot inside. Override keys are buried in the snow.",
+        "ID_MAPCONDITION_BLIZZARD_DESC_ALT1": "A blizzard has broken the entrances to the Storm Huts, locking valuable loot inside. Override codes are buried in the snow.",
         "ID_MAPCONDITION_BULLETPOINT_CANDLEBERRIES": "More Candleberries",
         "ID_MAPCONDITION_BULLETPOINT_MAPFOGOFWAR": "Map obscured by fog of war",
         "ID_MAPCONDITION_BULLETPOINT_MAPFOGOFWAR_ALT1": "Limited map visibility",
         "ID_MAPCONDITION_BULLETPOINT_LOOTINSNOW": "Valuable loot buried in the snow",
         "ID_MAPCONDITION_BULLETPOINT_LOOTINSNOW_ALT1": "More loot buried in the snow",
         "ID_MAPCONDITION_BULLETPOINT_MOREFROZENDOORS_ALT1": "More frozen doors",
-        "ID_MAPCONDITION_BULLETPOINT_BLIZZARDINGWINDS": "Blizzarding winds"
+        "ID_MAPCONDITION_BULLETPOINT_BLIZZARDINGWINDS": "Blizzarding winds",
+        "ID_MAPCONDITION_BULLETPOINT_EMPERORCLOSED": "Fallen Emperor can not be opened",
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOTRESEARCH": "Research loot inside Storm Huts",
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTCLOSED": "Storm Huts require Override Codes to open",
+        "ID_MAPCONDITION_BLIZZARD_DESC_ALT2": "A blizzard is severely reducing visibility. Valuable loot is hidden in the snow.",
+        "ID_MAPCONDITION_BULLETPOINT_FROSTDAMAGE": "Frost damage over time",
+        "ID_MAPCONDITION_BULLETPOINT_PVPDISABLED": "PvP damage disabled",
+        "ID_MAPCONDITION_BULLETPOINT_MOREARC": "Heightened ARC presence",
+        "ID_MAPCONDITION_BULLETPOINT_LOWERLOOTVALUE": "Decreased loot value",
+        "ID_MAPCONDITION_CEASEFIRE": "Ceasefire",
+        "ID_MAPCONDITION_CEASEFIRE_ALT1": "Reluctant Ceasefire",
+        "ID_MAPCONDITION_CEASEFIRE_ALT2": "Uneasy Truce",
+        "ID_MAPCONDITION_CEASEFIRE_DESC": "ARC’s presence in this area is relentless and unpredictable, leaving no room for Raider-on-Raider conflict.",
+        "ID_MAPCONDITION_CEASEFIRE_DESC_ALT1": "ARC’s presence in this area is relentless and unpredictable. Even the most quarrelsome Raiders seem to understand that now is not the time to settle feuds."
       },
       "KeysToMetaData": {
         "ID_MAPCONDITION_TIMEOUT_MESSAGE": {
@@ -633,6 +646,122 @@
           "Status": "approved"
         },
         "ID_MAPCONDITION_BULLETPOINT_EMPERORBEACONSANDRELAYSACTIVE": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BLIZZARD": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BLIZZARD_DESC": {
+          "Status": "approved",
+          "Note": ""
+        },
+        "ID_MAPCONDITION_BLIZZARD_ALT1": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOT": {
+          "Status": "approved",
+          "Note": ""
+        },
+        "ID_MAPCONDITION_BULLETPOINT_LIMITEDVISIBILITY": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_QUEENDEFENDSFALLENEMPEROR": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_MATRIARCHDEFENDSFALLENEMPEROR": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_ARCDEFENDSFALLENEMPEROR": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT1": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTKEY_ALT2": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_MOREFROZENDOORS": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_ARCTARGETSDOWNED": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_ARCTARGETSDOWNED_ALT1": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_ARCMOREAGGRESSIVE": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BLIZZARD_ALT2": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BLIZZARD_DESC_ALT1": {
+          "Status": "approved",
+          "Note": ""
+        },
+        "ID_MAPCONDITION_BULLETPOINT_CANDLEBERRIES": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_MAPFOGOFWAR": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_MAPFOGOFWAR_ALT1": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_LOOTINSNOW": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_LOOTINSNOW_ALT1": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_MOREFROZENDOORS_ALT1": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_BLIZZARDINGWINDS": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_EMPERORCLOSED": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTLOOTRESEARCH": {
+          "Status": "approved",
+          "Note": ""
+        },
+        "ID_MAPCONDITION_BULLETPOINT_SNOWHUTCLOSED": {
+          "Status": "approved",
+          "Note": ""
+        },
+        "ID_MAPCONDITION_BLIZZARD_DESC_ALT2": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_FROSTDAMAGE": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_PVPDISABLED": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_MOREARC": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_BULLETPOINT_LOWERLOOTVALUE": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_CEASEFIRE": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_CEASEFIRE_ALT1": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_CEASEFIRE_ALT2": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_CEASEFIRE_DESC": {
+          "Status": "approved"
+        },
+        "ID_MAPCONDITION_CEASEFIRE_DESC_ALT1": {
           "Status": "approved"
         }
       }

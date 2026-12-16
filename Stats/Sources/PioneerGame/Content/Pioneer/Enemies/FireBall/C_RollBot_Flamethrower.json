@@ -1160,7 +1160,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOnFirstPartFulfilledRequirements",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [
               "EConstructableHealthChangeReason::BrokeDueToInstantDestruction",

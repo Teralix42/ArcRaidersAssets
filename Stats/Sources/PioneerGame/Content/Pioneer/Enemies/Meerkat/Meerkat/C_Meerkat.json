@@ -316,7 +316,14 @@
                 "ObjectName": "CurveTranslateRotate'Curve_Meerkat_ArmAim_Shared'",
                 "ObjectPath": "/Game/Pioneer/Enemies/Meerkat/Meerkat/Animation/Curve_Meerkat_ArmAim_Shared.0"
               },
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 255,
@@ -351,7 +358,14 @@
                 "ObjectName": "CurveTranslateRotate'Curve_Meerkat_ArmAim_Shared'",
                 "ObjectPath": "/Game/Pioneer/Enemies/Meerkat/Meerkat/Animation/Curve_Meerkat_ArmAim_Shared.0"
               },
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 7,
@@ -386,7 +400,14 @@
                 "ObjectName": "CurveTranslateRotate'Curve_Meerkat_ArmAim_Shared'",
                 "ObjectPath": "/Game/Pioneer/Enemies/Meerkat/Meerkat/Animation/Curve_Meerkat_ArmAim_Shared.0"
               },
-              "bUseRawTargetOrientation": false
+              "bUseRawTargetOrientation": false,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             },
             {
               "EvaluationMode": 255,
@@ -418,7 +439,14 @@
               "TransformEvaluationMode": "EArticulatedTransformEvaluationMode::Default",
               "AxisDrivenTransformAxis": "EArticulatedAxisDrivenTransformAxis::pitch",
               "AxisDrivenTransformCurve": null,
-              "bUseRawTargetOrientation": true
+              "bUseRawTargetOrientation": true,
+              "BodyMotionCompensation": {
+                "bEnabled": false,
+                "FollowSpeed": 2.0,
+                "PitchWeight": 1.0,
+                "YawWeight": 1.0,
+                "RollWeight": 1.0
+              }
             }
           ]
         }
@@ -970,7 +998,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1051,7 +1081,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1132,7 +1164,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,
@@ -1213,7 +1247,9 @@
             },
             "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
             "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
             "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
             "bCanRetriggerAfterHealing": false,
             "HealthChangeReasonTriggers": [],
             "bConstructableDestroyedTrigger": false,

@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_MapSelection
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_MAPSELECTION_BREADCRUMB_CONFIRMLOADOUT]
 Next step: confirm your loadout
@@ -73,6 +73,12 @@ Pendola Pass
 
 [ID_MAPSELECTION_FROZENTRAIL_TITLE_ALT1]
 Frozen Trail
+
+[ID_MAPSELECTION_IN_ROTATION]
+In rotation
+
+[ID_MAPSELECTION_IN_ROTATION_ALT]
+Map in rotation
 
 [ID_MAPSELECTION_LOCATION_LIST]
 Location List
@@ -179,6 +185,21 @@ Map unavailable
 [ID_MAPSELECTION_ROTATION_MAPUNAVAILABLE_ALT2]
 Destination unavailable
 
+[ID_MAPSELECTION_SCHEDULE_AVAILABLE_IN]
+Available in
+
+[ID_MAPSELECTION_SCHEDULE_AVAILABLE_IN_ALT]
+Available in {0}
+
+[ID_MAPSELECTION_SCHEDULE_CURRENTLY_ACTIVE]
+Currently Active
+
+[ID_MAPSELECTION_SCHEDULE_TEMP_CLOSED_DISCLAIMER]
+Temporarily closed maps are unavailable for {0} {1}
+
+[ID_MAPSELECTION_SCHEDULE_TEMP_LOCKED_DISCLAIMER]
+Temporarily locked maps are unavailable for {0} {1}
+
 [ID_MAPSELECTION_SELECTED]
 Selected
 
@@ -241,3 +262,18 @@ Destinations
 
 [ID_MAPSELECTION_TITLE_DESTINATIONS_ALT1]
 Available Destinations
+
+[ID_MAPSELECTION_UNAVAILABLE_SOON_WARNING]
+This map is temporarily unavailable soon - please check the schedule for upcoming availability
+
+[ID_MAPSELECTION_UPCOMING_SCHEDULE]
+Upcoming Schedule
+
+[ID_MAPSELECTION_UPCOMING_SCHEDULE_ALT1]
+{0} Schedule
+
+[ID_MAPSELECTION_UPCOMING_SCHEDULE_ALT2]
+Upcoming Schedule - {0}
+
+[ID_MAPSELECTION_UPCOMING_SCHEDULE_ALT3]
+Upcoming

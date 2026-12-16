@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "Vous devriez pouvoir trouver ce dont j'ai besoin dans les appartements et les maisons. Commencez par la Ville enfouie.",
     "365B8E0F43772E2662D809BA40054A16": "Vous ne trouverez pas les pièces dont j'ai besoin n'importe où. Vous devrez vous rendre là où ils se sont préparés pour l'Exode.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "Vous devriez trouver un ballon de football dans la galerie de la Ville enfouie, mais il doit y avoir d'autres endroits plus sûrs. À vous de voir."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Duos vs. duos",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Affrontez des escouades en tant que Raider solitaire. Débloqué au niveau {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Loup solitaire",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Bonus Loup solitaire",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Loup solitaire débloqué",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Jouer en Solo vs. escouades",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Jouer en solo",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Jouer dans un groupe",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Solo vs. solo",
+    "ID_LONE_WOLF_TITLE": "Solo vs. escouades",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Solo vs. escouades",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Bonus Solo vs. escouades",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Solo vs. escouades débloqué",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Escouades vs. escouades",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Vous pouvez désormais affronter des escouades en tant que Raider solitaire.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Vous ne pouvez jouer en Solo vs. escouades que si vous n'êtes pas dans un groupe et que l'option Remplissage de l'escouade est désactivée.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Vous ne pouvez pas jouer en Solo vs. escouades lorsque l'option Remplissage de l'escouade est activée.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Vous ne pouvez pas jouer en Solo vs. escouades si vous êtes dans un groupe."
   }
 }

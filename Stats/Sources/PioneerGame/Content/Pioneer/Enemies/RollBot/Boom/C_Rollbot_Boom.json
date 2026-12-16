@@ -64,7 +64,7 @@
   {
     "Type": "C_Rollbot_Boom_C",
     "Name": "Default__C_Rollbot_Boom_C",
-    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/RollBot/Boom/C_Rollbot_Boom.C_Rollbot_Boom_C'",
     "Package": "/Game/Pioneer/Enemies/RollBot/Boom/C_Rollbot_Boom",
     "Template": {
@@ -585,6 +585,77 @@
     "Template": {
       "ObjectName": "HealthService'Default__C_RollBot_SharedBase_C:HealthService'",
       "ObjectPath": "/Game/Pioneer/Enemies/RollBot/Shared/C_RollBot_SharedBase.15"
+    },
+    "Properties": {
+      "ChainDestructionEventDefinitions": [
+        {
+          "TriggerEvent": {
+            "Comment": "If both wheels are destroyed, we want to destroy the Comet",
+            "AffectedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.ID.Wheel"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                2,
+                1,
+                0
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ALL( Part.Decorator.ID.Wheel )"
+            },
+            "ActivationRequiredPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "ActivationBlockedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "TriggerType": "EPartDamageEventTriggerType::TriggerWhenAllPartsFulfillRequirements",
+            "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
+            "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
+            "bCanRetriggerAfterHealing": false,
+            "HealthChangeReasonTriggers": [],
+            "bConstructableDestroyedTrigger": false,
+            "bOverrideTargetToDamageInstigator": false,
+            "TargetOverrideOrder": null,
+            "OnDefinitionTriggered": {
+              "Object": null,
+              "FunctionName": "None"
+            }
+          },
+          "PartsToDestroyQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Frame"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Frame )"
+          }
+        }
+      ]
     }
   },
   {

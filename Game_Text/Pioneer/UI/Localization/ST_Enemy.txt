@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.9.0 — English
 ST_Enemy
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1474595
 
 [ID_ENEMY_BOOM_NAME]
 Comet
@@ -49,6 +49,9 @@ Blaze Hornet
 
 [ID_ENEMY_HORNET_NAME]
 Hornet
+
+[ID_ENEMY_HUNTER_NAME]
+Hunter
 
 [ID_ENEMY_KEBAB_NAME]
 Hydra

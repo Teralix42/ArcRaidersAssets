@@ -1,6 +1,6 @@
-ARC Raiders 2.2.0 — English
+ARC Raiders 2.9.0 — English
 ST_Location
-Source build: CL1430164-EACF9E43-BK4884
+Source build: CL1474595
 
 [ID_LOCATION_ABANDONED_HIGHWAY_CAMP]
 Abandoned Highway Camp
@@ -751,6 +751,12 @@ Mutiny Block Locked Room
 
 [ID_LOCATION_NORTH_TRENCH_TOWER_LOCKED_ROOM]
 North Trench Tower Locked Room
+
+[ID_LOCATION_OBSCUREDPING]
+Obscured Location
+
+[ID_LOCATION_OBSCUREDPING_ALT1]
+Unclear Location
 
 [ID_LOCATION_ONBOARDING_ELEVATOR]
 Cargo Elevator

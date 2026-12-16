@@ -133,6 +133,27 @@
             "AutoDescription": " ALL( Part.Decorator.Group.Relative.Middle )"
           },
           "Health": 150.0
+        },
+        {
+          "IdentifierQueryName": "",
+          "IdentifierQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Wheel"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              1,
+              0
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Wheel )"
+          },
+          "Health": 85.0
         }
       ],
       "ForceData": [

@@ -1326,16 +1326,16 @@
             },
             "PartList": [
               {
-                "Key": "4",
-                "Value": "Thruster_R_02"
+                "Key": "2",
+                "Value": "Thruster_C_01"
               },
               {
                 "Key": "3",
                 "Value": "Thruster_L_02"
               },
               {
-                "Key": "2",
-                "Value": "Thruster_C_01"
+                "Key": "4",
+                "Value": "Thruster_R_02"
               }
             ]
           },

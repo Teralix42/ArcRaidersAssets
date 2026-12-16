@@ -1,0 +1,22 @@
+{
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Двійки проти двійок",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Бийся проти команд як рейдер-одинак. Доступно з рівня {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Самотній вовк",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Бонус «Самотній вовк»",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Режим «Самотній вовк» розблоковано",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Гра в режимі «Одинак проти команд»",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Гра на самоті",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Гра у складі групи",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Одинак проти одинаків",
+    "ID_LONE_WOLF_TITLE": "Одинак проти команд",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Одинак проти команд",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Бонус «Одинак проти команд»",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Режим «Одинак проти команд» розблоковано",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Команди проти команд",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Тепер ти можеш грати проти команд як рейдер-одинак.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Грати в режимі «Одинак проти команд» можна, лише якщо ти не в групі і прапорець «Набір команди» знято.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Ти не можеш грати в режимі «Одинак проти команд», коли встановлено прапорець «Набір команди».",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Ти не можеш грати в режимі «Одинак проти команд», коли ти в групі."
+  }
+}

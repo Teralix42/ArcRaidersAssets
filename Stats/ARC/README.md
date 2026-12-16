@@ -17,7 +17,7 @@ Frame and part HP, armor, weak points, and damage multipliers for 26 ARC machine
 | [Firefly](Firefly.md) | 200 | [Blend](Models/Firefly.blend) |
 | [Frigate Cannon](Frigate%20Cannon.md) | 999999 | — |
 | [Hornet](Hornet.md) | 200 | [Blend](Models/Hornet.blend) |
-| [Hydra](Hydra.md) | 1050 | [Blend](Models/Hydra.blend) |
+| [Hydra](Hydra.md) | 900 | [Blend](Models/Hydra.blend) |
 | [Leaper](Leaper.md) | 1100 | [Blend](Models/Leaper.blend) |
 | [Matriarch](Matriarch.md) | 23100 | [Blend](Models/Matriarch.blend) |
 | [Pop](Pop.md) | 20 | [Blend](Models/Pop.blend) |

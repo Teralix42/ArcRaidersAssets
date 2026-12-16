@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "（按住）{0}",
     "ID_SHARED_DISABLED": "停用",
     "ID_SHARED_ENABLED": "啟用",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "無效"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "問題原因：{Reasons}。",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "無效",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "不雅字詞",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "我們暫時為您分配了一個隨機產生的名稱。您可以在冷卻時間結束後挑選一個新的顯示名稱。",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "剩下 {Retries} {Retries}|plural(one=次,other=次)嘗試機會，之後您將獲得一個隨機名稱，並需等待一段冷卻時間。"
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "偵測到系統中正在執行「Auto Clicker」。",

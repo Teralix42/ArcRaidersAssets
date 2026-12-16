@@ -455,7 +455,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -509,8 +508,7 @@
           "Value": [
             "Part.Decorator.Group.Relative.Front",
             "Part.Decorator.Group.Relative.Left",
-            "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.HealthGroup.Legs"
           ]
         },
         {
@@ -520,8 +518,7 @@
             "Part.Decorator.Group.Relative.Left",
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
-            "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.Group.Weakpoint"
           ]
         },
         {
@@ -562,7 +559,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -616,8 +612,7 @@
           "Value": [
             "Part.Decorator.Group.Relative.Left",
             "Part.Decorator.Group.Relative.Middle",
-            "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.HealthGroup.Legs"
           ]
         },
         {
@@ -627,8 +622,7 @@
             "Part.Decorator.Group.Relative.Middle",
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
-            "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.Group.Weakpoint"
           ]
         },
         {
@@ -669,7 +663,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -723,8 +716,7 @@
           "Value": [
             "Part.Decorator.Group.Relative.Left",
             "Part.Decorator.Group.Relative.Rear",
-            "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.HealthGroup.Legs"
           ]
         },
         {
@@ -734,8 +726,7 @@
             "Part.Decorator.Group.Relative.Rear",
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
-            "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.Group.Weakpoint"
           ]
         },
         {
@@ -776,7 +767,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -830,8 +820,7 @@
           "Value": [
             "Part.Decorator.Group.Relative.Right",
             "Part.Decorator.Group.Relative.Front",
-            "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.HealthGroup.Legs"
           ]
         },
         {
@@ -841,8 +830,7 @@
             "Part.Decorator.Group.Relative.Front",
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
-            "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.Group.Weakpoint"
           ]
         },
         {
@@ -883,7 +871,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -937,8 +924,7 @@
           "Value": [
             "Part.Decorator.Group.Relative.Right",
             "Part.Decorator.Group.Relative.Middle",
-            "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.HealthGroup.Legs"
           ]
         },
         {
@@ -948,8 +934,7 @@
             "Part.Decorator.Group.Relative.Middle",
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
-            "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.Group.Weakpoint"
           ]
         },
         {
@@ -990,7 +975,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -1044,8 +1028,7 @@
           "Value": [
             "Part.Decorator.Group.Relative.Right",
             "Part.Decorator.Group.Relative.Rear",
-            "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.HealthGroup.Legs"
           ]
         },
         {
@@ -1055,8 +1038,7 @@
             "Part.Decorator.Group.Relative.Rear",
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
-            "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent"
+            "Part.Decorator.Group.Weakpoint"
           ]
         },
         {
@@ -1369,12 +1351,18 @@
           "Value": {
             "TagName": "Part.Decorator.ResistanceGroup.Sturdy"
           }
+        },
+        {
+          "Key": "Body_01",
+          "Value": {
+            "TagName": "Part.Decorator.ResistanceGroup.Sturdy"
+          }
         }
       ],
       "BoneNameToPartResistanceGroup": [
         {
           "Key": "Body_01",
-          "Value": "EPartResistanceGroup::Normal"
+          "Value": "EPartResistanceGroup::Sturdy"
         },
         {
           "Key": "Head_01",
@@ -1952,7 +1940,8 @@
           "Key": "Body_01",
           "Value": [
             "Part.Decorator.ID.Frame",
-            "Part.Decorator.FX.Bone"
+            "Part.Decorator.FX.Bone",
+            "Part.Decorator.ResistanceGroup.Sturdy"
           ]
         },
         {
@@ -2232,7 +2221,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -2288,7 +2276,6 @@
             "Part.Decorator.Group.Relative.Front",
             "Part.Decorator.Group.Relative.Left",
             "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.Fragile"
           ]
         },
@@ -2300,7 +2287,6 @@
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
             "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.WeakPoint"
           ]
         },
@@ -2343,7 +2329,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -2399,7 +2384,6 @@
             "Part.Decorator.Group.Relative.Left",
             "Part.Decorator.Group.Relative.Middle",
             "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.Fragile"
           ]
         },
@@ -2411,7 +2395,6 @@
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
             "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.WeakPoint"
           ]
         },
@@ -2454,7 +2437,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -2510,7 +2492,6 @@
             "Part.Decorator.Group.Relative.Left",
             "Part.Decorator.Group.Relative.Rear",
             "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.Fragile"
           ]
         },
@@ -2522,7 +2503,6 @@
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
             "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.WeakPoint"
           ]
         },
@@ -2565,7 +2545,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -2621,7 +2600,6 @@
             "Part.Decorator.Group.Relative.Right",
             "Part.Decorator.Group.Relative.Front",
             "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.Fragile"
           ]
         },
@@ -2633,7 +2611,6 @@
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
             "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.WeakPoint"
           ]
         },
@@ -2676,7 +2653,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -2732,7 +2708,6 @@
             "Part.Decorator.Group.Relative.Right",
             "Part.Decorator.Group.Relative.Middle",
             "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.Fragile"
           ]
         },
@@ -2744,7 +2719,6 @@
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
             "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.WeakPoint"
           ]
         },
@@ -2787,7 +2761,6 @@
             "Part.Decorator.FX.Bone",
             "Part.Decorator.ID.Leg",
             "Part.Decorator.Group.Relative.Lower",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.Group.Scavenge"
           ]
         },
@@ -2843,7 +2816,6 @@
             "Part.Decorator.Group.Relative.Right",
             "Part.Decorator.Group.Relative.Rear",
             "Part.Decorator.HealthGroup.Legs",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.Fragile"
           ]
         },
@@ -2855,7 +2827,6 @@
             "Part.Decorator.Constraint.Kinematic",
             "Part.Decorator.Group.Critical",
             "Part.Decorator.Group.Weakpoint",
-            "Part.Decorator.Propagation.PreferParent",
             "Part.Decorator.ResistanceGroup.WeakPoint"
           ]
         },

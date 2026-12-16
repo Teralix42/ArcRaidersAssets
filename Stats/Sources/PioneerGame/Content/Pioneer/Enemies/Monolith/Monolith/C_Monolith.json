@@ -1228,7 +1228,6 @@
       "ObjectPath": "/Game/Pioneer/Enemies/Monolith/Monolith/C_Monolith.5"
     },
     "Properties": {
-      "FootExtensionInwardRotationDegrees": 45.0,
       "LandingUpperLegRotation": {
         "ExternalCurve": {
           "ObjectName": "CurveFloat'Curve_Monolith_LandingUpperLegRotation'",

@@ -464,8 +464,8 @@
         "ID_OPTION_SELFIE_INVERT_FWD_BWD_DESCRIPTION_ALT1": "In Self-Portrait mode, forward/backward movement will be inverted.",
         "ID_OPTION_CROSSPLAY_OFF": "Off",
         "ID_OPTION_CROSSPLAY_ON": "On",
-        "ID_OPTION_CROSSPLAY_CONSOLES_ONLY": "Consoles only",
-        "ID_OPTION_CROSSPLAY_CONSOLE_ONLY": "Console-Only",
+        "ID_OPTION_CROSSPLAY_CONSOLES_ONLY": "Console-Only (BETA)",
+        "ID_OPTION_CROSSPLAY_CONSOLE_ONLY": "Console-Only (BETA)",
         "ID_OPTION_CROSSPLAY_CONSOLE_ONLY_BETA": "Console-Only (BETA)",
         "ID_OPTION_CROSSPLAY_ON_CONSOLE_ONLY": "On (Console-Only)",
         "ID_OPTION_CROSSPLAY_OFF_CONSOLE_ONLY": "Off (Console-Only)",
@@ -475,10 +475,13 @@
         "ID_OPTION_CROSSPLAY_DESCRIPTION_TIME_ADDITION_ALT2": "Matchmaking time might be increased if your crossplay setting is {0} or {1}.",
         "ID_OPTION_CROSSPLAY_DESCRIPTION_TIME_ADDITION_ALT3": "If Crossplay is not set to \"On\", your matchmaking times might be longer.",
         "ID_OPTION_CROSSPLAY_DESCRIPTION_ALT3": "Crossplay settings can not be changed during matchmaking, or if controlled by your system settings. If Crossplay is not set to \"On\", your matchmaking times might be longer.",
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_FULL": "Crossplay settings determine which players you can be matched with.On: Match with players on all platforms. This usually results in the shortest matchmaking times.Other settings: Match only with players on certain platforms, depending on which platform you play on. Matchmaking might take longer.",
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART1": "Crossplay settings determine which players you can be matched with, based on your own and their hardware platform.",
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART2": "On: Match with players on all platforms. This often results in the shortest matchmaking times.",
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART3": "Other settings: Match only with players on certain platforms, depending on which platform you play on. Matchmaking might take longer."
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_HEADER": "Reduced Matchmaking Experience",
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_DESCRIPTION": "Changing your crossplay settings may result in longer matchmaking times and decreased match quality, potentially including players with different playstyles and squad sizes.",
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_CTA": "Change crossplay anyway",
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_CTA_ALT": "Change setting anyway",
+        "ID_OPTION_CROSSPLAY_DESCRIPTION_FULL": "Crossplay settings determine which players you can be matched with, based on your own and their hardware platform.\u2028\u2028On: Match with players on all platforms. This often results in the shortest matchmaking times.\u2028Other settings: Match only with players on certain platforms, depending on which platform you play on. Matchmaking might take longer, and match quality might be lower.",
+        "ID_OPTION_GENERAL_LICENSED_MUSIC": "Licensed Music",
+        "ID_OPTION_GENERAL_LICENSED_MUSIC_DESCRIPTION": "Turn off to replace third party tracks with music created for the game. Recommended if you stream or record gameplay."
       },
       "KeysToMetaData": {
         "ID_OPTION_GAMEPAD_FOV_SENSITIVITY_SCALING_SONY_CERT": {
@@ -2101,18 +2104,28 @@
         "ID_OPTION_CROSSPLAY_ON": {
           "Status": "approved"
         },
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_FULL": {
-          "Note": "Description for Crossplay Settings on the side of the respective Setting. We're adding an option called \"Console-Only (BETA)\" which now results in this not being a binary choice anymore, so we describe this setting with \"On\" and \"Everything other than \"On\"\". This description aims to explain to players a bit better what this setting entails and what the implication on their experience is (matchmaking times). ",
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_HEADER": {
+          "Note": "Char. limit: 40; Warning when switching to a smaller crossplay pool in settings",
           "Status": "approved"
         },
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART1": {
-          "Note": "As above but split up in 3 parts",
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_CTA": {
+          "Note": "Char. limit: 28; Changing crossplay regardless of warning",
           "Status": "approved"
         },
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART2": {
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_CTA_ALT": {
+          "Note": "Char. limit: 28; setting instead of crossplay, as it might be shorter",
           "Status": "approved"
         },
-        "ST_OPTION_CROSSPLAY_DESCRIPTION_PART3": {
+        "ID_OPTION_CROSSPLAY_CHANGE_WARNING_DESCRIPTION": {
+          "Status": "approved"
+        },
+        "ID_OPTION_CROSSPLAY_DESCRIPTION_FULL": {
+          "Status": "approved"
+        },
+        "ID_OPTION_GENERAL_LICENSED_MUSIC": {
+          "Status": "approved"
+        },
+        "ID_OPTION_GENERAL_LICENSED_MUSIC_DESCRIPTION": {
           "Status": "approved"
         }
       }

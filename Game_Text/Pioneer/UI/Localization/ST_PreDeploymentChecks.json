@@ -53,7 +53,16 @@
         "ID_DEPLOYMENTCHECK_BULLETPOINT_RAIDERHATCHKEY_UNUSABLE": "Raider Hatch Keys equipped but the destination has no active Raider Hatches",
         "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_ALT": "Matchmaking times may be longer with your current crossplay setting ({0}). Check if:",
         "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_ALT2": "Matchmaking times may be longer if crossplay isn't turned to \"On\".",
-        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_TITLE_ALT": "Crossplay is set to {0}"
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_TITLE_ALT": "Crossplay is set to {0}",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER": "Matchmaking: Longer queue, lower quality",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT1": "Crossplay: Longer queue, lower quality",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT2": "Crossplay: Queue Time Warning",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT3": "Matchmaking might take longer",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT4": "Crossplay: Matchmaking might take longer",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION": "Matchmaking times may be longer with your current crossplay settings. To improve queue times and match quality, please check if:",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_INGAME_ALT1": "Crossplay is enabled in-game settings",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_PARTYMEMBER_IF_ALT1": "Crossplay is enabled for party members",
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_SYSTEM_ALT1": "Crossplay is enabled in hardware/system settings"
       },
       "KeysToMetaData": {
         "ID_DEPLOYMENTCHECK_CROSSPLAYOFF": {
@@ -197,6 +206,38 @@
         },
         "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_TITLE_ALT": {
           "Note": "might replace ID_DEPLOYMENTCHECK_CROSSPLAYOFF_TITLE. {0} is currently chosen crossplay setting",
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER": {
+          "Note": "Char. limit: 48; This modal pops up when players have crossplay not set to \"On\", and they are Readying up. Its a warning that queue times might take longer due to their crossplay settings. It should be very clear. Right now the header of this modal is \"Crossplay is disabled\" which doesn't tell the player anything about the consequence",
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT1": {
+          "Note": "Char. limit: 48; same as above, alternative String",
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT2": {
+          "Note": "Char. limit: 40; same as above, alternative String",
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT3": {
+          "Note": "Char. limit: 40; same as above, alternative String",
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_HEADER_ALT4": {
+          "Note": "Char. limit: 48; same as above, alternative String",
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION": {
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_INGAME_ALT1": {
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_PARTYMEMBER_IF_ALT1": {
+          "Status": "approved"
+        },
+        "ID_DEPLOYMENTCHECK_CROSSPLAYOFF_DESCRIPTION_BULLETPOINT_SYSTEM_ALT1": {
           "Status": "approved"
         }
       }

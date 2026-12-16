@@ -73,7 +73,8 @@
         "ID_FACESTYLE_EYEBROWBANDAID": "Eyebrow Bandaid",
         "ID_FACESTYLE_PURPLEGLAM": "Purple Glam",
         "ID_FACESTYLE_EYESTRIPEBLUE": "Blue Eye Stripe",
-        "ID_FACESTYLE_TRIBALSHEEPFACE": "Tribal Sheep Face"
+        "ID_FACESTYLE_TRIBALSHEEPFACE": "Tribal Sheep Face",
+        "ID_CUSTOMIZATION_HAIR_ANCHOR_BEARD": "Anchor Beard"
       },
       "KeysToMetaData": {
         "ID_FACESTYLE_SOOT": {
@@ -272,6 +273,9 @@
           "Status": "approved"
         },
         "ID_FACESTYLE_PURPLEGLAM": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_HAIR_ANCHOR_BEARD": {
           "Status": "approved"
         }
       }

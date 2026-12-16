@@ -2,7 +2,7 @@
 
 [ARC stats](README.md) · [Damage model](Damage_Model.md)
 
-**Configured frame rule:** 1050 HP. **Internal class:** `C_Kebab_Gatling`.
+**Configured frame rule:** 900 HP. **Internal class:** `C_Kebab_Gatling`.
 
 Frame HP is assigned separately from part HP. A dash marks an unknown or unassigned value.
 
@@ -89,7 +89,7 @@ Configured values keyed by the part or attack tag. Attack timing and the final d
 
 | Tag | Damage type | Configured damage |
 | --- | --- | --- |
-| ID.Segment | Blunt | 1.5 |
+| ID.Segment | Blunt | 1.7 |
 
 ### Every named part
 
@@ -97,44 +97,45 @@ This list includes mesh records such as sockets and proxies. See the [damage mod
 
 | Part | Configured HP | Resistance group | Physical damage × | Health rules |
 | --- | --- | --- | --- | --- |
-| GunTop_L_01_Muzzle | 280 | — | — | 3 |
-| GunTop_R_01_Muzzle | 280 | — | — | 3 |
-| GunMid_L_01_Muzzle | 280 | — | — | 3 |
-| GunMid_R_01_Muzzle | 280 | — | — | 3 |
-| GunBot_L_01_Muzzle | 280 | — | — | 3 |
-| GunBot_R_01_Muzzle | 280 | — | — | 3 |
+| EyeSocket | — | — | — |  |
+| GunTop_L_01_Muzzle | 242 | — | — | 3 |
+| GunTop_R_01_Muzzle | 242 | — | — | 3 |
+| GunMid_L_01_Muzzle | 242 | — | — | 3 |
+| GunMid_R_01_Muzzle | 242 | — | — | 3 |
+| GunBot_L_01_Muzzle | 242 | — | — | 3 |
+| GunBot_R_01_Muzzle | 242 | — | — | 3 |
 | Turret_01_Laser | — | — | — |  |
 | Turret_02_Laser | — | — | — |  |
 | Turret_03_Laser | — | — | — |  |
 | DummyFrame | 9999 | Sturdy | 0.4 | 5 |
-| Frame_01 | 1050 | Sturdy | 0.4 | 0 |
+| Frame_01 | 900 | Sturdy | 0.4 | 0 |
 | CenterAxis_01 | 9999 | Sturdy | 0.4 | 5 |
 | Head_01 | 9999 | Sturdy | 0.4 | 5 |
-| Turret_01 | 550 | Sturdy | 0.4 | 1 |
-| Armor_01 | 100 | Armor | 0.4 | 4 |
-| GunTop_L_01 | 280 | Sturdy | 0.4 | 3 |
-| GunTop_R_01 | 280 | Sturdy | 0.4 | 3 |
+| Turret_01 | 480 | Sturdy | 0.4 | 1 |
+| Armor_01 | 50 | Armor | 0.4 | 4 |
+| GunTop_L_01 | 242 | Sturdy | 0.4 | 3 |
+| GunTop_R_01 | 242 | Sturdy | 0.4 | 3 |
 | Weakpoint_01 | 800 | WeakPoint | 1.5 | 2 |
-| Turret_02 | 550 | Sturdy | 0.4 | 1 |
-| Armor_02 | 100 | Armor | 0.4 | 4 |
-| GunMid_L_01 | 280 | Sturdy | 0.4 | 3 |
-| GunMid_R_01 | 280 | Sturdy | 0.4 | 3 |
+| Turret_02 | 480 | Sturdy | 0.4 | 1 |
+| Armor_02 | 50 | Armor | 0.4 | 4 |
+| GunMid_L_01 | 242 | Sturdy | 0.4 | 3 |
+| GunMid_R_01 | 242 | Sturdy | 0.4 | 3 |
 | Weakpoint_02 | 800 | WeakPoint | 1.5 | 2 |
-| Turret_03 | 550 | Sturdy | 0.4 | 1 |
-| Armor_03 | 100 | Armor | 0.4 | 4 |
-| GunBot_L_01 | 280 | Sturdy | 0.4 | 3 |
-| GunBot_R_01 | 280 | Sturdy | 0.4 | 3 |
+| Turret_03 | 480 | Sturdy | 0.4 | 1 |
+| Armor_03 | 50 | Armor | 0.4 | 4 |
+| GunBot_L_01 | 242 | Sturdy | 0.4 | 3 |
+| GunBot_R_01 | 242 | Sturdy | 0.4 | 3 |
 | Weakpoint_03 | 800 | WeakPoint | 1.5 | 2 |
 
 ### Exact health assignment rules
 
 | Rule | Tag query | HP | Matched parts |
 | --- | --- | --- | --- |
-| 0 | ANY(ID.Frame) | 1050 | Frame_01 |
-| 1 | ANY(ID.Joint) | 550 | Turret_01, Turret_02, Turret_03 |
+| 0 | ANY(ID.Frame) | 900 | Frame_01 |
+| 1 | ANY(ID.Joint) | 480 | Turret_01, Turret_02, Turret_03 |
 | 2 | ANY(ID.Core) | 800 | Weakpoint_01, Weakpoint_02, Weakpoint_03 |
-| 3 | ANY(ID.Weapon.GatlingGun) | 280 | GunTop_L_01_Muzzle, GunTop_R_01_Muzzle, GunMid_L_01_Muzzle, GunMid_R_01_Muzzle, GunBot_L_01_Muzzle, GunBot_R_01_Muzzle, GunTop_L_01, GunTop_R_01, GunMid_L_01, GunMid_R_01, GunBot_L_01, GunBot_R_01 |
-| 4 | ID.Armor | 100 | Armor_01, Armor_02, Armor_03 |
+| 3 | ANY(ID.Weapon.GatlingGun) | 242 | GunTop_L_01_Muzzle, GunTop_R_01_Muzzle, GunMid_L_01_Muzzle, GunMid_R_01_Muzzle, GunBot_L_01_Muzzle, GunBot_R_01_Muzzle, GunTop_L_01, GunTop_R_01, GunMid_L_01, GunMid_R_01, GunBot_L_01, GunBot_R_01 |
+| 4 | ID.Armor | 50 | Armor_01, Armor_02, Armor_03 |
 | 5 | ANY(ID.DummyRoot, Group.Indestructible) | 9999 | DummyFrame, CenterAxis_01, Head_01 |
 
 <details>

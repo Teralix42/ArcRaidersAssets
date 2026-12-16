@@ -24,7 +24,8 @@
         "ID_ITEMDESCRIPTIONS_SALVAGE_CALIBRATED_TRANSMITTER_ALT1": "A beacon with a copy of the Emperor's identifier signal. Deploy in an open area to call in Emperor Payloads.",
         ":ID_ITEMDESCRIPTIONS_SALVAGE_TARRAGON_PART": "Fragments into exploding clusters when thrown.",
         "ID_ITEMDESCRIPTIONS_SALVAGE_MEERKAT_TURRET_PART": "Can be deployed to target any Raiders and ARC nearby.",
-        "ID_ITEMDESCRIPTIONS_SALVAGE_TARRAGON_PART": "Fragments into exploding clusters when thrown."
+        "ID_ITEMDESCRIPTIONS_SALVAGE_TARRAGON_PART": "Fragments into exploding clusters when thrown.",
+        "ID_ITEMDESCRIPTIONS_SALVAGE_LAVA_LAMP": "LavaLamp"
       },
       "KeysToMetaData": {
         "ID_ITEMDESCRIPTIONS_SALVAGE_A_MAKESHIFT_KEY_THAT_LETS_YOU_OPEN_THE_OUTSKIRTS_BUNKER_ON_SPACEPORT": {

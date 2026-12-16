@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "Du solltest das, was ich brauche, in Apartments und Häusern finden. Ich würde in der Begrabenen Stadt anfangen.",
     "365B8E0F43772E2662D809BA40054A16": "Die Teile, die ich brauche, liegen nicht einfach irgendwo herum; du musst dorthin gehen, wo sie sich auf den Exodus vorbereitet haben.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "In der Galleria in der Begrabenen Stadt wirst du wahrscheinlich einen Fußball finden, aber andere Orte sind womöglich sicherer. Du entscheidest."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Duos vs. Duos",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Tritt als Einzelkämpfer gegen Squads an. Freigeschaltet ab Stufe {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Einsamer Wolf",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "„Einsamer Wolf“-Bonus",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Einsamer Wolf freigeschaltet",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "„Solo vs. Squads“ spielen",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Einzelspiel",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Als Party spielen",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Solo vs. Solos",
+    "ID_LONE_WOLF_TITLE": "Solo vs. Squads",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Solo vs. Squads",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "„Solo vs. Squads“-Bonus",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Solo vs. Squads freigeschaltet",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Squads vs. Squads",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Du kannst jetzt als Einzelspieler gegen Squads antreten.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Du kannst „Solo vs. Squads“ nur spielen, wenn du nicht in einer Party bist und „Squad auffüllen“ deaktiviert ist.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Du kannst nicht „Solo vs. Squads“ spielen, wenn „Squad auffüllen“ aktiviert ist.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Du kannst nicht „Solo vs. Squads“ spielen, während du in einer Party bist."
   }
 }

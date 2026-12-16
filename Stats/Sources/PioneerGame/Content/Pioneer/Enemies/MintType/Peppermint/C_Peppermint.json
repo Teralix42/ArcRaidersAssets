@@ -96,7 +96,7 @@
   {
     "Type": "C_Peppermint_C",
     "Name": "Default__C_Peppermint_C",
-    "Flags": "RF_Public | RF_Transactional | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
+    "Flags": "RF_Public | RF_ClassDefaultObject | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted",
     "Class": "BlueprintGeneratedClass'/Game/Pioneer/Enemies/MintType/Peppermint/C_Peppermint.C_Peppermint_C'",
     "Package": "/Game/Pioneer/Enemies/MintType/Peppermint/C_Peppermint",
     "Template": {
@@ -918,6 +918,559 @@
       "ObjectPath": "/Game/Pioneer/Enemies/MintType/Shared/C_MintType_SharedBase.15"
     },
     "Properties": {
+      "ChainDestructionEventDefinitions": [
+        {
+          "TriggerEvent": {
+            "Comment": "Front Right",
+            "AffectedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.Group.Weakpoint"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Front"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Right"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                2,
+                3,
+                0,
+                1,
+                2
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ALL( Part.Decorator.Group.Weakpoint,\n Part.Decorator.Group.Relative.Front,\n Part.Decorator.Group.Relative.Right )"
+            },
+            "ActivationRequiredPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "ActivationBlockedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
+            "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
+            "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
+            "bCanRetriggerAfterHealing": false,
+            "HealthChangeReasonTriggers": [],
+            "bConstructableDestroyedTrigger": false,
+            "bOverrideTargetToDamageInstigator": false,
+            "TargetOverrideOrder": null,
+            "OnDefinitionTriggered": {
+              "Object": null,
+              "FunctionName": "None"
+            }
+          },
+          "PartsToDestroyQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Front"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Right"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Lower"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              4,
+              0,
+              1,
+              2,
+              3
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Front,\n Part.Decorator.Group.Relative.Right,\n Part.Decorator.Group.Relative.Lower )"
+          }
+        },
+        {
+          "TriggerEvent": {
+            "Comment": "Middle Right",
+            "AffectedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.Group.Weakpoint"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Right"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Middle"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                2,
+                3,
+                0,
+                1,
+                2
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ALL( Part.Decorator.Group.Weakpoint,\n Part.Decorator.Group.Relative.Right,\n Part.Decorator.Group.Relative.Middle )"
+            },
+            "ActivationRequiredPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "ActivationBlockedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
+            "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
+            "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
+            "bCanRetriggerAfterHealing": false,
+            "HealthChangeReasonTriggers": [],
+            "bConstructableDestroyedTrigger": false,
+            "bOverrideTargetToDamageInstigator": false,
+            "TargetOverrideOrder": null,
+            "OnDefinitionTriggered": {
+              "Object": null,
+              "FunctionName": "None"
+            }
+          },
+          "PartsToDestroyQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Right"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Lower"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Middle"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              4,
+              0,
+              1,
+              2,
+              3
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Right,\n Part.Decorator.Group.Relative.Lower,\n Part.Decorator.Group.Relative.Middle )"
+          }
+        },
+        {
+          "TriggerEvent": {
+            "Comment": "Rear Right",
+            "AffectedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.Group.Weakpoint"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Right"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Rear"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                2,
+                3,
+                0,
+                1,
+                2
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ALL( Part.Decorator.Group.Weakpoint,\n Part.Decorator.Group.Relative.Right,\n Part.Decorator.Group.Relative.Rear )"
+            },
+            "ActivationRequiredPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "ActivationBlockedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
+            "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
+            "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
+            "bCanRetriggerAfterHealing": false,
+            "HealthChangeReasonTriggers": [],
+            "bConstructableDestroyedTrigger": false,
+            "bOverrideTargetToDamageInstigator": false,
+            "TargetOverrideOrder": null,
+            "OnDefinitionTriggered": {
+              "Object": null,
+              "FunctionName": "None"
+            }
+          },
+          "PartsToDestroyQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Right"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Lower"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Rear"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              4,
+              0,
+              1,
+              2,
+              3
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Right,\n Part.Decorator.Group.Relative.Lower,\n Part.Decorator.Group.Relative.Rear )"
+          }
+        },
+        {
+          "TriggerEvent": {
+            "Comment": "Front Left",
+            "AffectedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.Group.Weakpoint"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Front"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Left"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                2,
+                3,
+                0,
+                1,
+                2
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ALL( Part.Decorator.Group.Weakpoint,\n Part.Decorator.Group.Relative.Front,\n Part.Decorator.Group.Relative.Left )"
+            },
+            "ActivationRequiredPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "ActivationBlockedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
+            "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
+            "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
+            "bCanRetriggerAfterHealing": false,
+            "HealthChangeReasonTriggers": [],
+            "bConstructableDestroyedTrigger": false,
+            "bOverrideTargetToDamageInstigator": false,
+            "TargetOverrideOrder": null,
+            "OnDefinitionTriggered": {
+              "Object": null,
+              "FunctionName": "None"
+            }
+          },
+          "PartsToDestroyQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Front"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Lower"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Left"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              4,
+              0,
+              1,
+              2,
+              3
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Front,\n Part.Decorator.Group.Relative.Lower,\n Part.Decorator.Group.Relative.Left )"
+          }
+        },
+        {
+          "TriggerEvent": {
+            "Comment": "Front Middle",
+            "AffectedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.Group.Weakpoint"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Left"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Middle"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                2,
+                3,
+                0,
+                1,
+                2
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ALL( Part.Decorator.Group.Weakpoint,\n Part.Decorator.Group.Relative.Left,\n Part.Decorator.Group.Relative.Middle )"
+            },
+            "ActivationRequiredPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "ActivationBlockedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
+            "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
+            "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
+            "bCanRetriggerAfterHealing": false,
+            "HealthChangeReasonTriggers": [],
+            "bConstructableDestroyedTrigger": false,
+            "bOverrideTargetToDamageInstigator": false,
+            "TargetOverrideOrder": null,
+            "OnDefinitionTriggered": {
+              "Object": null,
+              "FunctionName": "None"
+            }
+          },
+          "PartsToDestroyQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Lower"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Left"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Middle"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              4,
+              0,
+              1,
+              2,
+              3
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Lower,\n Part.Decorator.Group.Relative.Left,\n Part.Decorator.Group.Relative.Middle )"
+          }
+        },
+        {
+          "TriggerEvent": {
+            "Comment": "Rear Left",
+            "AffectedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.Group.Weakpoint"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Left"
+                },
+                {
+                  "TagName": "Part.Decorator.Group.Relative.Rear"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                2,
+                3,
+                0,
+                1,
+                2
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ALL( Part.Decorator.Group.Weakpoint,\n Part.Decorator.Group.Relative.Left,\n Part.Decorator.Group.Relative.Rear )"
+            },
+            "ActivationRequiredPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "ActivationBlockedPartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [],
+              "QueryTokenStream": [],
+              "UserDescription": "",
+              "AutoDescription": ""
+            },
+            "TriggerType": "EPartDamageEventTriggerType::TriggerOncePerPart",
+            "bHealthThresholdTrigger": true,
+            "bTriggerOnIntervalInsteadOfHealthTotal": false,
+            "HealthThreshold": 0.01,
+            "HealthInterval": 0.1,
+            "bCanRetriggerAfterHealing": false,
+            "HealthChangeReasonTriggers": [],
+            "bConstructableDestroyedTrigger": false,
+            "bOverrideTargetToDamageInstigator": false,
+            "TargetOverrideOrder": null,
+            "OnDefinitionTriggered": {
+              "Object": null,
+              "FunctionName": "None"
+            }
+          },
+          "PartsToDestroyQuery": {
+            "TokenStreamVersion": 0,
+            "TagDictionary": [
+              {
+                "TagName": "Part.Decorator.ID.Leg"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Lower"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Left"
+              },
+              {
+                "TagName": "Part.Decorator.Group.Relative.Rear"
+              }
+            ],
+            "QueryTokenStream": [
+              0,
+              1,
+              2,
+              4,
+              0,
+              1,
+              2,
+              3
+            ],
+            "UserDescription": "",
+            "AutoDescription": " ALL( Part.Decorator.ID.Leg,\n Part.Decorator.Group.Relative.Lower,\n Part.Decorator.Group.Relative.Left,\n Part.Decorator.Group.Relative.Rear )"
+          }
+        }
+      ],
+      "StunsDefinition": {
+        "StunPoolHealthInterpolatorMin": 0.5,
+        "StunThresholdFractionOverrides": [
+          {
+            "PartQuery": {
+              "TokenStreamVersion": 0,
+              "TagDictionary": [
+                {
+                  "TagName": "Part.Decorator.ID.Head"
+                },
+                {
+                  "TagName": "Part.Decorator.ID.Frame"
+                }
+              ],
+              "QueryTokenStream": [
+                0,
+                1,
+                1,
+                2,
+                0,
+                1
+              ],
+              "UserDescription": "",
+              "AutoDescription": " ANY( Part.Decorator.ID.Head,\n Part.Decorator.ID.Frame )"
+            },
+            "StunThresholdFractionBase": 0.3
+          }
+        ]
+      },
       "NumPartsCategory": "EConstructableNumPartsCategory::Large"
     }
   },
@@ -1063,7 +1616,7 @@
           "CoolingDownGameplayTags": [],
           "BlockingTags": [],
           "bDoNotRemoveCoolingDownTag": false,
-          "bStunnable": false
+          "bStunnable": true
         },
         {
           "Groups": [
@@ -1175,7 +1728,7 @@
           "CoolingDownGameplayTags": [],
           "BlockingTags": [],
           "bDoNotRemoveCoolingDownTag": false,
-          "bStunnable": false
+          "bStunnable": true
         },
         {
           "Groups": [
@@ -1233,7 +1786,7 @@
           "CoolingDownGameplayTags": [],
           "BlockingTags": [],
           "bDoNotRemoveCoolingDownTag": false,
-          "bStunnable": false
+          "bStunnable": true
         },
         {
           "Groups": [
@@ -1287,7 +1840,7 @@
           "CoolingDownGameplayTags": [],
           "BlockingTags": [],
           "bDoNotRemoveCoolingDownTag": false,
-          "bStunnable": false
+          "bStunnable": true
         },
         {
           "Groups": [
@@ -1345,7 +1898,7 @@
           "CoolingDownGameplayTags": [],
           "BlockingTags": [],
           "bDoNotRemoveCoolingDownTag": false,
-          "bStunnable": false
+          "bStunnable": true
         },
         {
           "Groups": [
@@ -1403,7 +1956,7 @@
           "CoolingDownGameplayTags": [],
           "BlockingTags": [],
           "bDoNotRemoveCoolingDownTag": false,
-          "bStunnable": false
+          "bStunnable": true
         },
         {
           "Groups": [
@@ -1457,7 +2010,7 @@
           "CoolingDownGameplayTags": [],
           "BlockingTags": [],
           "bDoNotRemoveCoolingDownTag": false,
-          "bStunnable": false
+          "bStunnable": true
         }
       ],
       "CapabilityGroupDefinitions": [
@@ -1835,7 +2388,7 @@
   {
     "Type": "StuckDetectionService",
     "Name": "StuckDetectionService_GEN_VARIABLE",
-    "Flags": "RF_Public | RF_Transactional | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
+    "Flags": "RF_Public | RF_ArchetypeObject | RF_WasLoaded | RF_LoadCompleted | RF_InheritableComponentTemplate",
     "Class": "UScriptClass'StuckDetectionService'",
     "Outer": {
       "ObjectName": "BlueprintGeneratedClass'C_Peppermint_C'",

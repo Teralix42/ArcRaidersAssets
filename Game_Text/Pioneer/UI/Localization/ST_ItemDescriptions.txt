@@ -1,6 +1,6 @@
-ARC Raiders 2.8.0 — English
+ARC Raiders 2.9.0 — English
 ST_ItemDescriptions
-Source build: CL1458797-9DFA055D-BK5004
+Source build: CL1474595
 
 [ID_ITEMCELEBRATIONSCREEN_FROZENTRAILMAT1_DESCRIPTION]
 FrozenTrailMat1 Description
@@ -197,6 +197,9 @@ Used in medium and high tier item crafting.
 [ID_ITEMDESC_BENTCLOTHESHANGER]
 If you encounter a matching set, consider yourself lucky.
 
+[ID_ITEMDESC_BLIZZARD_KEY_ITEM]
+An emergency override code that opens locked Storm Huts.
+
 [ID_ITEMDESC_BLOATEDTUNACAN]
 Something tells you that you don't want to open this...
 
@@ -331,6 +334,9 @@ Way pasta its prime.
 
 [ID_ITEMDESC_EXPIREDRESPIRATOR]
 The filters are clogged with sand and noxious fumes. Long past its lifespan.
+
+[ID_ITEMDESC_EXPIRED_BLIZZARD_KEY_ITEM]
+An expired override code. No longer works.
 
 [ID_ITEMDESC_EXPIRED_SECURITYCODE]
 An expired security code. Has no more practical use.
@@ -577,8 +583,6 @@ Temporary security code to unlock the main gate.
 
 [ID_ITEMDESC_SECURITYCODE_ALT2]
 Temporary security code to unlock the main gate.
-
-
 
 Will expire upon returning to Speranza.
 

@@ -102,8 +102,8 @@
         {
           "Key": "HeavyDrone_01_Missile_Weapon_Arm_C_01",
           "Value": [
-            "Part.Decorator.ID.Arm.01",
-            "Part.Decorator.Group.Indestructible"
+            "Part.Decorator.Group.Indestructible",
+            "Part.Decorator.ID.Arm.03"
           ]
         },
         {
@@ -749,8 +749,8 @@
         {
           "Key": "HeavyDrone_01_Missile_Weapon_Arm_C_01",
           "Value": [
-            "Part.Decorator.ID.Arm.01",
             "Part.Decorator.Group.Indestructible",
+            "Part.Decorator.ID.Arm.03",
             "Part.Decorator.ResistanceGroup.Sturdy"
           ]
         },

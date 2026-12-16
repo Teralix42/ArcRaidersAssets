@@ -139,7 +139,8 @@
         {
           "Key": "Armor_01_A",
           "Value": [
-            "Part.Decorator.ID.Armor.Heavy"
+            "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge"
           ]
         },
         {
@@ -152,14 +153,6 @@
           "Key": "Armor_03_A",
           "Value": [
             "Part.Decorator.ID.Armor.Medium"
-          ]
-        },
-        {
-          "Key": "Duct_01_A",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper"
           ]
         },
         {
@@ -228,7 +221,8 @@
         {
           "Key": "Armor_01_B",
           "Value": [
-            "Part.Decorator.ID.Armor.Heavy"
+            "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge"
           ]
         },
         {
@@ -241,14 +235,6 @@
           "Key": "Armor_03_B",
           "Value": [
             "Part.Decorator.ID.Armor.Medium"
-          ]
-        },
-        {
-          "Key": "Duct_01_B",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper"
           ]
         },
         {
@@ -317,7 +303,8 @@
         {
           "Key": "Armor_01_C",
           "Value": [
-            "Part.Decorator.ID.Armor.Heavy"
+            "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge"
           ]
         },
         {
@@ -330,14 +317,6 @@
           "Key": "Armor_03_C",
           "Value": [
             "Part.Decorator.ID.Armor.Medium"
-          ]
-        },
-        {
-          "Key": "Duct_01_C",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper"
           ]
         },
         {
@@ -406,7 +385,8 @@
         {
           "Key": "Armor_01_D",
           "Value": [
-            "Part.Decorator.ID.Armor.Heavy"
+            "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge"
           ]
         },
         {
@@ -419,14 +399,6 @@
           "Key": "Armor_03_D",
           "Value": [
             "Part.Decorator.ID.Armor.Medium"
-          ]
-        },
-        {
-          "Key": "Duct_01_D",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper"
           ]
         },
         {
@@ -742,30 +714,6 @@
           }
         },
         {
-          "Key": "Duct_01_A",
-          "Value": {
-            "TagName": "Part.Decorator.ResistanceGroup.Armor"
-          }
-        },
-        {
-          "Key": "Duct_01_B",
-          "Value": {
-            "TagName": "Part.Decorator.ResistanceGroup.Armor"
-          }
-        },
-        {
-          "Key": "Duct_01_C",
-          "Value": {
-            "TagName": "Part.Decorator.ResistanceGroup.Armor"
-          }
-        },
-        {
-          "Key": "Duct_01_D",
-          "Value": {
-            "TagName": "Part.Decorator.ResistanceGroup.Armor"
-          }
-        },
-        {
           "Key": "CenterSpinner",
           "Value": {
             "TagName": "Part.Decorator.ResistanceGroup.Sturdy"
@@ -1050,10 +998,6 @@
           "Value": "EPartResistanceGroup::Armor"
         },
         {
-          "Key": "Duct_01_A",
-          "Value": "EPartResistanceGroup::Armor"
-        },
-        {
           "Key": "Flap_01_A",
           "Value": "EPartResistanceGroup::Normal"
         },
@@ -1103,10 +1047,6 @@
         },
         {
           "Key": "Armor_03_B",
-          "Value": "EPartResistanceGroup::Armor"
-        },
-        {
-          "Key": "Duct_01_B",
           "Value": "EPartResistanceGroup::Armor"
         },
         {
@@ -1162,10 +1102,6 @@
           "Value": "EPartResistanceGroup::Armor"
         },
         {
-          "Key": "Duct_01_C",
-          "Value": "EPartResistanceGroup::Armor"
-        },
-        {
           "Key": "Flap_01_C",
           "Value": "EPartResistanceGroup::Normal"
         },
@@ -1215,10 +1151,6 @@
         },
         {
           "Key": "Armor_03_D",
-          "Value": "EPartResistanceGroup::Armor"
-        },
-        {
-          "Key": "Duct_01_D",
           "Value": "EPartResistanceGroup::Armor"
         },
         {
@@ -1430,6 +1362,7 @@
           "Key": "Armor_01_A",
           "Value": [
             "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },
@@ -1444,15 +1377,6 @@
           "Key": "Armor_03_A",
           "Value": [
             "Part.Decorator.ID.Armor.Medium",
-            "Part.Decorator.ResistanceGroup.Armor"
-          ]
-        },
-        {
-          "Key": "Duct_01_A",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },
@@ -1532,6 +1456,7 @@
           "Key": "Armor_01_B",
           "Value": [
             "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },
@@ -1546,15 +1471,6 @@
           "Key": "Armor_03_B",
           "Value": [
             "Part.Decorator.ID.Armor.Medium",
-            "Part.Decorator.ResistanceGroup.Armor"
-          ]
-        },
-        {
-          "Key": "Duct_01_B",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },
@@ -1634,6 +1550,7 @@
           "Key": "Armor_01_C",
           "Value": [
             "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },
@@ -1648,15 +1565,6 @@
           "Key": "Armor_03_C",
           "Value": [
             "Part.Decorator.ID.Armor.Medium",
-            "Part.Decorator.ResistanceGroup.Armor"
-          ]
-        },
-        {
-          "Key": "Duct_01_C",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },
@@ -1736,6 +1644,7 @@
           "Key": "Armor_01_D",
           "Value": [
             "Part.Decorator.ID.Armor.Heavy",
+            "Part.Decorator.Group.Scavenge",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },
@@ -1750,15 +1659,6 @@
           "Key": "Armor_03_D",
           "Value": [
             "Part.Decorator.ID.Armor.Medium",
-            "Part.Decorator.ResistanceGroup.Armor"
-          ]
-        },
-        {
-          "Key": "Duct_01_D",
-          "Value": [
-            "Part.Decorator.Group.Scavenge",
-            "Part.Decorator.ID.Armor.Body",
-            "Part.Decorator.Group.Relative.Upper",
             "Part.Decorator.ResistanceGroup.Armor"
           ]
         },

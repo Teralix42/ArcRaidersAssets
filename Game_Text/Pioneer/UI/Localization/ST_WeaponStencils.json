@@ -34,7 +34,13 @@
         "ID_CUSTOMIZATION_STENCIL_TAURUS": "Taurus",
         "ID_CUSTOMIZATION_STENCIL_MALOCCHIO_UNLOCK": "Malocchio (Unlock)",
         "ID_CUSTOMIZATION_STENCIL_TAURUS_UNLOCK": "Taurus (Unlock)",
-        "ID_CUSTOMIZATION_STENCIL_SUNDOG_UNLOCK": "Sundog (Unlock)"
+        "ID_CUSTOMIZATION_STENCIL_SUNDOG_UNLOCK": "Sundog (Unlock)",
+        "ID_CUSTOMIZATION_STENCIL_EXUVIA": "Exuvia",
+        "ID_CUSTOMIZATION_STENCIL_EXUVIA_UNLOCK": "Exuvia (Unlock)",
+        "ID_CUSTOMIZATION_STENCIL_TIGERIRON_UNLOCK": "Tiger Iron (Unlock)",
+        "ID_CUSTOMIZATION_STENCIL_TIGERIRON": "Tiger Iron",
+        "ID_CUSTOMIZATION_STENCIL_FULGURITE": "Fulgurite",
+        "ID_CUSTOMIZATION_STENCIL_FULGURITE_UNLOCK": "Fulgurite (Unlock)"
       },
       "KeysToMetaData": {
         "ID_CUSTOMIZATION_STENCIL_DRAGON": {
@@ -122,6 +128,24 @@
           "Status": "approved"
         },
         "ID_CUSTOMIZATION_STENCIL_TAURUS_UNLOCK": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_EXUVIA": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_EXUVIA_UNLOCK": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_TIGERIRON_UNLOCK": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_TIGERIRON": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_FULGURITE": {
+          "Status": "approved"
+        },
+        "ID_CUSTOMIZATION_STENCIL_FULGURITE_UNLOCK": {
           "Status": "approved"
         }
       }

@@ -413,22 +413,6 @@
           ],
           "StateEffectMap": [
             {
-              "Key": "ECapabilityState::Active",
-              "Value": {
-                "Effect": {
-                  "ObjectName": "EffectDataAsset'DA_Tick_Jump'",
-                  "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Enemies/Capabilities/DA_Tick_Jump.0"
-                },
-                "bPlayForEachPart": false,
-                "bPlayForMultipleSubsequentSameState": false,
-                "bStopIfEffectStateChanges": false,
-                "bStopExplicitState": false,
-                "StopExplicitState": "ECapabilityState::Idle",
-                "bAttachToPart": false,
-                "AttachSocketName": "None"
-              }
-            },
-            {
               "Key": "ECapabilityState::Preparing",
               "Value": {
                 "Effect": {
@@ -445,7 +429,36 @@
               }
             }
           ],
-          "ResultEffectMap": [],
+          "ResultEffectMap": [
+            {
+              "Key": "ECapabilityResult::Succeeded",
+              "Value": {
+                "Effect": {
+                  "ObjectName": "EffectDataAsset'DA_Tick_Jump'",
+                  "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Enemies/Capabilities/DA_Tick_Jump.0"
+                },
+                "bPlayForEachPart": false,
+                "bKillExplicitState": false,
+                "KillExplicitState": "ECapabilityState::Idle",
+                "bAttachToPart": false,
+                "AttachSocketName": "None"
+              }
+            },
+            {
+              "Key": "ECapabilityResult::Failed",
+              "Value": {
+                "Effect": {
+                  "ObjectName": "EffectDataAsset'DA_Tick_JumpCancel'",
+                  "ObjectPath": "/Game/Pioneer/Effects/DataAssets/Enemies/Capabilities/DA_Tick_JumpCancel.0"
+                },
+                "bPlayForEachPart": false,
+                "bKillExplicitState": false,
+                "KillExplicitState": "ECapabilityState::Idle",
+                "bAttachToPart": false,
+                "AttachSocketName": "None"
+              }
+            }
+          ],
           "DialogueStateMap": [],
           "DialogueResultMap": [],
           "AnimationMap": [],

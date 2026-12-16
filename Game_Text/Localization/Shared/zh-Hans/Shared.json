@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "（长按）{0}",
     "ID_SHARED_DISABLED": "已禁用",
     "ID_SHARED_ENABLED": "启用",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "无效"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "因为{Reasons}被标记。",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "无效",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "不当语言",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "我们已暂时为您分配了一个随机名称。冷却结束后即可重新设置显示名称。",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "还剩{Retries} {Retries}|plural(one=次,other=次) 改名机会，用完后将为你分配随机名称并进入冷却。"
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "发现系统中正在运行“Auto Clicker”软件。",

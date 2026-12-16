@@ -420,5 +420,25 @@
     "B343722B450B6666A72B9089C4535A71": "You should be able to find what I need in apartments and houses. I'd try Buried City, first.",
     "365B8E0F43772E2662D809BA40054A16": "You won’t find the parts I need lying around just anywhere; you’ll need to head to where they prepared for the Exodus.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "You’ll probably find a football in the galleria in Buried City, though other places might be safer. Your choice."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Duos vs. Duos",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Face off against squads as a solo Raider. Unlocked at level {0}.",
+    "ID_LONE_WOLF_TITLE_ALT": "Lone Wolf",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Lone Wolf Bonus",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Lone Wolf unlocked",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Playing Solo vs. Squads",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Playing as Solo",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Playing as a Party",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Solo vs. Solos",
+    "ID_LONE_WOLF_TITLE": "Solo vs. Squads",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Solo vs. Squads",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Solo vs. Squads Bonus",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Solo vs. Squads unlocked",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Squads vs. Squads",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "You are now able to take on squads as a solo Raider.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "You can only play Solo vs. Squads when you’re not in a party and Fill Squad is turned off.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "You can't play Solo vs. Squads while Fill Squad is turned on.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "You can't play Solo vs. Squads while you are in a party."
   }
 }

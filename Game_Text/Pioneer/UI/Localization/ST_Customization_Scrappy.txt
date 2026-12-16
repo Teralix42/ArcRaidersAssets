@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.9.0 — English
 ST_Customization_Scrappy
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1474595
 
 [ID_CUSTOMIZATION_SCRAPPY_ARCHUNTER]
 Wasp Hunter Helmet
@@ -94,6 +94,9 @@ Pirate Hat - Black Yellow
 
 [ID_CUSTOMIZATION_SCRAPPY_POPSTARHELMET]
 Pop Helmet
+
+[ID_CUSTOMIZATION_SCRAPPY_RAGNOHELMET]
+Ragno Helmet
 
 [ID_CUSTOMIZATION_SCRAPPY_RAINHAT]
 Rainy Day Hat

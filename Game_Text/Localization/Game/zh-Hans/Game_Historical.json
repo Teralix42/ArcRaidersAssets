@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "你应该可以在公寓和房子里找到我要的东西。我建议先去掩埋废城找找。",
     "365B8E0F43772E2662D809BA40054A16": "我需要的零件可不是随便哪里都能捡的，得去他们为“离巢”计划进行准备工作的地方。",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "你可能会在掩埋废城的画廊找到一个足球，不过去其他地方找可能更安全。你自己定吧。"
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "双人vs.双人",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "以独狼身份对抗完整小队。达到{0}级时解锁。",
+    "ID_LONE_WOLF_TITLE_ALT": "独狼",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "独狼奖励",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "独狼模式已解锁",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "游玩独狼vs.小队",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "单人游戏",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "组队游戏",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "独狼vs.独狼",
+    "ID_LONE_WOLF_TITLE": "独狼vs.小队",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "独狼vs.小队",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "“独狼vs.小队”奖励",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "“独狼vs.小队”模式解锁",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "小队vs.小队",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "你现在可以独狼身份挑战完整小队了。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "只有在你未组队且关闭“填补小队”功能时，才能进行“独狼vs.小队”模式。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "开启“填补小队”功能时无法进行“独狼vs.小队”模式。",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "组队状态下无法进行“独狼vs.小队”模式。"
   }
 }

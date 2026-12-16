@@ -42,7 +42,11 @@
     "ID_SHARED_HOLD": "{0} (удерж.)",
     "ID_SHARED_DISABLED": "Выкл.",
     "ID_SHARED_ENABLED": "Вкл.",
-    "ID_SHARED_INVALID_DISPLAY_TEXT": "Недопустимо"
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED": "Причина запрета: {Reasons}.",
+    "ID_SHARED_INVALID_DISPLAY_TEXT": "Недопустимо",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAG_PROFANITY": "Ненормативная лексика",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_RANDOM_ASSIGNED": "Вам присвоено случайное отображаемое имя. Через некоторое время вы сможете выбрать новое.",
+    "ID_SHARED_MODERATION_DISPLAY_NAME_FLAGGED_TRIES_LEFT": "Через {Retries} {Retries}|plural(one=попытку,few=попытки,many=попыток,,other=попытки) вы получите случайное имя и какое-то время не сможете его менять."
   },
   "ST_Shared_Anticheat": {
     "AutoClicker": "В системе обнаружена программа Auto Clicker.",

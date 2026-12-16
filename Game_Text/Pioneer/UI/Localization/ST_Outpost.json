@@ -172,7 +172,8 @@
         "ID_OUTPOST_CHANGE_TAB": "Change Tab",
         "ID_OUTPOST_WARNING_NO_SLOT_IN_VIEW": "No compatible slot available in this view",
         "ID_OUTPOST_WARNING_NO_SLOT_IN_VIEW_ALT1": "No compatible slot available in this part of your room",
-        "ID_OUTPOST_WARNING_NO_SLOT_IN_VIEW_ALT2": "No slot available in this part of your room"
+        "ID_OUTPOST_WARNING_NO_SLOT_IN_VIEW_ALT2": "No slot available in this part of your room",
+        "ID_OUTPOST_CATALOGUE_TAB_DECOR": "Decor"
       },
       "KeysToMetaData": {
         "ID_OUTPOST_FEATURE_TITLE": {
@@ -734,6 +735,9 @@
           "Status": "approved"
         },
         "ID_OUTPOST_CHANGE_TAB": {
+          "Status": "approved"
+        },
+        "ID_OUTPOST_CATALOGUE_TAB_DECOR": {
           "Status": "approved"
         }
       }

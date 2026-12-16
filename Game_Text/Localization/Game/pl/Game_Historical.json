@@ -439,5 +439,25 @@
     "B343722B450B6666A72B9089C4535A71": "To, czego potrzebuję, znajdziesz pewnie w mieszkaniach i domach. Zacznij szukać w Pogrzebanym Mieście.",
     "365B8E0F43772E2662D809BA40054A16": "Części, których potrzebuję, nie znajdziesz byle gdzie. Musisz odwiedzić miejsce, w którym przygotowywano się do Exodusu.",
     "460BBEDF44F2D00CAC9F929BE4A0E071": "Podejrzewam, że znajdziesz jakąś piłkę nożną w galerii w Pogrzebanym mieście, ale w innych miejscach może być bezpieczniej. Twój wybór."
+  },
+  "ST_Lonewolf": {
+    "ID_MATCHMAKING_EXPLAINER_DUO_ALT": "Duety kontra duety",
+    "ID_LONE_WOLF_TOOLTIP_DESCRIPTION": "Zmierz się z oddziałami, grając w pojedynkę. Aby odblokować, osiągnij {0} poziom.",
+    "ID_LONE_WOLF_TITLE_ALT": "Samotny wilk",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS_ALT": "Premia samotnego wilka",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE_ALT": "Odblokowano tryb Samotny wilk",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF": "Gra w trybie Solo kontra oddziały",
+    "ID_MATCHMAKING_EXPLAINER_SOLO": "Gra w pojedynkę",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD": "Gra w ekipie",
+    "ID_MATCHMAKING_EXPLAINER_SOLO_ALT": "Solo kontra solo",
+    "ID_LONE_WOLF_TITLE": "Solo kontra oddziały",
+    "ID_MATCHMAKING_EXPLAINER_LONE_WOLF_ALT": "Solo kontra oddziały",
+    "ID_END_OF_ROUND_LONE_WOLF_BONUS": "Premia – solo kontra oddziały",
+    "ID_LONE_WOLF_UNLOCKED_OVERLAY_TITLE": "Odblokowano tryb Solo kontra oddziały",
+    "ID_MATCHMAKING_EXPLAINER_SQUAD_ALT": "Oddziały kontra oddziały",
+    "ID_LONE_WOLF_ONBOARDING_DESCRIPTION": "Możesz teraz rywalizować z oddziałami jako samotny łupieżca.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_COMBO": "Możesz grać solo przeciwko oddziałom, tylko jeśli nie należysz do ekipy, a opcja Uzupełnij oddział jest wyłączona.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_FILL_SQUAD": "Gra solo przeciwko oddziałom jest niemożliwa, gdy włączona jest opcja Uzupełnij oddział.",
+    "ID_LONE_WOLF_DISABLED_TOOLTIP_PARTY": "Gra solo przeciwko oddziałom jest niemożliwa, gdy należysz do ekipy."
   }
 }

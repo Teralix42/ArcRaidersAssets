@@ -59,7 +59,21 @@
         "ID_ITEMSTATS_STATIC_TRIGGERDELAY": "Trigger Delay",
         "ID_ITEMSTATS_STATIC_TETHERDISTANCE": "Tether Distance",
         "ID_ITEMSTATS_STATIC_TETHERDURATION": "Tether Duration",
-        "ID_ITEMSTATS_STATIC_TETHERSTRENGTH": "Tether Strength"
+        "ID_ITEMSTATS_STATIC_TETHERSTRENGTH": "Tether Strength",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY": "Stun Intensity",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_ARC": "ARC Stun Intensity",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_RAIDER": "Raider Stun Intensity",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_RAIDER_ALT1": "Raider Stun Magnitude",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_ARC_ALT1": "ARC Stun Magnitude",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_ALT1": "Stun Magnitude",
+        "ID_ITEMSTATS_STATIC_STUNDURATION": "Stun Duration",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_LOW": "Low",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_VERYLOW": "Very Low",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_MEDIUM": "Medium",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_SUBSTANTIAL": "Substantial",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_HIGH": "High",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_VERYHIGH": "Very High",
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_EXTREME": "Extreme"
       },
       "KeysToMetaData": {
         "ID_ITEMSTATS_STATIC_AUGMENT_SHIELD_COMPATIBILITY": {
@@ -220,6 +234,48 @@
           "Status": "approved"
         },
         "ID_ITEMSTATS_STATIC_TETHERSTRENGTH": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_ARC": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_RAIDER": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_RAIDER_ALT1": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_ARC_ALT1": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_ALT1": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNDURATION": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_LOW": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_VERYLOW": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_MEDIUM": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_SUBSTANTIAL": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_HIGH": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_VERYHIGH": {
+          "Status": "approved"
+        },
+        "ID_ITEMSTATS_STATIC_STUNINTENSITY_VALUE_EXTREME": {
           "Status": "approved"
         }
       }

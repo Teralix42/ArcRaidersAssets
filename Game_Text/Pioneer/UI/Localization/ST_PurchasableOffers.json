@@ -335,7 +335,14 @@
         "ID_PURCHASABLE_BUNDLE_STENCILPARTSSET": "Stencil Parts Set",
         "ID_PURCHASABLE_BUNDLE_STENCILPARTSSET_DESC": "A set of 50 stencil parts.",
         "ID_PURCHASABLE_BUNDLE_THECATTIVOSET": "The Cattivo Set",
-        "ID_PURCHASABLE_BUNDLE_THENESSUNOSET": "The Nessuno Set"
+        "ID_PURCHASABLE_BUNDLE_THENESSUNOSET": "The Nessuno Set",
+        "ID_PURCHASABLE_BUNDLE_THESHEPHERDSET": "The Shepherd Set",
+        "ID_PURCHASABLE_BUNDLE_THESHEPHERDSET_DESC": "Lead the flock like a cunning old ram. This horned trickster lures ARC away from the herd and leaves them chasing the sound of bells.",
+        "ID_PURCHASABLE_BUNDLE_THERANGOSET": "The Ragno Set",
+        "ID_PURCHASABLE_BUNDLE_THERANGOSET_DESC": "Drop in like a spider on a silk line. This many-eyed scout takes in the whole fight at once and is gone before ARC ever notices.",
+        "ID_PURCHASABLE_BUNDLE_THEREMNANTSTENCILSET": "The Remnant Stencil Set",
+        "ID_PURCHASABLE_BUNDLE_THEREMNANTSTENCILSET_DESC": "Dispatch machines under the dusking sun with ghostly stencils for the Bobcat, Burletta, and Renegade.",
+        "ID_PURCHASABLEOFFER_STOREBUNDLE_PREMIUMFLICKERINGFLAMESPASS": "Flickering Flames Premium Reward Pass"
       },
       "KeysToMetaData": {
         "ID_PURCHASABLEOFFER_ITEMBUNDLE_ARCBACKPACK": {
@@ -1322,6 +1329,27 @@
           "Status": "approved"
         },
         "ID_PURCHASABLE_BUNDLE_THENESSUNOSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THESHEPHERDSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THESHEPHERDSET_DESC": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THERANGOSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THERANGOSET_DESC": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THEREMNANTSTENCILSET": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLE_BUNDLE_THEREMNANTSTENCILSET_DESC": {
+          "Status": "approved"
+        },
+        "ID_PURCHASABLEOFFER_STOREBUNDLE_PREMIUMFLICKERINGFLAMESPASS": {
           "Status": "approved"
         }
       }

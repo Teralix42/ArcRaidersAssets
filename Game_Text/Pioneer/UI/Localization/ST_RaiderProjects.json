@@ -489,7 +489,8 @@
         "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT3": "Please note that you can only build this item once you have unlocked the Outpost.",
         "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT4": "Please note that you can only craft this item once you have access to {0}.",
         "ID_RAIDER_PROJECTS_DESIGN_UNLOCK_NOTE_ALT5": "{0} required to craft this item.",
-        "ID_RAIDER_PROJECT_FLICKERINGFLAMES": "Flickering Flames"
+        "ID_RAIDER_PROJECT_FLICKERINGFLAMES": "Flickering Flames",
+        "ID_RAIDER_PROJECT_FLICKERINGFLAMES_PART2": "Go to The Guests Have Arrived"
       },
       "KeysToMetaData": {
         "ID_RAIDER_PROJECTS_TITLE": {
@@ -2247,6 +2248,9 @@
           "Status": "approved"
         },
         "ID_RAIDER_PROJECT_FLICKERINGFLAMES": {
+          "Status": "approved"
+        },
+        "ID_RAIDER_PROJECT_FLICKERINGFLAMES_PART2": {
           "Status": "approved"
         }
       }

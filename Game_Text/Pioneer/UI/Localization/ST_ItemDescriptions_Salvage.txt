@@ -1,6 +1,6 @@
-ARC Raiders 2.4.0 — English
+ARC Raiders 2.9.0 — English
 ST_ItemDescriptions_Salvage
-Source build: CL1438640-A968EFC7-BK4912
+Source build: CL1474595
 
 [:ID_ITEMDESCRIPTIONS_SALVAGE_MEERKAT_DRIVER]
 Drops from Meerkat.
@@ -34,6 +34,9 @@ Damaged ARC Part. Might be worth a few coins.
 
 [ID_ITEMDESCRIPTIONS_SALVAGE_INACTIVE_TRANSMITTER]
 A beacon for ARC signals. Use at a Collector Beacon Socket to turn it into an Calibrated Beacon.
+
+[ID_ITEMDESCRIPTIONS_SALVAGE_LAVA_LAMP]
+LavaLamp
 
 [ID_ITEMDESCRIPTIONS_SALVAGE_LETS_YOU_ENTER_AN_ARC_RAID]
 Lets you enter an ARC Raid

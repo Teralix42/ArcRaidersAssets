@@ -119,7 +119,7 @@
         "ID_OUTPOST_FURNITURE_RECIPE_OFFERINGTABLE": "Offering Display Table Design",
         "ID_OUTPOST_FURNITURE_RECIPE_CLOTHINGRACK": "Clothing Rack Design",
         "ID_OUTPOST_FURNITURE_RECIPE_FANCYARMCHAIR": "Fancy Armchair Design",
-        "ID_OUTPOST_FURNITURE_RECIPE_OFFERINGSCONSOLE": "OfferingsConsole",
+        "ID_OUTPOST_FURNITURE_RECIPE_OFFERINGSCONSOLE": "Offering Display Table Design",
         "ID_OUTPOST_FURNITURE_RECIPE_MIDCENTURYTABLE": "MidCenturyTable",
         "ID_OUTPOST_FURNITURE_RECIPE_PIZZAMASCOT_01": "PizzaMascot 01",
         "ID_OUTPOST_FURNITURE_RECIPE_SM_MONKEYSTAND_01_A": "Monkey Stand",
@@ -127,7 +127,9 @@
         "ID_OUTPOST_FURNITURE_RECIPE_CARPOOLTABLE": "CarPoolTable",
         "ID_OUTPOST_FURNITURE_RECIPE_SPEARFISHTROPHY": "SpearfishTrophy",
         "ID_OUTPOST_FURNITURE_RECIPE_TORCHESSTATUETTES_01_A": "TorchesStatuettes 01 A",
-        "ID_OUTPOST_FURNITURE_RECIPE_TORCHESSTATUETTES_01_B": "TorchesStatuettes 01 B"
+        "ID_OUTPOST_FURNITURE_RECIPE_TORCHESSTATUETTES_01_B": "TorchesStatuettes 01 B",
+        "ID_OUTPOST_FURNITURE_RECIPE_CASTIRONSTOVE_DESIGN": "Cast Iron Stove Design",
+        "ID_OUTPOST_FURNITURE_RECIPE_ORNATECOTTAGESOFA": "Ornate Cottage Sofa Design"
       },
       "KeysToMetaData": {
         "ID_OUTPOST_FURNITURE_RECIPE_BARSTOOL_01_A": {
@@ -467,6 +469,16 @@
           "Status": "approved"
         },
         "ID_OUTPOST_FURNITURE_RECIPE_FANCYARMCHAIR": {
+          "Status": "approved"
+        },
+        "ID_OUTPOST_FURNITURE_RECIPE_CASTIRONSTOVE_DESIGN": {
+          "Status": "approved"
+        },
+        "ID_OUTPOST_FURNITURE_RECIPE_OFFERINGSCONSOLE": {
+          "Note": "",
+          "Status": "approved"
+        },
+        "ID_OUTPOST_FURNITURE_RECIPE_ORNATECOTTAGESOFA": {
           "Status": "approved"
         }
       }

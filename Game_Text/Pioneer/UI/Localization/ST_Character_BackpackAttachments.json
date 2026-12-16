@@ -99,7 +99,9 @@
         "ID_CHARACTER_BACKPACKATTACHMENT_PANETTONE": "Anniversary Panettone",
         "ID_CHARACTER_BACKPACKATTACHMENT_ANNIVERSARYCAKE": "Anniversary Cake",
         "ID_CHARACTER_BACKPACKATTACHMENT_FAXMACHINECORSAIR": "Fax Machine - Black Yellow",
-        "ID_CHARACTER_BACKPACKATTACHMENT_KEYBOARDCORSAIR": "Keyboard - Black Yellow"
+        "ID_CHARACTER_BACKPACKATTACHMENT_KEYBOARDCORSAIR": "Keyboard - Black Yellow",
+        "ID_CHARACTER_BACKPACKATTACHMENT_STRAWRAM": "Straw Ram",
+        "ID_CHARACTER_BACKPACKATTACHMENTS_NEWYEAROILLAMP": "New Year Oil Lamp"
       },
       "KeysToMetaData": {
         "ID_CHARACTER_BACKPACKATTACHMENT_SPINNINGTOP": {
@@ -375,6 +377,12 @@
           "Status": "approved"
         },
         "ID_CHARACTER_BACKPACKATTACHMENT_KEYBOARDCORSAIR": {
+          "Status": "approved"
+        },
+        "ID_CHARACTER_BACKPACKATTACHMENT_STRAWRAM": {
+          "Status": "approved"
+        },
+        "ID_CHARACTER_BACKPACKATTACHMENTS_NEWYEAROILLAMP": {
           "Status": "approved"
         }
       }

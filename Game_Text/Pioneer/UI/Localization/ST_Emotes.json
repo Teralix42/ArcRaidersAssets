@@ -118,7 +118,11 @@
         "ID_EMOTES_SMELLY": "Smelly",
         "ID_EMOTES_LOCOMOTIVE": "Choo-Choo",
         "ID_EMOTES_MOCKSCARED": "Mock Scared",
-        "ID_EMOTES_SOSCARED": "So Scared"
+        "ID_EMOTES_SOSCARED": "So Scared",
+        "ID_EMOTES_HUG_SYNCED": "Hug",
+        "ID_EMOTES_HANDSHAKE_SYNCED": "Handshake",
+        "ID_EMOTES_HANDSHAKEHUG_SYNCED": "Handshake Hug",
+        "ID_EMOTES_HANDSHAKEBICEPS_SYNCED": "Bro Handshake"
       },
       "KeysToMetaData": {
         "ID_EMOTES_THANK_YOU": {

@@ -32,7 +32,10 @@
         "ID_RAIDERTOOLCOSMETIC_ICECLIMBER": "IceClimber",
         "ID_RAIDERTOOLCOSMETIC_REAVERTOOL": "ReaverTool",
         "ID_RAIDERTOOLCOSMETIC_RENEGADE": "Scasso",
-        "ID_RAIDERTOOLCOSMETIC_SCRAPMECHANIC": "Welded Pickaxe"
+        "ID_RAIDERTOOLCOSMETIC_SCRAPMECHANIC": "Welded Pickaxe",
+        "ID_CUSTOMIZATION_RAIDERTOOLSKINS_STATIONMASTER": "StationMaster",
+        "ID_RAIDERTOOLCOSMETIC_BELLBEARER": "Bell Bearer",
+        "ID_CUSTOMIZATION_RAIDERTOOLSKINS_": "Fuel Nozzle"
       },
       "KeysToMetaData": {
         "ID_RAIDERTOOLCOSMETIC_RAIDERTOOL_ITEMCATEGORY": {
@@ -105,6 +108,9 @@
         "ID_RAIDERTOOLCOSMETIC_RENEGADE": {
           "Status": "approved",
           "Note": "Renamed the Renegade Raider Tool to avoid confusion with the weapon and outfit of the same name"
+        },
+        "ID_RAIDERTOOLCOSMETIC_BELLBEARER": {
+          "Status": "approved"
         }
       }
     }
